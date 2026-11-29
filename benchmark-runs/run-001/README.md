@@ -22,4 +22,5 @@
 ## Status
 
 - 2026-11-29: Experiment designed; both prompts frozen and committed.
-- Generation attempt 1: the video generation service returned an upstream error (502) for both calls before any video was produced. **No outputs exist yet; no scores are recorded.** The run will be executed as soon as the service is available, using the frozen prompts above — unchanged.
+- Generation attempt 1: the video generation service returned an upstream error (502) for both calls before any video was produced.
+- 2026-11-29 (retry, user-approved): **Trial 1 generated.** `test-a.mp4` and `test-b.mp4` — both 1280×720, 10.0 s, with audio. Scored in `SCORECARD.md`: **A 79.9 — B 74.9**. B wins 6/12 dimensions (URI texture/entropy gains confirmed on screen) but critically fails camera authenticity (45): the model filmed the vlogger in third person with the phone at his ear instead of selfie-recording. Finding logged for URI v1.1: add a camera-relationship lock to the Decision Engine. Trial 2 pending.
