@@ -1,0 +1,57 @@
+Create an ultra-realistic 12-second documentary-style video of a 32-year-old male travel vlogger walking through a busy old European city street on a slightly rainy afternoon.
+
+SCENE AND ENVIRONMENT:
+The location is an authentic historic European city street with old stone buildings, detailed architectural facades, balconies, traditional shopfronts, glass windows, pavement, street signs, parked vehicles, pedestrians, outdoor cafes, and realistic urban infrastructure.
+The street should feel naturally occupied and lived-in, not artificially staged or designed.
+Include subtle environmental imperfections such as weathered walls, slightly dirty pavement, irregular stone textures, minor scratches, water stains, worn paint, uneven surfaces, and naturally aged architectural materials.
+Rain has recently stopped. Small puddles remain on the pavement, reflecting buildings, vehicles, and ambient daylight. Some pedestrians carry umbrellas while others walk normally.
+
+HUMAN CHARACTER:
+The main subject is a 32-year-old male travel vlogger with naturally realistic human anatomy, visible skin pores, subtle facial asymmetry, natural hair texture, realistic eyes, and authentic facial expressions.
+He wears a dark navy casual jacket, a simple grey T-shirt, dark trousers, and everyday sneakers.
+He holds a smartphone in one hand and records himself while walking naturally through the street.
+
+HUMAN MOVEMENT AND BEHAVIOR:
+The character must demonstrate believable walking mechanics, natural weight transfer, realistic foot contact, subtle shoulder movement, natural arm motion, realistic hand positioning, and continuous balance adjustments.
+His head moves slightly as he observes the surrounding buildings and pedestrians.
+He occasionally looks directly into the smartphone camera, briefly glances toward the surrounding architecture, and returns his attention to the camera.
+His facial expressions should change naturally while speaking.
+His lips, jaw, cheeks, and facial muscles must move appropriately with speech.
+Include realistic blinking, subtle breathing, small pauses, natural eye movements, and spontaneous micro-expressions.
+
+CAMERA AND CINEMATOGRAPHY:
+Use a realistic handheld smartphone camera perspective, as if the vlogger is recording himself.
+The camera should have subtle natural handheld movement, small perspective changes, realistic stabilization behavior, and believable walking-induced camera motion.
+Use a natural wide-angle smartphone lens perspective without excessive distortion.
+Maintain physically plausible exposure, natural dynamic range, realistic focus behavior, and authentic motion blur.
+Avoid artificial cinematic camera movements.
+
+LIGHTING AND COLOR:
+Use soft overcast afternoon daylight following recent rainfall.
+Buildings, faces, vehicles, glass, and wet pavement must receive consistent natural illumination.
+Shadows and reflections must follow physically plausible lighting conditions.
+Use realistic neutral color reproduction with natural skin tones, accurate white balance, and subtle environmental color variations.
+Do not apply excessive HDR, oversaturation, teal-and-orange grading, artificial glow, or dramatic cinematic color grading.
+
+ENVIRONMENTAL INTERACTIONS:
+Pedestrians should move independently with natural walking patterns.
+Vehicles should remain grounded and move according to realistic road conditions.
+Clothing should respond naturally to body movement and environmental conditions.
+Wet pavement reflections must correspond to actual surrounding objects and lighting.
+Hair, clothing, skin, and environmental elements must maintain consistent physical properties.
+
+AUDIO AND SPEECH:
+The vlogger speaks naturally to the camera in English:
+"Just look at this street. The architecture here is incredible, and after the rain, everything looks completely different."
+His speech should have natural timing, believable mouth synchronization, realistic pauses, and conversational delivery.
+Include subtle authentic environmental ambience such as distant conversations, footsteps, light traffic, and occasional background movement.
+
+VISUAL CONSISTENCY:
+Maintain consistent character identity, facial structure, clothing, smartphone position, environment, lighting, and spatial relationships throughout the entire video.
+No random object appearances, disappearing pedestrians, changing architecture, facial morphing, clothing changes, or temporal inconsistencies.
+
+FINAL VISUAL STANDARD:
+The result should resemble genuine documentary footage recorded by a real travel vlogger using a modern smartphone in an actual European city.
+Prioritize physical plausibility, natural human behavior, authentic environmental details, realistic camera characteristics, and visual consistency over artificial beauty or cinematic exaggeration.
+Avoid generic AI aesthetics, plastic-looking skin, unnatural facial expressions, robotic movements, artificial textures, impossible reflections, malformed hands, distorted architecture, excessive sharpness, and synthetic-looking environmental details.
+The final video must look like an authentic real-world documentary recording rather than a polished artificial AI demonstration.
