@@ -1,3 +1,5 @@
+![Universal Realism Intelligence — AI that understands how reality actually works](IMG-20261129-WA0012.png)
+
 # Universal Realism Intelligence (URI)
 
 **The open-source realism skill for AI agents.** URI teaches any AI model or agent how to generate images, videos, websites, slides, animations and game content that follow how reality actually works — instead of how AI imagines it.
