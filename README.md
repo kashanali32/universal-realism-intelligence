@@ -5,9 +5,9 @@
 <h1 align="center">Universal Realism Intelligence</h1>
 
 <p align="center">
-  <strong>The open-source realism skill for AI agents.</strong><br>
-  URI teaches any AI model or agent how to generate images, videos, websites, slides, animations<br>
-  and game content that follow how reality actually works — instead of how AI imagines it.
+  <strong>The #1 open-source realism skill for AI agents.</strong><br>
+  URI gives any AI model real-world visual intelligence — photorealism, natural human behaviour,<br>
+  authentic environments, realistic motion and anti-AI-slop principles — as one loadable skill.
 </p>
 
 <p align="center">
@@ -15,22 +15,42 @@
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
   <img src="https://img.shields.io/badge/modules-27-00C2A8?style=flat-square" alt="27 modules">
+  <img src="https://img.shields.io/badge/research-40%2B%20sources-00C2A8?style=flat-square" alt="40+ sources">
   <img src="https://img.shields.io/github/stars/kashanali32/universal-realism-intelligence?style=flat-square&color=00C2A8" alt="GitHub stars">
 </p>
 
 <p align="center">
-  <em>"Do not make the world look like AI imagines reality. Make AI understand how reality actually works."</em>
+  <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ Star this repo</strong></a>
+  &nbsp;·&nbsp; <a href="SKILL.md"><strong>Read the Skill →</strong></a>
+  &nbsp;·&nbsp; <a href="examples/"><strong>See Examples →</strong></a>
 </p>
 
 ---
 
-## What is URI?
+## The problem: everything AI makes looks "AI"
 
-**Universal Realism Intelligence (URI)** is a modular, open-source skill that gives AI agents real-world visual intelligence: photorealism, natural human behaviour, authentic environments, realistic motion and anti-AI-slop principles — encoded as actionable instructions, formulas, numbers and checklists that any compatible agent can load and follow.
+Waxy skin. Light from nowhere. Dead eyes. Morphing video. Showroom-clean rooms. Purple-gradient websites. Audiences spot it in under a second — and scroll past it.
 
-**What is AI slop?** AI slop is the recognisable "AI look": waxy uniform skin, light from nowhere, too-clean environments, constant-speed motion, dead eyes, flappy lip-sync and purple-gradient websites. It happens because AI output is a statistical average. Real media is the opposite — **specific, physically-caused imperfection**, produced by one camera, one lens, one light source, one body, one place, at one moment, with every element agreeing about those causes.
+It happens for a learnable reason: **AI output is a statistical average.** Real media is the opposite — *specific, physically-caused imperfection*, produced by one camera, one lens, one light source, one body, one place, at one moment, with every element agreeing about those causes.
 
-**How do you make AI media look real?** You stop asking for "photorealistic, 8K" and start specifying causes: one motivated light source, multi-scale skin behaviour, a motion budget, gaze and blink science, phoneme-level lip-sync, environmental entropy, and a scored quality-control pass before delivery. That is exactly what URI encodes.
+> *"Do not make the world look like AI imagines reality. Make AI understand how reality actually works."*
+
+**URI encodes that craft** — researched from 40+ professional sources — as modular, actionable instructions any agent can load and follow.
+
+---
+
+## Why URI wins
+
+| | "Photorealistic, 8K" prompting | Generic prompt packs | **URI** |
+|---|:---:|:---:|:---:|
+| Based on real-world causes, not vibes | ✗ | ✗ | **✓** |
+| Skin, gaze, blink & lip-sync science | ✗ | ✗ | **✓** |
+| Environment entropy & wear system | ✗ | ✗ | **✓** |
+| Motion budget for video | ✗ | ✗ | **✓** |
+| Scored quality control (0–100, fail gates) | ✗ | ✗ | **✓** |
+| Works across image, video, web, slides, games | ✗ | Partial | **✓** |
+| Model-agnostic — any agent, any generator | — | ✗ | **✓** |
+| Open source, free forever (MIT) | — | ✗ | **✓** |
 
 ---
 
@@ -50,19 +70,53 @@
 
 ---
 
-## Who it's for
+## Inside the skill
 
-Content creators, filmmakers, designers and developers who generate with AI — and the agents working for them. URI is model-agnostic: it works as instructions for text models, image generators (Midjourney, FLUX, SDXL…), video generators (Veo, Runway, Kling, Sora-class, Seedance…), coding agents, website builders, presentation generators, 3D and animation systems. If a model can't generate media directly, URI tells it to produce production-grade prompts, briefs, shot lists and specifications instead.
+| System | What it does |
+|---|---|
+| **Realism Decision Engine** | 10 questions the agent answers *before* generating — medium, camera, light, subject, motion, failure risks |
+| **Quality Control** | 0–100 scoring across 12 dimensions; any dimension under 50 fails the output, no matter the average |
+| **Anti-AI-Slop Catalogue** | The named failure patterns — and the exact correction for each |
+| **Human Realism** | Anatomy, a 9-emotion physical-tell table, movement mechanics, speech & lip-sync, interaction physics |
+| **Environments** | Urban, indoor, natural, aerial, weather & atmosphere — each with an entropy pass |
+| **Cinematography** | Cameras, lenses, lighting, composition, and 13 film-stock colour recipes |
+| **Materials** | 18 surfaces with real optical behaviour + physical properties (weight, contact, displacement) |
+| **Creative Domains** | Playbooks for image, video, websites & UI, slides, animation & games, documentary & vlogging |
 
 ---
 
-## Quick start
+## How it works
 
-1. Give your agent the entry point: **[`SKILL.md`](SKILL.md)**.
-2. The agent loads `core/` first, runs the 10-question **Realism Decision Engine** before generating, then loads the modules for your medium (photos, video, environments, human performance, cinematography, materials, web, slides, animation/games).
-3. Before delivering, the agent scores the output with the **Quality Control** framework (0–100 across 12 dimensions — any dimension under 50 fails, no matter how good the average looks) and scans it against the **Anti-AI-Slop** catalogue.
+**1 — Load.** Give your agent [`SKILL.md`](SKILL.md). It loads `core/` first.
+**2 — Decide.** The agent runs the 10-question Realism Decision Engine, then loads only the modules your medium needs.
+**3 — Generate & grade.** Output is scored with Quality Control and scanned against the Anti-AI-Slop catalogue before it ships.
 
-Worked before/after examples live in [`examples/`](examples/) — portrait, street photo, product shot, vlog shot, walking scene, drone shot, two website briefs, and filled evaluation scorecards.
+No fine-tuning. No API keys. No lock-in. Just intelligence, in markdown.
+
+---
+
+## Who it's for
+
+- **Creators & filmmakers** — AI video and images your audience can't clock as AI
+- **Designers** — websites and slides that look art-directed, not generated
+- **Developers & agent builders** — a drop-in realism layer for any pipeline
+- **Marketers** — product visuals and ads with real-world credibility
+
+URI is model-agnostic: text models, image generators (Midjourney, FLUX, SDXL…), video generators (Veo, Runway, Kling, Sora-class, Seedance…), coding agents, website builders, presentation generators, 3D and animation systems. If a model can't generate media directly, URI tells it to produce production-grade prompts, briefs, shot lists and specifications instead.
+
+---
+
+## FAQ
+
+**Is URI free?** Yes — MIT licensed. Use it in your agents, products and pipelines.
+
+**Does URI work with my model?** If your model or agent can read instructions, yes. URI is plain markdown — no plugins, no fine-tuning, no API.
+
+**Does URI guarantee undetectable AI content?** No — and it never will. URI maximises realism as a *quality* goal. Detectors and provenance systems (C2PA, SynthID) evolve, and platforms may require labelling synthetic media.
+
+**How is URI maintained?** Through a scheduled research update system: new techniques are researched and *added* — useful principles are never deleted. See [`updates/update-policy.md`](updates/update-policy.md).
+
+**Are the benchmark results real?** The 15-task benchmark protocol ships with empty result tables on purpose — results are only recorded from real runs, never fabricated. See [`research/validation.md`](research/validation.md).
 
 ---
 
@@ -86,18 +140,10 @@ assets/                   Brand assets — logo & social preview
 
 ## Principles
 
-- **Research before writing.** Every technique in URI traces to the evidence base in [`research/references.md`](research/references.md) (40+ sources: cinematography and photography practice, gaze/blink/lip-sync science, environment-realism workflows, design systems, finishing/QC practice). What could not be verified is recorded openly in [`research/research-log.md`](research/research-log.md).
-- **Actionable or it doesn't ship.** Formulas, numbers, checklists, prompt-ready blocks — no module is allowed to just repeat the word "realistic."
-- **Honest limits.** URI maximises realism; it does not promise that output is indistinguishable from real media or undetectable — detectors and provenance systems (C2PA, SynthID) evolve, and platforms may require labelling synthetic media. Realism is a quality goal, not a deception tool.
-- **Additive evolution.** URI improves through a scheduled research update system (see [`updates/update-policy.md`](updates/update-policy.md)). Useful principles are never deleted because something newer appeared; conflicts are documented with the context where each applies.
-
----
-
-## Benchmarks
-
-URI ships a 15-task benchmark protocol (street photo, portrait, talking head, vlog, drone city, office, documentary, podcast, product ad, website, slide deck, game environment, character animation, landscape, complex interior) in [`research/validation.md`](research/validation.md). Result tables start empty on purpose: **results are only recorded from real runs** — never fabricated.
-
----
+- **Research before writing.** Every technique traces to the evidence base in [`research/references.md`](research/references.md). What could not be verified is recorded openly in [`research/research-log.md`](research/research-log.md).
+- **Actionable or it doesn't ship.** Formulas, numbers, checklists, prompt-ready blocks — no module may just repeat the word "realistic."
+- **Honest limits.** Realism is a quality goal, not a deception tool.
+- **Additive evolution.** URI only grows; conflicts are documented with the context where each rule applies.
 
 ## Contributing
 
@@ -105,7 +151,7 @@ Techniques, corrections and sourced research are welcome — see [`CONTRIBUTING.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). Use it in your agents, products and pipelines.
+MIT — see [`LICENSE`](LICENSE).
 
 ## Version
 
@@ -116,5 +162,10 @@ Current: see [`VERSION`](VERSION) · History: [`updates/version-history.md`](upd
 <p align="center">
   <strong>URI — Universal Realism Intelligence</strong><br>
   Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.0.0<br>
-  <em>Realism is not resolution. Realism is cause and effect.</em>
+  <em>Realism is not resolution. Realism is cause and effect.</em><br><br>
+  <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ If URI helps your work, star the repo — it helps every creator find it.</strong></a>
+</p>
+
+<p align="center">
+  <sub>photorealism · ai image generation · ai video generation · anti-ai-slop · prompt engineering · ai agents · agent skills · cinematography · lip-sync · midjourney · flux · stable diffusion · veo · runway · kling · sora · generative ai · web design · presentation design</sub>
 </p>
