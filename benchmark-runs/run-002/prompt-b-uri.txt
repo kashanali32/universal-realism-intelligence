@@ -1,0 +1,14 @@
+A candid documentary photograph, shot on a full-frame camera with a 35mm lens at f/2.8, slight natural film grain, no sharpening halos. A 67-year-old fisherman sits on a weathered wooden dock at dawn, mending a fishing net pulled taut between both hands, his eyes looking down at his hands, not at the camera.
+
+SKIN AND HANDS: Sun-damaged skin with deep wrinkles; pores visible where the light hits and softening into shadow; grey stubble made of individual hairs, slightly longer on the chin than the cheeks; one cheek redder from the cold morning air; cracked lower lip; hands with prominent veins, dirt worked under the fingernails, and a small healed cut across the left thumb.
+
+CLOTHING AND MATERIALS: A worn dark wool sweater with a frayed cuff and one darned patch at the elbow; rubber boots scuffed and dusted with dried salt; the net's rope fibres frayed at the knots; wet dock boards darkened by the tide, one board cracked along its grain.
+
+ENVIRONMENT WITH ENTROPY: Fishing boats moored behind him — the nearest hull has peeling blue paint and a rust streak under a cleat; a cracked plastic bucket and a single torn work glove lie on the dock beside him; one gull with ruffled feathers stands on a mooring post; a small coastal village in the far distance, a few windows lit.
+
+LIGHT AND COLOR: One light source — the low dawn sun behind thin cloud, coming from camera-left; every shadow soft and falling the same way; the wet boards carry a faint reflection of the bright sky. Muted coastal palette, neutral white balance, natural skin tones, no saturation boost, no HDR look.
+
+COMPOSITION: Documentary framing, the fisherman right of centre, the dock's edge forming a leading line toward the boats. The feeling of a real photo taken by someone standing quietly nearby — not posed, not polished.
+
+---
+NOTE (methodology): The SAME brief as prompt-a-baseline.txt, processed through URI's own modules only — camera/lens specification, multi-scale skin block, entropy pass, single-source light discipline and documentary composition rules. Nothing hand-added beyond URI.
