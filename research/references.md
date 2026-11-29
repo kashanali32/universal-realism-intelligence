@@ -1,0 +1,96 @@
+# Research References — URI Bibliography
+
+Purpose: the organised bibliography of the sources behind URI's founding release, grouped by theme, so any contributor can verify, re-check, or extend any principle in this repository.
+
+All sources below were read via web research on 2026-11-29 for the founding research pass (see `research-log.md`). One line per source: URL + what it establishes. Inclusion means "used as evidence," not "endorsed" — several are practitioner blogs whose claims are treated as tested craft knowledge, not peer-reviewed science; the research log records which claims are verified, qualitative, or unverified.
+
+---
+
+## 1. The AI look — root causes and tell catalogues
+
+- https://www.raydance.ai/blog/the-ai-look-is-a-training-choice — Establishes that the "AI look" (waxy skin, blurry backgrounds, centred smiling subjects, oversaturation) is largely a product of aesthetic filtering and preference/reward optimisation (LAION Aesthetics, Pick-a-Pic, HPSv2), not a hard model limit; quotes Krea's definition for FLUX.1 Krea.
+- https://getimg.ai/blog/why-ai-skin-looks-fake-how-to-make-it-real — Catalogues skin-specific tells: uniform smoothness, waxy highlights, uniformly sharp pores, even tone, symmetry; establishes that over-uniform texture is itself a tell.
+- https://medium.com/@azhan77168/why-ai-portraits-still-look-fake-and-what-actually-helps-ec44e7168b4b — Establishes the cluster diagnosis (tells appear together, not singly), multi-scale uneven skin behaviour, materials "without memory," and that upscaling adds plausible pixels, not information.
+- https://cloudinary.com/guides/image-generation/how-to-make-ai-images-look-real — General tell catalogue (warped objects, almost-readable text, nonsensical background detail) and baseline realism conditions for generated images.
+
+## 2. Photo realism — prompt craft, cameras, lenses
+
+- https://gptprompts.ai/realistic-ai-image-prompts — Establishes the photographer-brief prompt formula (subject, camera/lens, aperture, lighting, texture) and the bolt-on skin fix; warns against `flawless / 8k / masterpiece` filler.
+- https://www.promptlibrary.space/blog/why-ai-images-look-generic-7-prompt-fixes-that-work-across-every-model — Establishes the "prompt as constraint set" principle, the lighting specification format (direction + hardness + Kelvin + shadow behaviour), and named-things-over-adjectives.
+- https://artpromptsgenerator.org/photorealistic-ai-art-prompts/ — Focal-length and aperture effect reference and Stable Diffusion syntax for photorealistic work.
+- https://taazamind.com/articles/midjourney-v6-photorealism-prompts/ — Midjourney optical-parameter formula (lens, aperture, `--style raw --s 75`, Portra behaviour) and the principle that naming gear tells the model what physical tool captured the image.
+- https://www.digitbin.com/midjourney-v7-prompts-realistic-photos/ — Midjourney V7 realism formula and parameter ranges (`--style raw`, `--s` 0–200, portraits 50–100, aspect ratios).
+- https://www.promptzone.com/shreya_alvarez/photorealistic-portraits-with-stable-diffusion-xl-5blg — SDXL portrait practice: skin surface vocabulary as the strongest anti-plastic cue, concrete-media negative prompts, CFG 4–7, 25–35 steps, skin LoRA at 0.3–0.5 weight.
+- https://insiderllm.com/guides/ai-art-styles-workflows-guide/ — Flux/SDXL checkpoints and settings; establishes that guidance-distilled Flux largely ignores negative prompts, CFG ~3.0–3.8, DPM++ 2M Karras.
+- https://civitai.com/models/2168120/instapic-ultrareal-the-authentic-social-media-lora-igtiktok-or-realism-flux-or-zit-or-flux-2-klein-or-krea2-or-minimax?modelVersionId=3388055 — Amateur/social-photo LoRA practice (InstaPic): trigger phrases and strength ~0.8–1.2 for candid phone-photo realism.
+- https://civitai.com/models/3033566/raw-smartphone-aesthetic-iphone-snapshot-style — Raw Smartphone Aesthetic LoRA (trained on the author's own phone photos, strength ~1.0) — evidence that dedicated amateur-photo LoRAs can beat prompting alone.
+- https://civitai.com/models/3045089/realistic-photo-by-amateur-snapshot — Additional amateur-snapshot LoRA reference for social realism workflows.
+
+## 3. Film stocks and colour behaviour
+
+- https://www.localbanana.io/blog/portra-400-vs-fuji-pro-400h-ai-prompts — Controlled comparison establishing that a film-stock NAME alone is a weak separator in AI prompts, while a full behaviour recipe (skin warmth, highlight behaviour, contrast, shadow colour) separates stocks reliably.
+- https://www.robertcreative.com/blog/moss-image-film-camera-prompts — Behaviour recipes and matching negatives for Portra, Ektar, Gold, Superia and related stocks.
+- https://visualaiclub.com/guides/film-looks-in-ai-images — Defines the film mechanics to name explicitly in prompts: highlight rolloff, ISO-scaled grain strongest in midtones, and halation around bright sources.
+
+## 4. Video realism — shot structure, motion budget, model behaviour
+
+- https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1 — Google's official Veo 3.1 five-part prompt formula (Cinematography + Subject + Action + Context + Style & Ambiance) and native synchronous audio / phoneme-accurate lip-sync capability.
+- https://www.dailytoolbox.org/blog/ai-video-prompt-engineering-guide-kling-sora-runway-2026 — Four-layer directorial prompt formula (subject anchor, chronological motion, camera trajectory, lighting/lens) across Kling/Sora/Runway-class models.
+- https://www.moteklab.com/blog/ai-video-prompt-frameworks-cine-i2v-shot — Image-to-video (CINE/I2V) framework: lock look and identity in a still first, anchor language for anatomy/wardrobe/camera coordinates, one gentle motion vector.
+- https://dev.to/fahhim/why-your-ai-video-prompts-produce-morphing-hands-and-flickering-faces-and-the-syntax-that-fixes-it-2clb — Establishes the motion-budget rule (one primary motion per shot; secondary motion environment-only) and positive anti-morphing constraint syntax; per-engine quirks (Kling negatives, Runway one camera verb, Luma flicker).
+- https://bunkros.com/learning/ai-video-generation/ — Establishes that video artifacts grow predictably with clip length × motion complexity, that models learn pixel statistics rather than physics, and the short-shots-edited-together production discipline.
+- https://www.versely.studio/blog/veo-3-1-vs-runway-gen-4-comparison-2026 — Veo 3.1 vs Runway Gen-4 capability comparison: native audio/lip-sync vs silent + post, Ingredients-to-Video consistency, extension drift behaviour. (Mid-2026 comparison — re-verify before relying on versions/pricing.)
+
+## 5. Gaze, blinking, micro-expressions, lip-sync
+
+- https://www.screenweaver.ai/blog/emotion-prompts-ai-video — Establishes that video models do not act on emotion words: write 2–3 agreeing physical tells plus one start→trigger→end change, framed close, 4–6 s; includes a 12-emotion physical-tell table.
+- https://domer.io/blog/lifelike-gaze-behavior-ai-video-workflow — Gaze realism workflow: fixations (~0.2–1 s) plus saccades rather than smooth drift; blinks coupled to cognitive beats (sentence/thought ends), not metronomes.
+- https://abratabia.com/ai-talking-characters/facial-animation.php — Blink and eye-movement numbers: ~15–20 blinks/min, close ~80 ms / open ~150 ms asymmetry, ~1-in-8 double blinks, eye rotation limits (~±30° H) before the head turns, breathing rates.
+- https://interactiveprimer.com/concepts/computer-science/computer-animation/facial-and-learning/lip-sync — Phoneme→viseme mapping: ~40 English phonemes collapse to ~10–15 visible mouth shapes; bilabial /p b m/ closures, /f v/ teeth-on-lip, rounding and jaw-drop groups.
+- https://www.numberanalytics.com/blog/art-lip-syncing-techniques-best-practices — Rhubarb 9-shape mouth reference, bilabial-closure QC priority, shapes landing slightly ahead of audio, and coarticulation (blending) vs snapping.
+- https://theseanclaude.substack.com/p/the-lip-sync-realism-workflow — Production workflow establishing that lip-sync realism is decided upstream: realism/skin pass on the still → speech animation → finishing pass.
+
+## 6. Camera behaviour — handheld, phone, drone grammar
+
+- https://genvidatlas.com/handheld/ — Handheld realism as two frequency bands: slow body sway ~0.3 Hz plus physiological hand tremor 8–12 Hz; interaction with 24 fps / 180° shutter.
+- https://hiapi.ai/en/blog/seedance-2-0-authentic-smartphone-look-prompt — Full Seedance 2.0 smartphone-look prompt: naming the device activates its whole artifact bundle (focus hunt, exposure steps, rolling shutter, native mic audio).
+- https://www.shoty.ai/community/blog/seedance-realistic-video-prompts-5 — Hardware specification, mixing front/rear camera registers, and explicit exclusion lists for UGC realism.
+- https://lzyprompt.com/prompts/handheld-phone-videos/ — Phone-video formula and behaviours: walking bob, late overshooting pans (camera reacts after the action), exposure blow-out toward windows, filmer's voice/laugh louder than the subject.
+
+## 7. Environments — layers, contact, entropy, aerials
+
+- https://www.naviya.chat/en/blog/ai-environment-realism-prompts — Environment method: think in layers + physical contact + cause-and-effect; a believable prompt explains how the space works, not just where it is.
+- https://blog.hailuoai.video/knowledge/ai-urban-scenes-spatial-depth-workflow — Urban three-plane depth hierarchy: dark/high-contrast foreground anchor, interacting midground, background with progressive contrast/detail loss; plane separation by contrast and colour.
+
+## 8. Animation and rhythm
+
+- https://www.joinugoki.com/blog/why-ai-video-looks-fake — Rhythm and easing as realism signals: events on a rhythmic grid, ease-out/ease-in motion, designed sound; constant-speed movement and generic whooshes as cheap-video tells.
+- https://invideo.io/faq/how-do-you-stop-ai-from-drifting-into-photorealism-when/ — Animation style-lock method: fixed style anchor in concrete texture words + explicit negative block + style-reference frames (20–64) loaded once.
+- https://fewertools.com/recipes/create-pixar-style-animation-with-ai/ — What Pixar-grade 3D actually consists of (ray-traced rendering, hand-keyed animation principles, subsurface scattering, cloth sim, per-shot lighting) and the realistic AI approximation: short consistent shots, one hero character with a character sheet, parallel generation and cherry-picking.
+
+## 9. Web, UI and slides — anti-slop
+
+- https://codexdesign.io/guides/ai-ui-design-tells — The web/UI tell→fix table (purple-blue gradients, glassmorphism, uniform radius/shadow, emoji icons, three identical cards, filler copy, vague social proof) plus late-2026 "second-wave" tells (cream/serif/eyebrows).
+- https://www.awesomeskills.dev/en/skill/anti-slop-website-design-anti-slop-web-design — Brief-before-code anti-slop process: subject, character, reference tradition, exact hex palette with a source, niche type, one signature detail.
+- https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb — "LLM UI smells": unconstrained models converge on the statistical average page; the motivated-move test for every flourish; context-leakage and fake-status decoration tells.
+- https://medium.com/@mohammadriyazuddin494/how-to-stop-your-ai-from-designing-the-same-website-as-everyone-else-9276feefe762 — Art-direction-before-implementation playbook: three distinct named directions as text first, pick one, pin it as a non-negotiable design-system block.
+- https://plusai.com/blog/how-to-make-ai-slides-that-dont-look-like-ai-slop/ — Slide slop patterns and a reusable blocklist (consistent type treatment, no eyebrow labels/accent bars, one background + ≤2 accents, no dashboard stat tiles); strongest fix: generate into an existing codified template.
+- https://perceptis.ai/blog/how-to-make-ai-slides-that-don-t-look-ai-generated-a-consultant-s-guide-2026 — Action titles as the primary slide fix; argument-first decks; evidence that AI slide tools invent unsupported claims (2 of 6 in their test), requiring a human number-check pass.
+- https://www.sitepoint.com/how-to-build-conference-talk-slides-with-ai-without-looking-generic/ — Conference-slide workflow: one idea per slide, layout chosen from content, pacing (hold/build/payoff), ≥ ~28 pt type for rooms.
+
+## 10. Finishing and quality control
+
+- https://www.versely.studio/blog/grain-flare-and-vignette-against-the-ai-sheen — Finishing order (de-flicker → step resolution → camera error → compression last) and the principle "the gap is missing error": grain, vignette, chromatic aberration, motivated flare in physical amounts.
+- https://comfy.icu/node/PhotoFilmGrain — Concrete post-pass parameter values (ComfyUI PhotoFilmGrain node): gaussian grain ~0.022–0.025, luminance-dependent grain ~0.1–1.0, CA ~0.3–0.8, halation from ~0.2, vignette ~0.15, adaptive grain 0.8–1.5 for portraits.
+
+## 11. Detectors and provenance — factual reference only
+
+These sources document how detection and provenance work. URI teaches this so creators understand the landscape and keep required disclosure/provenance intact — never as evasion instructions.
+
+- https://afip.org/guides/ai-image-detection/ — GAN frequency fingerprints vs diffusion artifacts (noise residuals, texture regularity, VAE reconstruction blur); metadata/generator signatures.
+- https://www.eyesift.com/blog/ai-image-detector/ — Frequency-domain detection, EXIF analysis, and the generalisation limits of detectors across generators.
+- https://arxiv.org/pdf/2510.19840 — Fourier-domain GAN detection study (92.8% accuracy / 0.95 AUC on StyleGAN in-distribution) — study-specific figures; contrast with cross-generator collapse reported elsewhere (e.g. FreqNet at 1.6% on unseen generators, per the founding report's synthesis).
+- https://scascan.com/tools/media-signal-analyser/how-it-works/ — Pixel-statistic detection layers: 8×8 patch luminance variance, variance-of-variance uniformity, R/G/B channel distribution checks.
+- https://openai.com/index/advancing-content-provenance/ — C2PA Content Credentials: cryptographically signed manifests (device, timestamp, edit history, AI model), SHA-256 claim binding, X.509 signing; limits (stripping proves nothing).
+- https://www.jsonhouse.com/posts/synthid-c2pa-explained-2026/ — SynthID vs C2PA explained: pixel/waveform watermarking designed to survive screenshots and re-encoding vs metadata manifests; vendor-tooling requirement for detection.
+- https://andrew.ooo/answers/claude-watermark-vs-synthid-vs-c2pa-provenance-2026/ — Comparison of watermark/provenance approaches across vendors (Claude/SynthID/C2PA) as of 2026.

@@ -1,0 +1,78 @@
+# Quality Control — Multi-Stage Realism Evaluation
+
+**Purpose:** The scoring framework and checklists used to evaluate any URI output before it ships — and to decide what to fix, in what order, when it fails.
+**Used by:** The Realism Decision Engine (`realism-decision-engine.md`, Q10) to select the QC route; every creative-domain module as its final gate; human reviewers benchmarking URI vs non-URI output (see `../examples/evaluation-examples.md`).
+
+---
+
+## 1. The framework
+
+Evaluate in three stages:
+
+1. **Stage A — Finish (media only).** Apply camera error in the fixed order of §5 below. Never score an unfinished generation as if it were final, and never finish before de-flickering.
+2. **Stage B — Dimension scoring.** Score the 12 dimensions in §2, 0–100 each, against the band definitions. Record the score per dimension — never report only a total.
+3. **Stage C — Checklist pass.** Run the per-medium checklist in §4 literally, item by item. A checklist failure feeds back into the matching dimension's score.
+
+**The critical-failure rule (absolute):** a high average must not hide a critical failure. **Any single dimension scored below 50 = the output FAILS, regardless of the total or average.** Fix the failing dimension's *cause* (see `anti-ai-slop.md`) and re-evaluate; do not compensate by polishing other dimensions.
+
+## 2. The 12 dimensions
+
+Score what the dimension *means* below; use the bands in §3.
+
+| # | Dimension | What is being judged |
+|---|---|---|
+| 1 | **Physical plausibility** | Weight, contact, momentum, cause-and-effect: objects compress/displace what they touch; motion accelerates and decelerates; nothing floats, slides or passes through anything else. |
+| 2 | **Environmental authenticity** | The place has a history: wear, repair, clutter with logic, varied windows/signage, boring areas. Passes the "could this place exist and age like this?" test. |
+| 3 | **Human realism** | Skin behaviour (uneven, multi-scale), gaze/blink behaviour, physical emotion tells, hand anatomy, breathing, age-appropriate detail. |
+| 4 | **Camera authenticity** | One capture device, consistently expressed: focal behaviour, depth of field, noise, motion grammar (handheld bands / locked / gimbal / drone inertia), shutter-consistent blur. |
+| 5 | **Material realism** | Each material behaves as itself under this light: metal sheen varies, leather has grain, fabric creases at joints, glass reflects/refracts plausibly. No "materials without memory." |
+| 6 | **Lighting consistency** | ONE source explains all shadows, highlights and catchlights; shadow directions agree; mixed sources are motivated and visible in frame. |
+| 7 | **Spatial coherence** | Layered depth (foreground anchor / midground / background fade), correct perspective and scale, objects occluding each other correctly, no plane bleeding. |
+| 8 | **Temporal consistency** *(video/sequences)* | Identity identical first vs last frame; no flicker, exposure jumps, morphing, disappearing objects or changing architecture across time/cuts. |
+| 9 | **Color authenticity** | Colour follows a named film/sensor behaviour or a motivated grade; skin tones plausible for the stated light; no default saturation/teal-orange cast. |
+| 10 | **Contextual accuracy** | Place, era, culture and use are right: signage logic, vehicle ages, dress, business types, design content that fits the actual subject and audience. |
+| 11 | **Design quality** *(web/slides/UI)* | Hierarchy from contrast and spacing; a real type scale; layout chosen from content; every flourish passes the motivated-move test; data is real and sourced. |
+| 12 | **Absence of artifacts** | No melting edges, garbled near-readable text, extra/malformed fingers, warped jewellery/glasses, spectral smoothness or other generation fingerprints visible at delivery size — and at 100%. |
+
+## 3. Scoring bands
+
+Apply the same bands to every dimension:
+
+- **90–100 — Convincing.** Survives inspection at 100% / frame-stepping by a reviewer who knows the medium. Only nitpicks remain; causes are consistent throughout.
+- **75–89 — Usable.** Reads real at delivery size and normal viewing; flaws appear only on deliberate close inspection (a slightly uniform skin zone, one soft background object). Ship after checklist pass.
+- **50–74 — Suspect.** A casual viewer may not name it, but the "something's off" feeling is present: one cluster of tells (see `anti-ai-slop.md`) is visible — e.g. light mostly consistent but one shadow disagrees; hands fine in most frames, unstable in one.
+- **Below 50 — Fail.** A visible tell cluster, a physical impossibility, identity drift, or a broken cause. Output does not ship in this state, whatever the other scores are.
+
+**Scoring discipline**
+- Score the *worst sustained moment*, not the best frame. For video, frame-step the hardest 2 seconds (hands, speech closures, cuts).
+- Score at two sizes: delivery size and 100%. A dimension must hold at both to reach 90+.
+- When dimensions conflict (e.g. raising sharpness helps Material but hurts Camera authenticity), record both scores honestly; never average the conflict away.
+- A score is a diagnosis, not a grade: every score below 75 must name the cause and the fix from `anti-ai-slop.md`.
+
+## 4. Per-medium checklists (run literally, after scoring)
+
+### Photo
+□ One light source explains all shadows/highlights/catchlights □ Skin texture uneven (pores fade in shadow; T-zone ≠ cheeks) □ No uniform pore/freckle pattern □ Hands: finger count, joints, contact □ Teeth individually varied, not uniform white □ Eyes: single consistent catchlight; gaze target makes sense □ Text/signage legible-or-blurred, never almost-readable □ Jewellery/glasses/fabric edges don't melt □ Background objects make functional sense □ Frame edges carry chromatic aberration/softness/grain — not perfect to the corner □ Passes at thumbnail AND at 100%.
+
+*Why both sizes:* a generated portrait can pass at thumbnail size and fall apart at full screen; real phone photos win on small consistencies — inconsistent pores, uneven highlight falloff, plausible creasing (https://medium.com/@azhan77168/why-ai-portraits-still-look-fake-and-what-actually-helps-ec44e7168b4b). Skin uniformity is the most documented single tell (https://getimg.ai/blog/why-ai-skin-looks-fake-how-to-make-it-real).
+
+### Video (watch at 1×, then frame-step the worst moments)
+□ Identity identical in first vs last frame □ No exposure/flicker jumps □ One primary motion only □ Feet contact, no sliding □ Hands stable in every appearance □ Blinks irregular and tied to beats; gaze fixates/jumps, never drifts □ Bilabial closures hit on P/B/M words □ Breathing visible at rest □ One camera grammar throughout □ Wind/light direction consistent across hair, cloth, trees, shadows □ Cuts hide the joins — short shots, never one stretched generation.
+
+*Reference numbers for the performance items:* blinks ~15–20/min, closing ~80 ms and opening ~150 ms, ~1 in 8 a double blink (https://abratabia.com/ai-talking-characters/facial-animation.php); gaze fixations ~0.2–1 s separated by saccades (https://domer.io/blog/lifelike-gaze-behavior-ai-video-workflow); ~40 phonemes map to ~10–15 visible mouth shapes, and the bilabial closures are where mismatch is visible (https://interactiveprimer.com/concepts/computer-science/computer-animation/facial-and-learning/lip-sync).
+
+### Web / slides
+□ Run the ban-list in `anti-ai-slop.md` §Web/UI and §Slides literally □ Search the copy for filler words (seamless, unlock, elevate, delve) □ Every number has a source □ No invented testimonials, logos or claims □ Titles on slides are full-sentence action titles, not labels □ Charts are native/editable with real data, one claim per data slide with a source line (https://plusai.com/blog/how-to-make-ai-slides-that-dont-look-like-ai-slop/) □ Text sits on plain backgrounds with contrast ≥ 4.5:1 (3:1 large text).
+
+## 5. Finishing order (Stage A procedure — order matters more than settings)
+
+1. **Clean + de-flicker first** — later steps amplify shimmer; 24–30 fps generations tend to be steadier than the same prompt at 60 fps.
+2. **Step resolution** — clean → 1080p → 4K only if needed; jumping small → 4K amplifies artifacts; check stills after live-action-tuned upscalers, which can invent detail.
+3. **Add camera error, subtly, in physical amounts** — grain that varies with ISO and lives in shadows/lower midtones; gradual vignette (~0.15 as a starting value); chromatic aberration on high-contrast edges near corners (~0.3–0.8) plus corner softness; halation (~0.2+) around bright sources; flare/veiling glare ONLY when a bright source is in or just out of frame; motion blur consistent with the stated shutter; slight lens distortion appropriate to the stated focal length. (Reference values from the ComfyUI PhotoFilmGrain node: gaussian grain intensity ~0.022–0.025; luminance-dependent grain ~0.1–1.0 and more realistic because it derives from image luminance like real sensor noise; adaptive grain 0.8–1.5 for portraits — https://comfy.icu/node/PhotoFilmGrain.)
+4. **Compression realism LAST** — export through the actual delivery pipeline (platform upload, target codec/bitrate) and QC *that* file.
+5. **Stills:** apply grain/aberration/vignette as a deterministic post pass rather than re-rolling generations (https://www.versely.studio/blog/grain-flare-and-vignette-against-the-ai-sheen).
+
+## 6. Honesty limits of QC
+
+- QC measures *perceived realism against real-world causes*. It does not measure, target or defeat detection systems. Detector science is documented factually in the research base (frequency-domain artifacts, pixel statistics, EXIF/provenance — https://afip.org/guides/ai-image-detection/) so reviewers understand the landscape; URI scores must never be reported as "detector-proof" or "indistinguishable" claims.
+- Where a platform or jurisdiction requires labelling synthetic media, apply the label. A QC pass is about quality, not concealment.

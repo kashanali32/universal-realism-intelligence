@@ -1,0 +1,136 @@
+# Image Generation
+
+Purpose: produce still images that read as photographs of a real moment — one camera, one lens, one light source, one place — instead of statistical-average AI renders.
+
+Depends on: `../core/realism-principles.md` (core law), `../cinematography/lenses.md`, `../cinematography/lighting.md`, `../cinematography/color-science.md`, `../materials/surface-realism.md`, `../environments/` (place construction), `../human-realism/anatomy.md` (faces, skin, hands), `../core/anti-ai-slop.md`, `../core/quality-control.md`.
+
+---
+
+## 1. The photo prompt formula (use this structure, in this order)
+
+```
+[1 SUBJECT + ACTION]   specific action/expression, age, distinguishing features
+                       — a moment, not a pose: mid-action, mid-sentence, hands occupied
++ [2 ENVIRONMENT]      foreground / midground / background layers + traces of use
+                       (see environments/ modules; add 3–5 entropy traces)
++ [3 ONE LIGHT SOURCE] direction + hardness + colour temperature (Kelvin)
+                       + what the shadows do — this source must explain EVERY
+                       shadow, highlight and catchlight in the frame
++ [4 CAMERA]           camera body + lens mm + aperture
++ [5 CAPTURE BEHAVIOUR] film stock behaviour recipe OR sensor behaviour (see §3)
++ [6 BEHAVIOUR BLOCKS] skin block and/or material block (see §4)
++ [7 ONE IMPERFECTION] exactly one deliberate flaw: cropped limb at frame edge,
+                       horizon tilted ~1°, flyaway hair, scuffed shoe, half-open door
++ [8 PARAMETERS]       aspect ratio + model parameters (see §7)
+```
+
+Rules that override everything else in the prompt:
+
+- **Ban intensifier adjectives** — `photorealistic, 8k, masterpiece, flawless, ultra-detailed, beautiful, stunning`. They push models toward CGI. Replace every adjective with a named thing: a camera, a lens, a film stock, a light source, a material, an object.
+- **Never write "studio / beautiful / cinematic lighting" without a source.** Never combine front fill + rim + bounce — three lights that cannot coexist is the classic AI glow.
+- **Specify lens + aperture + light together.** A lens name alone still yields flat AI light.
+
+## 2. Camera and lens quick reference
+
+| Choice | Effect | Use for |
+|---|---|---|
+| 24–35mm | Wide, environmental, slight edge stretch | Interiors, street, context. 35mm = reportage default |
+| 50mm | Closest to human eye, minimal distortion | Honest snapshots, environmental portraits |
+| 85mm f/1.4–f/1.8 | Flattering compression, creamy bokeh, isolation | Default for faces/portraits |
+| 100mm macro | Extreme detail, very shallow depth | Eyes, textures, products |
+| 200mm telephoto | Heavy background compression | Candid-at-a-distance |
+
+Aperture: f/1.4–1.8 razor-thin focus (portraits) · f/2.8 soft background + context · f/5.6–f/8 most of scene sharp (groups) · f/11–f/16 deep focus (landscape, architecture).
+
+Body anchors (name the capture device — it activates a whole behaviour set):
+
+- `Canon EOS R5 / Sony A7R` — clean full-frame digital.
+- `Leica M11, 35mm Summilux` — street/reportage.
+- `Hasselblad medium format` — rich tonal roll-off, editorial.
+- `shot on iPhone` — small-sensor look: deep focus, HDR tone-mapping, oversharpening, shadow noise. Use for UGC/social realism.
+
+## 3. Film stock and sensor behaviour — name + recipe (name alone is weak)
+
+Always write the behaviour, not just the stock name:
+
+| Stock | Behaviour recipe |
+|---|---|
+| Kodak Portra 400 (portrait default) | Warm natural skin, creamy highlights, soft low contrast, slightly muted greens, fine grain, soft highlight roll-off. Negate: cold blue, high contrast, oversaturated, HDR |
+| Portra 160 / 800 | 160: finer grain, bright light. 800: more grain, low-light warmth |
+| Kodak Ektar 100 | Very saturated, vivid reds/blues, crisp, very fine grain — poor for close skin (goes ruddy) |
+| Kodak Gold 200 | Consumer warm golden tones, muddy shadows, moderate grain — nostalgia/snapshot |
+| Fuji Pro 400H | Airy pastel, minty greens, cool soft highlights, low contrast, fine grain |
+| Fuji Superia 400 | Slight green cast in shadows, punchy greens, moderate grain |
+| Fuji Velvia 50 | Slide film, high saturation/contrast — landscape only |
+| CineStill 800T | Tungsten ~3200K, teal night tones, red halation around bright highlights |
+| Kodak Tri-X 400 / Ilford HP5 | B&W, visible grain, broad tonal range (Tri-X = grittier documentary) |
+| Polaroid / expired film | Warm, faded, soft, lifted shadows — only when the story calls for it |
+
+Name the mechanics too: **rolloff** (highlights fade, don't clip), **grain** (organic, scales with ISO, strongest in midtones), **halation** (glow around bright sources).
+
+If film is wrong for the brief, name sensor behaviour instead: `shot on iPhone, deep focus, HDR tone mapping, noise in shadows, slight oversharpening`.
+
+## 4. Behaviour blocks (paste and adapt)
+
+### Skin block — the strongest anti-plastic lever
+
+```
+natural visible pores (visible near nose/mouth, fading in shadow), subtle uneven
+skin texture, fine peach fuzz catching the light, slight tonal variation and
+redness around nose and cheeks, subsurface scattering in ears/nose when backlit,
+unretouched skin, small natural imperfections, a few flyaway hairs, slight facial
+asymmetry, [age-appropriate: fine lines / stubble / crow's feet that move with expression]
+```
+
+Hard rules: T-zone catches light, cheeks stay comparatively matte. Pores must NOT be uniformly sharp everywhere — etched = artificial. Teeth slightly off-white, individually varied, mouth not over-open. Eyes: ONE catchlight consistent with the key light, iris texture, moist lower lid, gaze directed at something specific.
+
+### Hands rule
+
+Keep hands simple, partially out of frame, or holding an object with a contact shadow. Never hero-frame relaxed open hands with spread fingers.
+
+### Material block pattern
+
+For each hero material, name behaviour, not the material alone: `worn leather with grain and creasing at the fold`, `brushed steel with fingerprint smudges near the handle`, `cotton shirt creased at the elbows, one cuff slightly frayed`. Materials must show memory — see `../materials/surface-realism.md`.
+
+## 5. Composition rules
+
+- Off-centre / rule-of-thirds; negative space in the gaze or movement direction.
+- Layered depth: dark foreground anchor → subject → background fading in contrast/saturation.
+- Slightly imperfect candid framing is a feature: foreground obstruction (door frame, leaf, passing silhouette) puts the camera inside the scene.
+- Centred + smiling + square-to-camera ONLY for actual ID / commercial-headshot briefs.
+
+## 6. Per-genre notes
+
+| Genre | Formula adjustments | Watch out for |
+|---|---|---|
+| Portraits | 85mm f/1.4–f/1.8; full skin block; one catchlight; gaze at a named target | Uniform pores, beauty-filter smoothness, over-white teeth |
+| Landscapes | f/11–f/16 deep focus; atmospheric haze increasing with distance; one sun angle for every shadow; Velvia/Ektar only if saturation is the brief | Perfect gradient skies, repeated identical trees/rocks, HDR look |
+| Product | 100mm macro or 50mm; surface behaviour block per material; contact shadow under the object; environment that explains the light (window, workshop) | Floating product, one sheen on every material, melting label text — composite real text in post |
+| Street | 35mm; Leica-style anchor; decisive moment (mid-stride, mid-gesture); signage small/distant/blurred or one short word | Empty clean streets, posed "candid" smiles, garbled hero signage |
+| Architecture | f/11–f/16; imperfect geometry (slight perspective convergence in wide shots); windows must vary — some lit, curtained, AC units, open; weathering streaks run DOWN from ledges | Uniform tower windows, pristine facades, repeating identical blocks |
+| Editorial | Hasselblad/medium-format anchor; Portra 400 or Pro 400H recipe; deliberate art direction (one colour story) | Generic "fashion glow", sourceless rim light |
+| Documentary stills | Available/practical light only; Tri-X/HP5 or honest digital; foreground obstruction, imperfect framing; subject unmanaged | Re-enactment gloss, studio light labelled as found reality |
+| Commercial / campaign | Clean digital body anchor; light source still motivated and singular; skin block still applies (retouched ≠ plastic) | Airbrushed skin, three-light product glow |
+| Lifestyle | Moment over pose; real location with entropy traces; mixed indoor light (cool window + warm lamp) | Showroom interiors, models holding empty mugs at camera |
+
+## 7. Per-model quick table
+
+| Model | How to prompt | Settings that matter |
+|---|---|---|
+| Midjourney V7 | Natural-language sentences, not keyword lists. Formula §1 + parameters | `--style raw` always for photos; `--s` 0–200 for realism (portraits 50–100; `--s 0 --style raw` = grain/analog feel); `--ar` 4:5 portrait, 3:2 street |
+| FLUX (incl. Krea) | Natural-language PROSE; relational staging and camera physics are understood natively. Guidance-distilled FLUX largely ignores negative prompts — write exclusions INTO the positive prompt | CFG ~3.0–3.8, DPM++ 2M Karras, 28–35 steps; photorealism LoRAs help |
+| SDXL | Weighting works: `(skin pores:1.1)`, `(shallow depth of field:1.2)`. Negatives name concrete media, not vague quality words | Native ~1024 buckets (off-bucket distorts faces); CFG 4–7 (higher crushes contrast = artificial); 25–35 steps (more = more polish to fight); photographic fine-tunes (Juggernaut XL, RealVisXL) beat base; skin-texture LoRA at 0.3–0.5 weight |
+| Amateur / iPhone-look LoRAs (Flux/Qwen/Krea) | Often beat prompting alone for social realism. Start the prompt with who holds the phone and where the light comes from | Triggers like `amateur smartphone photo, shot on iphone, hard flash, candid` at strength ~0.8–1.2 |
+
+## 8. Universal negative set (adapt to the model's negative handling in §7)
+
+```
+plastic skin, airbrushed, smooth skin, symmetrical face, CGI, 3d render,
+illustration, cartoon, anime, painting, oversaturated, HDR, flawless, beauty filter
+```
+
+For FLUX: convert this list into positive exclusions inside the prompt prose (e.g. "unretouched skin with visible pores, no beauty filter, no CGI render look").
+
+## 9. Pre-ship check (stills)
+
+Run the photo checklist in `../core/quality-control.md`: one light source explains all shadows/highlights/catchlights · skin texture uneven · hands (count, joints, contact) · signage legible-or-blurred, never almost-readable · frame edges carry grain/softness · passes at thumbnail AND at 100%. Finish grain/CA/vignette as a deterministic post pass, not by re-rolling generations.
