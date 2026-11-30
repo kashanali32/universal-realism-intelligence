@@ -153,6 +153,7 @@ v1.1 exists *because* v1.0 lost a benchmark: the failure was diagnosed (requirem
 
 ```
 SKILL.md                  Entry point — read this first
+PROMPTS.md                Copy-paste prompts that make any AI apply URI
 core/                     Principles · Decision Engine (Q0–Q10) · Prompt Discipline · Quality Control · Anti-AI-Slop
 environments/             Urban · Indoor · Natural · Aerial · Weather & Atmosphere
 human-realism/            Anatomy · Facial Expressions · Movement · Speech & Lip-Sync · Interaction
