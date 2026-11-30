@@ -2,6 +2,17 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.1] — 2026-11-30
+
+### Added
+- **Competitor distillation (the six skills ChatGPT recommends for AI realism, read in full):** prompt-discipline v1.1.1 A–H — states-not-negations with the exclusion-channel ruling; verbal-reinforcement asymmetry with the shots-vs-generations unit distinction; word allocation by predictability; the Beat contract (head → turn → tail); per-model token ceilings (Veo ~480-token truncation → 260–340-word working budget; Runway ~1,000 characters — practitioner-reported, flagged for re-verification); Punctum (one signature detail per shot); pick-two motion budget; UGC/documentary imperfection floor; P1–P6 failure taxonomy with a fixed repair order (texture last).
+- **Seedance 2.5 production rules** (video-generation §12): reference role mapping with exclusion clauses, audio markup syntax, staged event scripts with written end states and trigger-before-reaction causality — plus the **Reverse-Director** reference-analysis workflow.
+- **Three-panel character sheet** specification (anatomy): cool-grey seamless background, eyes get the most words, itemised wardrobe, new sheet per wardrobe change.
+- **Cinematography additions:** blocking by stable objects + one-side-of-the-line (composition); geometry coherence check (lenses); key-to-fill ratios in stops + named mid-shot light-change mechanisms (lighting); operator reaction delay + caused-artifact trigger table (cameras).
+
+### Notes
+- Skipped as duplicative: soul0710/cinematic (vocabulary whose operational rules URI already has). Nothing extractable: DenisHumen/cinema-skills (AI-generation techniques not yet written). All additions attributed per-source in `research/references.md` and the research log.
+
 ## [1.1.0] — 2026-11-30
 
 ### Added

@@ -82,3 +82,10 @@ Golden hour (low sun, long shadows, warm everything) is beautiful and *heavily* 
 4. Does brightness fall off with distance from it?
 5. Is the colour temperature consistent — or deliberately, plausibly mixed?
 If any answer is no, fix the light before anything else.
+
+---
+
+## v1.1.1 (2026-11-30) — Key-to-fill ratio as a stated parameter; mid-shot light changes (Cinematic Video Skill)
+
+- Specify lighting contrast numerically, in stops: **1:1** = flat, overcast, honest · **2:1** = gentle modelling, editorial · **4:1** = dramatic, shadow side still reads · **8:1+** = low-key, falls to black. A ratio is one short phrase that replaces a paragraph of mood words — and it survives prompt discipline's budget.
+- When light changes **during** a shot, name the mechanism — a passing cloud, a practical switching on, the subject crossing into a shaft of light — rather than letting the model improvise exposure drift.

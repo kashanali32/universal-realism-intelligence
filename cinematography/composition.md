@@ -68,3 +68,10 @@ At 35mm, subject smaller in a real place that tells their story beats an isolate
 ## Composition QC checklist
 
 □ Subject off-centre (unless the brief is a centred brief) □ Negative space on the gaze/movement side □ Three depth planes present and separated □ Background fades with distance □ One honest imperfection allowed (crop, tilt, intrusion) □ Moment, not pose □ Era/format anchor chosen (or deliberately none) □ Frame edges contain real-world clutter, not clean void
+
+---
+
+## v1.1.1 (2026-11-30) — Blocking by stable objects; one side of the line (nigo-studio)
+
+- Describe spatial relationships **relative to stable objects**, not the screen: inside/outside, front/back, facing direction and distance anchored to doors, tables, counters, vehicles — "the clerk always stands on the inner side of the glass counter, facing outward" — not merely screen-left/right. Screen-relative blocking breaks the moment the camera moves; object-relative blocking survives it.
+- Keep the camera on **one side of the action axis** across all stages/shots of a sequence, so characters don't flip direction between cuts.

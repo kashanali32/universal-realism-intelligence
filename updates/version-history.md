@@ -71,3 +71,6 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 - **Facial expressions:** Run 002 calibration note (dose words for skin colour accents; anchor light temperature).
 - **Benchmark:** Run 001 Trial 2 (URI v1.1) — C 83.3 vs A 79.9 vs B 74.9; camera authenticity 45→90; gates 1–2 passed, replication (gate 3) outstanding.
 - Reason: external testers and URI's own Run 001 Trial 1 showed URI-processed prompts could underperform plain briefs; diagnosis = requirement overload without priority (Aelia Vision; Pippit/T2V-CompBench; Creatide; PixVerse).
+
+## [1.1.1] — 2026-11-30
+- **Competitor distillation:** the six skills ChatGPT recommends for AI realism were read in full; 20+ techniques that passed the quality gate were integrated across prompt-discipline (v1.1.1 A–H), video-generation (§12), anatomy, composition, lenses, lighting and cameras — each attributed to its source repo. Two source conflicts (exclusions in prose; character restatement) were documented and ruled on by channel/unit instead of silently picking a winner. One repo contributed nothing new (vocabulary duplicating URI rules); one had no written AI-generation techniques yet.

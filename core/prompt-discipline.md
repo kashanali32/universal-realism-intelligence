@@ -84,3 +84,46 @@ If any answer is no, fix the prompt, not the model.
 ---
 
 *Sources: Aelia Vision, "Over-Detailed Prompts: Fix Overloaded AI Film Prompts" (2026); Pippit, "Why Long AI Video Prompts Fail and How to Fix Them" (2026, citing CVPR 2025 T2V-CompBench); Creatide AI, "Why AI Videos Ignore Prompts" (2026); PixVerse Blog, "7 AI Video Prompt Mistakes That Quietly Wreck Your Clips" (2026). Plus URI's own Benchmark Runs 001–002 (this repo). Full citations in `research/references.md`.*
+
+---
+
+## v1.1.1 Additions (2026-11-30) — distilled from six competitor skills
+
+ChatGPT's own recommendations for this problem space (realistic-video-prompting, RealShot Director, Cinematic Video Skill, Cinematic, AI Film Skills, Cinema Skills) were read in full and mined. What follows passed URI's quality gate; what duplicated URI was skipped, and two genuine conflicts are ruled on explicitly, per the update policy. Full citations in `research/references.md`.
+
+### A. States, not negations (nigo-studio R8; Cinematic Video Skill)
+In prompt **prose**, never write what must NOT appear — the negated token still gets injected ("no gun" summons the gun; "no subtitles" can summon subtitles). Write the positive state instead: "holster stays clipped, both hands empty." To remove something from a draft, delete the sentence that caused it rather than adding a "don't."
+**Ruling on the exclusion conflict:** HiAPI's skill *requires* ≥3 explicit exclusions per camera section. Both rules are kept, separated by channel: exclusions belong in the model's **negative-prompt parameter** or a clearly separated negative block where the model supports one — prose stays positive. Where a model has no negative channel, convert each exclusion to its positive state.
+
+### B. Verbal-reinforcement asymmetry (nigo-studio R1) — with the unit distinction
+- **Characters:** across separate generations/takes, re-state the reference's persistent traits in words (hairstyle, clothing, distinguishing gear), exactly as shown, never contradicting the reference. Verbal restatement is what holds identity across takes.
+- **Scenery:** do the reverse — assign the reference its role and write motion *through* the space without re-describing its details; re-described scenery gets re-drawn on the prompt's terms and drifts.
+- **Unit distinction (resolves the RealShot tension):** inside ONE multi-shot prompt, define the character once and refer back — re-describing from scratch per shot encourages drift. Across separate generations, restate in full. The rule flips with the unit.
+
+### C. Word allocation by predictability (nigo-studio R2, R5, R11)
+- Write **motion, not outcomes**: never double an action with its visual result ("walks to the far door" + "recedes, growing smaller") — outcome words become exaggerated performance goals.
+- **Delegate predictable physics** (weight shift, cloth, dust) to 1–2 words ("with full weight transfer"); spend 1–3 explicit sentences only on what no viewer could guess (a feint, a deliberate miss, who is winning).
+- **Speed is rendered, not effort-worded:** "sprints with explosive power" still reads as jogging. Instead: bring the background closer, let one foreground object cross once, clip the subject at the frame edge, state the motion blur.
+
+### D. The Beat contract — head → turn → tail (Cinematic Video Skill)
+Every shot prompt names three things: what is true at the **head**, the single **TURN** (the change), and what is true at the **tail** — "She is scanning the shelf; she finds it; her hand stops and her shoulders drop." If you cannot name the turn, you have an animated photo, not a shot. This block is the **last thing cut** when trimming to budget — it outranks texture.
+
+### E. Per-model token ceilings (Cinematic Video Skill — practitioner-reported, flagged for re-verification)
+Requirement budgets (§2) count *demands*; models also cut *text*. Veo silently truncates input at ~480 tokens — and the tail is where imperfections and grade live, so they are what gets lost; working budget **260–340 words**. Runway is stricter (~1,000 characters). When over budget, cut the least load-bearing sentence — never the beat, the imperfections or the signature detail.
+
+### F. Punctum — one signature detail per shot (Cinematic Video Skill)
+Include exactly **one** small, specific, faintly irrational detail that makes this shot *this* shot — "a child's drawing taped inside the equipment door", "a wedding ring worn over a work glove." It is not a flaw and not an entropy trace; it is a fact with a story behind it, and it is what stops a shot reading as stock. Exactly one — more becomes clutter. (Sits at Tier 3, alongside the entropy pass, and is protected like it.)
+
+### G. Two refinements to existing rules
+- **Pick-two motion budget:** when a scene legitimately needs more movement than one primary motion, camera, subject and environment may move — **pick any two**; the third stays still. (A bounded relaxation of §2, not a repeal.)
+- **Imperfection floor for UGC/documentary tiers:** restraint dosing (§5) caps *accents and colour*. For phone-footage and documentary tiers the commoner failure is under-flawing: hold a floor of ~5 *caused* flaws per shot (≥2 of them motion-specific) on those tiers. Ceiling for accents, floor for caused flaws — different dials, no conflict.
+
+### H. Failure taxonomy P1–P6 with a fixed repair order (RealShot Director, Mode F)
+Classify a failed generation before touching the prompt:
+- **P1 Performance** — constant smiling, choreographed gestures → reduce acting instructions; add gaze-away and interrupted micro-actions; let the subject ignore the camera.
+- **P2 Camera** — floating/perfect framing → script operator behaviour and latency (see `../cinematography/cameras.md`).
+- **P3 Optical** — focus/exposure behaviour wrong → restate the device and its artifact bundle.
+- **P4 Motion** — floaty, weightless → delegate physics in 1–2 words (§C); slow the action.
+- **P5 Continuity** — identity/geometry drift → locks, references, shorter shots.
+- **P6 Narrative Overload** — too much story → **cut 30–50% of the actions**; ceiling of **4–6 beats per 15 s**.
+Repairs are applied in this strict order: **performance → action density → camera → continuity → focus/exposure → texture LAST** — texture defects cannot rescue unnatural acting. This extends the §7 library: diagnose by class first, then use the symptom table.

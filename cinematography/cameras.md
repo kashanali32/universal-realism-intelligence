@@ -87,3 +87,19 @@ One grammar per shot. Mixing grammars inside one shot is an AI tell.
 - ❌ Drone shots with instant direction changes or no inertia.
 - ❌ Perfectly clean phone footage at night (real phones get noisy, smeary, focus-hunting).
 - ❌ Specifying the device but contradicting it ("shot on iPhone, shallow depth of field, creamy bokeh").
+
+---
+
+## v1.1.1 (2026-11-30) — Operator reaction delay; caused-artifact triggers (RealShot Director; HiAPI camera-aesthetics)
+
+**Operator reaction delay.** Build handheld timelines beat by beat with three lines per beat: subject action + CAMERA RESPONSE + environment response (max one realism detail per beat). The camera response is scripted *latency*, not just shake: "she turns unexpectedly; the operator reacts late, reframes after half a second, and autofocus briefly lands on the wall behind her before returning to her face." QC question: *is the camera operator described as a participant, rather than an invisible perfect camera?*
+
+**Caused-artifact triggers (lookup form of URI's founding law).** Imperfections must be *caused by events* in the shot — reuse a few causal artifacts rather than decorating randomly:
+
+| Event in the shot | Artifact it causes |
+|---|---|
+| Subject crosses a bright doorway | Exposure correction (brief over/under-exposure) |
+| Foreground object crosses the lens | Focus displacement / focus hunt |
+| Operator runs or climbs | Handling vibration, frame bounce |
+| Weak-network / webcam context | Block breakup, bitrate smearing |
+| Subject turns fast | Motion blur on the turn, stabilisation lag |

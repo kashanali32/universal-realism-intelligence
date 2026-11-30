@@ -87,3 +87,9 @@ focus falling off within millimetres
 - ❌ Perfect sharpness to all four corners on a fast wide-open lens.
 - ❌ Wide lens used from far away (nothing happens — wide must be close) or telephoto claimed from two metres (impossible framing).
 - ❌ Flare, CA, vignette and distortion all stacked — pick the one or two the device/aperture actually produces.
+
+---
+
+## v1.1.1 (2026-11-30) — The geometry coherence check (nigo-studio R10)
+
+Lens, shot size, subject distance and subject spacing form ONE geometry and must be mutually possible: a 40mm lens cannot hold two people 4 m apart in a waist-up two-shot. **Pre-flight test:** for any prompt naming a focal length plus a multi-subject framing, check the geometry can physically exist. When it doesn't work, change the shot size — not the adjectives.

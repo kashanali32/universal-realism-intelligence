@@ -73,3 +73,17 @@ age-appropriate fine lines that move with expression
 - Hair reacts to the world: wind moves hair + cloth + trees in ONE direction; humidity frizzes; hats flatten the crown; static lifts fine hairs near synthetic fabric.
 - Wet hair darkens, clumps into points, and sticks to skin — it does not stay fluffy.
 - Facial hair: stubble has direction and patchiness (denser on chin/upper lip, sparse on cheeks); beards compress where a hand or collar presses them.
+
+---
+
+## v1.1.1 (2026-11-30) — The three-panel character sheet (nigo-studio, character-consistency)
+
+The identity artefact that feeds every consistency lock: generate ONE 16:9 sheet from a locked close-up —
+- **Left panel:** bust-up front view, ~45% of the sheet's width.
+- **Centre panel:** full-body front, ~90% of panel height.
+- **Right panel:** full-body rear view.
+- Background: seamless **cool grey** (white clips highlights and destabilises identity), even studio light, **no film grade baked in** — a neutral sheet composites into any scene.
+- **Eyes get the most words** — identity lives in the eyes.
+- The outfit is written **item by item** (garment, material, colour, wear), because the full-body panels are built entirely from that text.
+- A wardrobe change means a **new sheet**, never an ad-hoc description mid-sequence.
+- Ship the sheet with a fixed role line: *"@Image 1 defines NAME's facial features, hairstyle, and clothing. Do not use the grey background or the panel layout."*

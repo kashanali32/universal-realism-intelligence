@@ -159,3 +159,22 @@ The model table earlier in this module predates the October–November 2026 rele
 3. **Targeted edits industrialise subtract-before-add.** Kling 4.0's expression/camera-only edits and Gemini Omni's multi-turn editing let you change **one variable per iteration** (prompt-discipline §8) without re-rolling the whole shot — the previous workflow (regenerate everything, hope the good parts survive) is obsolete on these models.
 
 *Sources: AI-0 November 2026 release roundup (ai0.sevensoft.net); The Brief Script AI video news tracker (updated Nov 22, 2026); AIVeed realism ranking citing Artificial Analysis Video Arena (Nov 2026); Kuaishou/Kling release notes as summarised therein. Vendor capability claims are as-reported; arena rankings are the load-bearing evidence.*
+
+---
+
+## §12 (2026-11-30) — Seedance 2.5 production rules (nigo-studio, distilled from production retakes) + the Reverse-Director workflow
+
+### Reference role mapping with exclusion clauses (Seedance reference-to-video)
+One line per reference, naming what it defines AND what to ignore: *"@Image 1 defines the man's facial features, hairstyle, and clothing. Do not use the image background."* Hard rules:
+- A single-person reference must never define two characters who appear together.
+- An environment reference is design material, not a viewpoint. When the camera must not copy it, add the explicit sentence: *"@Image 2 is a style reference only, not a fixed keyframe; the model extends the world and the subject moves through real space."*
+- Number roles in the user's upload order, and tell the user to attach files in that order.
+
+### Seedance audio markup
+When audio types must be distinguished in a Seedance prompt: `()` = music, `<>` = sound effects, `{}` = dialogue, `【】` = subtitles. Dialogue discipline: only the user's exact words are speakable — never invent a line from a described intention. Give each speaker a one-line voice description and close with an exclusivity line: *"The man says in a low, worn voice, {Stay down.} Only the man speaks."*
+
+### Staged event script format
+Structure multi-event prompts as **stages**: each stage carries exactly ONE primary change and ends in a written, observable **end state** ("End state: the first pursuer lies slumped against the wall"); the next stage opens by continuing from that state. Inside a stage, a reaction's visible **trigger is written BEFORE the reaction** ("seeing the first man fall, the second reaches for his holster") — a reaction without a trigger is where causality breaks. Never invent numeric time ranges to fill a duration; if events get dense, merge stages instead of subdividing. The final stage ends on a short **held state** (settled pose, released hands) to protect the cut point and stop the model inventing one more event.
+
+### The Reverse-Director workflow (adapted from RealShot Director, Mode E)
+To learn from a real reference video: extract its "Director DNA" across six systems — subject, scene, camera, temporal pattern, realism signature, AI-risk points — then rebuild it as a reusable prompt with replaceable `[variables]`. When fidelity conflicts, the priority order is: **camera behaviour > pacing > human behaviour > lighting response > framing imperfections**. This is URI's analysis protocol for reference footage (distinct from generation): analyse first, generate second.
