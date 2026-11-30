@@ -2,6 +2,15 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.2] — 2026-11-30
+
+### Fixed
+- **Video drift, finding 1 — skin colour accents amplify over the clip (Benchmark Run 001, Trial 3):** "one cheek slightly redder" grew frame by frame and the face broadened by 9 s; the low-intensity dose rule from v1.1 (Run 002, stills) does not hold across a clip. New rule in `core/prompt-discipline.md` §5 and `human-realism/facial-expressions.md`: for **video** prompts, drop skin colour accents entirely (preferred) or anchor them as constant across time ("the same faint redness on one cheek in every frame, never growing, never spreading"). Dose words remain the **image** rule only.
+- **Video drift, finding 2 — closing expression escalates (Benchmark Run 001, Trial 3):** a specified "small half-smile" became an eyes-closed laugh at the tail. New rule in `core/prompt-discipline.md` §D (Beat contract) and `human-realism/facial-expressions.md` §6: write the tail as a **settled state with eyes open** — "eyes stay open, small closed-lip smile, face relaxed" — a state the clip can hold, not a peak it can overshoot. Both findings also added to the §7 failure-mode library.
+
+### Notes
+- Local only — **not yet pushed to GitHub**; push awaits the owner's approval tap, per the v1.1.0/v1.1.1 pattern. Next step after push: Trial 4 re-run of the same vlog brief with v1.1.2 to test whether the two fixes restore URI's margin (Trial 3 was a tie: D 80.7 vs E 80.4). Gate 3 (≥3-trial replication) and blind review still outstanding.
+
 ## [1.1.1] — 2026-11-30
 
 ### Added

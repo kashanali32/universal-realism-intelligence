@@ -72,5 +72,9 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 - **Benchmark:** Run 001 Trial 2 (URI v1.1) — C 83.3 vs A 79.9 vs B 74.9; camera authenticity 45→90; gates 1–2 passed, replication (gate 3) outstanding.
 - Reason: external testers and URI's own Run 001 Trial 1 showed URI-processed prompts could underperform plain briefs; diagnosis = requirement overload without priority (Aelia Vision; Pippit/T2V-CompBench; Creatide; PixVerse).
 
+## [1.1.2] — 2026-11-30
+- **Corrections (from Benchmark Run 001, Trial 3 — a tie, D 80.7 vs E 80.4):** (1) video skin-colour accents amplify frame by frame — new drop-or-anchor rule for video prompts in `core/prompt-discipline.md` §5 (dose words stay image-only); (2) closing expressions escalate — new settled, eyes-open tail rule in prompt-discipline §D and `human-realism/facial-expressions.md` §6 + v1.1.2 calibration note. Both findings added to the §7 failure-mode library.
+- **Status:** local only, GitHub push pending owner approval. Next: Trial 4 re-run of the same vlog brief to test the fixes.
+
 ## [1.1.1] — 2026-11-30
 - **Competitor distillation:** the six skills ChatGPT recommends for AI realism were read in full; 20+ techniques that passed the quality gate were integrated across prompt-discipline (v1.1.1 A–H), video-generation (§12), anatomy, composition, lenses, lighting and cameras — each attributed to its source repo. Two source conflicts (exclusions in prose; character restatement) were documented and ruled on by channel/unit instead of silently picking a winner. One repo contributed nothing new (vocabulary duplicating URI rules); one had no written AI-generation techniques yet.

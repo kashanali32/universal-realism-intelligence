@@ -119,6 +119,7 @@ catches — she ends with a small, wet smile."
 - **Mask face:** expression appears full-strength in one frame and vanishes the same way. Fix: build in (ignite one side → spread) and decay out over ~0.5–1 s.
 - **Label acting:** prompt said "very happy" and the face grins statically for 8 s. Fix: §4 method — tells + transition, 4–6 s max.
 - **Symmetry snap:** both brows, both mouth corners moving identically. Fix: §3 asymmetry prompts.
+- **Escalating tail (v1.1.2):** a small closing expression grows into a bigger one by the final frame (half-smile → eyes-closed laugh). Fix: write the tail as a settled, eyes-open state — "eyes stay open, small closed-lip smile, face relaxed" (see v1.1.2 note above).
 
 ---
 
@@ -126,3 +127,8 @@ catches — she ends with a small, wet smile."
 
 - **Skin colour accents need dose words.** In Run 002 the brief's "cold-reddened cheeks" rendered at sunburn intensity and cost the URI image its colour dimension. Specify accents at low intensity ("a hint of redness on the cheekbones and nose") and re-check at QC. Full rule: `core/prompt-discipline.md` §5.
 - **Anchor the light.** When a brief fixes lighting (overcast, dawn, tungsten), restate temperature and direction in the prompt's stage block; unanchored light drifts warmer and more directional than the brief.
+
+## v1.1.2 Calibration note (2026-11-30, from Benchmark Run 001, Trial 3 — video drift)
+
+- **Video amplifies skin colour accents over time.** "One cheek slightly redder" grew frame by frame and the face broadened by 9 s — dose words, which work for stills, do not hold across a clip. For video prompts, drop the accent or anchor it as constant across time. Full rule: `core/prompt-discipline.md` §5.
+- **Closing expressions escalate.** A specified "small half-smile" became an eyes-closed laugh at the tail. Write every closing expression as a settled, eyes-open state: "eyes stay open, small closed-lip smile, face relaxed." Full rule: `core/prompt-discipline.md` §D (Beat contract tail).

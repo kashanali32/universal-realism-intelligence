@@ -43,6 +43,7 @@ URI v1.0 specified performance numerically (blinks 15–20/min, glances held 0.6
 ## 5. Restraint defaults (calibration, from Benchmark Run 002)
 
 - **Colour accents on skin** (cold-reddened cheeks, sunburn, flush) are specified at **low intensity** ("a hint of", "slightly") — v1.0's unqualified wording rendered sunburn-strength redness.
+- **v1.1.2 video amendment — drop or anchor, never dose alone (Benchmark Run 001, Trial 3, 2026-11-30):** in **video** prompts, low-intensity dose words are NOT enough — "one cheek slightly redder" amplified frame by frame across the clip and the face broadened by the end (the Run 002 calibration flaw repeating on a new surface, now with a time axis). For selfie-vlog / video prompts, either **drop skin colour accents entirely** (preferred — the accent buys little and costs the colour and temporal-consistency dimensions) or **anchor the accent as constant across time** ("the same faint redness on one cheek in every frame, never growing, never spreading"). The low-intensity dose rule above remains the **image** rule only; video gets the drop-or-anchor rule.
 - **When the brief fixes the light** (e.g. "overcast dawn"), restate its colour temperature and direction in tier 2 even if it feels redundant; unanchored, models drift toward warmer, more directional "prettier" light.
 - Every imperfection is dosed: an imperfection noticed before the subject is overdone (Decision Engine Q7) — under discipline, dose words are mandatory for tier-3/4 items.
 
@@ -62,6 +63,8 @@ URI v1.0 specified performance numerically (blinks 15–20/min, glances held 0.6
 | Face warps in final seconds | Long clip + close framing + heavy motion stack | Shorten the shot; end on a wider or calmer frame; cut tier-4 motion notes |
 | Hands break during a task | Fast/complex hand action + both hands + close-up | Slow the action, one hand + prop, camera locked (Decision Engine Q9 design fix) |
 | Skin looks sunburned / colour too strong | Unqualified colour-accent wording | Apply §5 restraint defaults |
+| Skin colour accent grows across the clip; face broadens by the end (video) | Dose words alone — video amplifies a "slight" accent frame by frame (Run 001 Trial 3) | v1.1.2: drop the accent from video prompts, or anchor it constant across time (§5) |
+| Closing expression escalates (half-smile → eyes-closed laugh) | Tail written as a small expression the model can overshoot | v1.1.2: write the tail as a settled, eyes-open state — "eyes stay open, small closed-lip smile, face relaxed" (§D) |
 | Light warmer/prettier than brief | Unanchored light description | Restate temperature + direction in tier 2 (§5) |
 | Model ignores the one thing that mattered | It was mid-prompt, surrounded by equals | Move it to sentence 1–2; delete two lower-tier items (PixVerse: the opening carries the weight) |
 | Output got WORSE after adding a fix | Fixes stacked without removing anything | **Subtract before you add** (§8) |
@@ -107,6 +110,7 @@ In prompt **prose**, never write what must NOT appear — the negated token stil
 
 ### D. The Beat contract — head → turn → tail (Cinematic Video Skill)
 Every shot prompt names three things: what is true at the **head**, the single **TURN** (the change), and what is true at the **tail** — "She is scanning the shelf; she finds it; her hand stops and her shoulders drop." If you cannot name the turn, you have an animated photo, not a shot. This block is the **last thing cut** when trimming to budget — it outranks texture.
+**v1.1.2 tail rule (Benchmark Run 001, Trial 3, 2026-11-30):** the tail must be written as a **settled state with eyes open**, never as a small expression the model can escalate — a specified "small half-smile" became an eyes-closed laugh that broadened the face by the final frame. Write it as: "eyes stay open, small closed-lip smile, face relaxed" — a state the clip can hold, not a peak it can overshoot.
 
 ### E. Per-model token ceilings (Cinematic Video Skill — practitioner-reported, flagged for re-verification)
 Requirement budgets (§2) count *demands*; models also cut *text*. Veo silently truncates input at ~480 tokens — and the tail is where imperfections and grade live, so they are what gets lost; working budget **260–340 words**. Runway is stricter (~1,000 characters). When over budget, cut the least load-bearing sentence — never the beat, the imperfections or the signature detail.
