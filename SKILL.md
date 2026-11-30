@@ -22,7 +22,8 @@
 | Need | Load |
 |---|---|
 | Foundations, the six laws, cause-and-effect | `core/realism-principles.md` |
-| Pre-generation evaluation (10 questions) | `core/realism-decision-engine.md` |
+| Pre-generation evaluation (10 questions + Q0) | `core/realism-decision-engine.md` |
+| Prompt discipline: priority stack, budgets, failure modes | `core/prompt-discipline.md` |
 | Scoring, checklists, finishing order | `core/quality-control.md` |
 | Tell catalogue: cause → fix; never-auto-apply list | `core/anti-ai-slop.md` |
 | Cities, streets, towers, transport, markets | `environments/urban.md` |

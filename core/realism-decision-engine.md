@@ -102,3 +102,16 @@
 ## Output of the engine
 
 A one-paragraph constraint brief (medium + tier, context facts, device/design choice, cause-and-effect pairs, behaviour script, imperfection set, lock-list, risk list, QC route) that is pasted into — or held alongside — the generation prompt. Generation without this brief is how the statistical average gets in.
+
+---
+
+## v1.1 Amendment (2026-11-30) — Q0: The Camera-Relationship Lock, and the Priority Stack
+
+Benchmark Run 001 proved the 10 questions are not sufficient: the v1.0 URI prompt answered all ten and still produced a vlogger filmed in third person, holding the phone to his ear. The missing step runs **before** Q1:
+
+**Q0. What is the camera's relationship to the subject?**
+- State, in one sentence, who or what the camera *is*: the subject's own front camera (we see what the phone sees), a second person filming, a fixed tripod, a drone, CCTV. State who holds it, where it points, and whom the subject addresses.
+- For self-recorded content the lock sentence is mandatory and goes in the **first 1–2 sentences of the prompt**, e.g.: *"He holds the phone out in front of him, front camera facing him — we see exactly what his phone sees, and he speaks into the lens."*
+- If the output's camera relationship is wrong, the output fails regardless of every other score (see the acceptance gates in `quality-control.md`).
+
+**The Priority Stack (also new in v1.1):** after answering Q1–Q10, sort every resulting constraint into the four tiers defined in `prompt-discipline.md` (Core / Stage / Life / Texture) and enforce that module's requirement budget before generating. The engine decides *what is true*; prompt discipline decides *what the model can actually hold*. Generation skips the stack only when the shot is trivially simple.

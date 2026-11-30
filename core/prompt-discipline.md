@@ -1,0 +1,86 @@
+# Prompt Discipline — The v1.1 Core Upgrade
+
+**Added 2026-11-30 (URI v1.1.0).** This module exists because of a measured failure, not a theory: in Benchmark Run 001, the URI-processed prompt *lost* to the plain baseline (74.9 vs 79.9) even while winning 6 of 12 quality dimensions. The texture instructions worked; the prompt as a whole failed, because it asked the model to satisfy ~40 simultaneous requirements with no stated priority — and the model resolved the overload by picking the most statistically typical interpretation (a man on a phone call) over the brief's actual core (a man filming himself). External testers reported the same pattern: URI ON produced *worse* results than URI OFF. This module is the fix, and it now outranks every other module: **no generation leaves URI without passing through prompt discipline.**
+
+**The principle:** generative models do not execute prompts like rule engines; they pattern-match toward the most plausible output (Creatide, 2026). Every added requirement competes with every other (Pippit, 2026, citing CVPR 2025 T2V-CompBench on compositional generation difficulty). Length is not the problem — *requirement load and missing priority* are (Aelia Vision, 2026). A prompt fails when its core instruction can be outvoted.
+
+---
+
+## 1. The Priority Stack (apply to every prompt, every medium)
+
+Rank every candidate instruction before writing the prompt. Higher tiers are never sacrificed for lower ones.
+
+| Tier | Contents | Rule |
+|---|---|---|
+| **1 — Core (never cut, never bury)** | Subject identity • **camera relationship** (who/what the camera is, who holds it, what it sees) • the ONE primary action | Written in the **first 1–2 sentences**. If the model remembers nothing else, it must remember this. |
+| **2 — Stage** | Setting/context facts • the single light source and its direction/quality | One short block. Facts, not adjectives. |
+| **3 — Life** | 3–5 entropy details (URI entropy pass) • material behaviours that carry the scene | Specific and few. These are URI's proven wins — keep them, cap them. |
+| **4 — Texture** | Skin micro-detail, grain, micro-motion, gaze/blink behaviour | **Only if budget remains** (§2). Written qualitatively (§4). First thing cut when a generation fails. |
+
+If an instruction cannot be assigned a tier, it does not go in the prompt.
+
+## 2. Requirement budgets (hard caps)
+
+- **Video, one shot:** ≤ **7 hard requirements** total across tiers 1–3, plus ≤ 3 tier-4 texture notes. One subject, one primary action, one camera behaviour, one readable ending state (Pippit, 2026).
+- **Image:** ≤ **10 hard requirements**; a still can absorb more than motion can (PixVerse, 2026).
+- **Sequences:** the budget applies **per shot**, not per sequence. Split scenes into shots instead of stacking requirements (Aelia Vision, 2026).
+- **Quality fluff is banned at every tier:** "ultra-realistic, 8k, masterpiece, flawless, high quality" consume budget and push toward the CGI average (founding research). Replace with tier-2 facts.
+
+## 3. Front-loading and structure
+
+- Video models weight the opening most; the clearest statement of the core action survives the full clip (PixVerse, 2026). Tier 1 goes first, in plain words, before any style language.
+- Chronological order for actions: describe events in the order they happen on screen (Creatide, 2026).
+- One camera behaviour per shot. Opposing instructions (dolly-in + handheld shake, deep focus + shallow bokeh, two light directions) are conflicts, not richness — run the **conflict scan** before generating: list every camera, focus, light and motion instruction and delete one of each opposing pair.
+
+## 4. Numbers discipline
+
+URI v1.0 specified performance numerically (blinks 15–20/min, glances held 0.6 s, gaze 60% on lens). Models cannot execute numeric choreography; the numbers consume budget and create pseudo-requirements the model "satisfies" by distorting something else.
+
+- **In prompts:** convert numbers to qualitative beats — "looks into the lens most of the time, glances once at the balcony, then back", "blinks naturally at the ends of phrases".
+- **Numbers stay only where the model exposes them as parameters** (duration, aspect ratio, seed) or in reference-driven tools (Sora Characters clip length, etc.).
+- The numeric science remains in the human-realism modules — as *evaluation* knowledge for QC (what to check in the output), not as prompt text.
+
+## 5. Restraint defaults (calibration, from Benchmark Run 002)
+
+- **Colour accents on skin** (cold-reddened cheeks, sunburn, flush) are specified at **low intensity** ("a hint of", "slightly") — v1.0's unqualified wording rendered sunburn-strength redness.
+- **When the brief fixes the light** (e.g. "overcast dawn"), restate its colour temperature and direction in tier 2 even if it feels redundant; unanchored, models drift toward warmer, more directional "prettier" light.
+- Every imperfection is dosed: an imperfection noticed before the subject is overdone (Decision Engine Q7) — under discipline, dose words are mandatory for tier-3/4 items.
+
+## 6. Mode rules
+
+- **Text-to-video:** the prompt must carry the scene (tiers 1–3 in full).
+- **Image-to-video:** the still already carries identity, setting and light — the prompt shrinks to **motion + camera + what must not change**. Re-describing the image wastes budget and fights the reference (reference-over-text prioritisation, Creatide 2026). Tier 1 becomes: the action + the camera relationship + the lock sentence.
+- **Video-to-video / character tools:** identity comes from the reference; prompt carries action and scene changes only.
+
+## 7. Failure-mode library (symptom → cause → fix)
+
+| Symptom in output | Likely cause | Fix (in this order) |
+|---|---|---|
+| Right scene, wrong event (vlogger "on a phone call") | Camera relationship never locked; core outvoted | Add the Camera-Relationship Lock (Decision Engine Q0) in sentence 1–2; cut tier-4 until core holds |
+| Subject changes clothes/face mid-clip | Too many actions or cuts in one generation; identity stated once, late | Front-load identity; one action per shot; lock still first (I2V) |
+| Everything present, scene feels confused/generic | Requirement overload; no priority | Rebuild with the stack: ≤7 hard requirements; delete duplicates and fluff first |
+| Face warps in final seconds | Long clip + close framing + heavy motion stack | Shorten the shot; end on a wider or calmer frame; cut tier-4 motion notes |
+| Hands break during a task | Fast/complex hand action + both hands + close-up | Slow the action, one hand + prop, camera locked (Decision Engine Q9 design fix) |
+| Skin looks sunburned / colour too strong | Unqualified colour-accent wording | Apply §5 restraint defaults |
+| Light warmer/prettier than brief | Unanchored light description | Restate temperature + direction in tier 2 (§5) |
+| Model ignores the one thing that mattered | It was mid-prompt, surrounded by equals | Move it to sentence 1–2; delete two lower-tier items (PixVerse: the opening carries the weight) |
+| Output got WORSE after adding a fix | Fixes stacked without removing anything | **Subtract before you add** (§8) |
+
+## 8. The subtract-before-add loop (iteration rule)
+
+When a generation fails: (1) name the failing dimension; (2) **remove** the lowest-tier requirements that compete with it; (3) change **one thing** per iteration (per the Sora 2 guide discipline, v1.0.1); (4) only re-add a detail after the core holds for a full generation. Never respond to a failure by making the prompt longer. A prompt that grows on every retry is the failure mode this module exists to kill.
+
+## 9. Pre-flight checklist (30 seconds, every generation)
+
+1. Tier 1 in the first two sentences? Camera relationship locked (Q0)?
+2. Hard requirements within budget (§2)? One action, one camera behaviour?
+3. Conflict scan done (camera/focus/light/motion pairs)?
+4. Numbers converted to beats (§4)? Fluff words deleted?
+5. Restraint doses on accents and imperfections (§5)?
+6. Mode rule applied (§6) — not re-describing a reference image?
+
+If any answer is no, fix the prompt, not the model.
+
+---
+
+*Sources: Aelia Vision, "Over-Detailed Prompts: Fix Overloaded AI Film Prompts" (2026); Pippit, "Why Long AI Video Prompts Fail and How to Fix Them" (2026, citing CVPR 2025 T2V-CompBench); Creatide AI, "Why AI Videos Ignore Prompts" (2026); PixVerse Blog, "7 AI Video Prompt Mistakes That Quietly Wreck Your Clips" (2026). Plus URI's own Benchmark Runs 001–002 (this repo). Full citations in `research/references.md`.*

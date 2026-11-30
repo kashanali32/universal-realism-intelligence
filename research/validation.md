@@ -107,3 +107,14 @@ Each task states the brief to test. "Naive brief" = the WITHOUT-URI prompt; "URI
 - Aggregate claims ("URI improves X by Y") may only be made over ≥ 5 completed runs of the same task/model class, with the run index linked.
 - Re-run benchmarks after major URI versions and after major model releases; keep old results, dated — never overwrite history.
 - If a task has never been run, its status is **NOT TESTED**. That is the correct and complete statement.
+
+---
+
+## 6. Acceptance protocol (v1.1, added 2026-11-30)
+
+Prompted by external tester reports that URI-processed prompts sometimes produced *worse* output than plain briefs, and confirmed by this project's own Run 001 Trial 1 (URI 74.9 vs baseline 79.9). From v1.1 onward:
+
+- Every URI version that changes prompt construction (a MINOR or MAJOR bump) must be validated on at least one preserved benchmark brief per affected medium before the version is described as an improvement anywhere in this repo.
+- Validation = the §2 A/B protocol **plus** the acceptance gates in `core/quality-control.md` (v1.1 addendum): no critical failure, net win, ≥ 3 trials, regression rule.
+- The v1.1 hypothesis under test: the failure mechanism is **requirement overload without priority** (see `core/prompt-discipline.md`). Run 001 Trial 2 (URI v1.1 prompt, same brief) is the first gated test; its result — win or lose — is recorded in `benchmark-runs/run-001/SCORECARD.md`.
+- External tester feedback is logged in the research log with the same standing as internal runs: what was tested, on which model if known, and what failed. Unverifiable reports are logged as reports, not as results.

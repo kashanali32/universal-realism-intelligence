@@ -119,3 +119,10 @@ catches — she ends with a small, wet smile."
 - **Mask face:** expression appears full-strength in one frame and vanishes the same way. Fix: build in (ignite one side → spread) and decay out over ~0.5–1 s.
 - **Label acting:** prompt said "very happy" and the face grins statically for 8 s. Fix: §4 method — tells + transition, 4–6 s max.
 - **Symmetry snap:** both brows, both mouth corners moving identically. Fix: §3 asymmetry prompts.
+
+---
+
+## v1.1 Calibration note (2026-11-30, from Benchmark Run 002)
+
+- **Skin colour accents need dose words.** In Run 002 the brief's "cold-reddened cheeks" rendered at sunburn intensity and cost the URI image its colour dimension. Specify accents at low intensity ("a hint of redness on the cheekbones and nose") and re-check at QC. Full rule: `core/prompt-discipline.md` §5.
+- **Anchor the light.** When a brief fixes lighting (overcast, dawn, tungsten), restate temperature and direction in the prompt's stage block; unanchored light drifts warmer and more directional than the brief.

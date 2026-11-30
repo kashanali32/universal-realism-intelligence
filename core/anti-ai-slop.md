@@ -117,3 +117,26 @@ These are *tools with indications*, not defaults. Applying any of them without a
 - **Beauty retouching / skin smoothing** — never for realism briefs; it is the single most reliable plastic-skin cause.
 
 **Rule:** before applying anything on this list, write the justification in one sentence naming the physical cause or the production style. If the sentence can't be written, don't apply it.
+
+---
+
+## v1.1 Addendum (2026-11-30) — The two families of tells, measured
+
+A 2026 practitioner study (Hiroska) scored 37 generated shots against professionally shot film on VBench and found the generated footage was *cleaner than the real film on every axis* — less flicker, smoother motion, higher per-frame quality. The real film's lowest scores came from its most physical shots (sparks, fast moves, glitches). **The deepest tell is not bad quality; it is the absence of the small imperfections a real camera records.** The same study splits the give-aways into two families, which organise URI's fixes:
+
+**Family 1 — Too-clean tells (fix: add the *caused* imperfection, at generation time)**
+- Poreless, evenly lit "product photograph" skin → multi-scale skin block (founding module); skin must also *move* — wrinkles forming around eyes/mouth when smiling or speaking (Duchenne markers); static skin during expression is itself a tell.
+- Light with no source; everything rim-lit; golden hour indoors → one motivated source, stated direction (Decision Engine Q5).
+- Saturation/contrast turned up "because finished" → neutral colour discipline; muted phone palette for UGC tiers.
+- Sets and wardrobe too coordinated; nothing out of place → entropy pass, 3–5 mundane traces (Tier 3 under prompt discipline).
+- The floating camera → name a carried/locked capture device and its artifact bundle; a gliding move with no operator is a tell.
+
+**Family 2 — Wrong-fact tells (fix: reduce the model's chances to be wrong)**
+- Counts that change (fingers, teeth, chair legs, people at a table) and objects that quietly fix themselves mid-clip → fewer simultaneous hard elements; hands at rest or on props; short shots (see below).
+- A face at 4 s that is not quite the face at 0 s → identity front-loaded; lock the still first (I2V); one action per shot.
+- Garbled or morphing text → signage small/distant/blurred, or composite text in post.
+- Reflections that don't match the scene → state what the reflective surface must mirror (the facades opposite), not just "realistic reflections".
+
+**Temporal window note:** video diffusion models hold a short temporal latent window (commonly ~8–16 frames of direct conditioning; DopePics technical survey, 2026) — beyond it, identity and geometry drift is structural, not a prompting failure. This is the technical root of URI's standing rule: **short shots edited together beat long single generations**, and per-shot budgets (prompt-discipline §2) apply per shot, not per scene.
+
+**Scope note:** every fix above is a *generation-time realism* fix — it makes the output truer to how real footage behaves. URI does not catalogue or teach detector-evasion, watermark/provenance removal, or metadata manipulation; detection and provenance are covered factually in `research/references.md` §11 so creators understand the landscape and keep required disclosure intact.

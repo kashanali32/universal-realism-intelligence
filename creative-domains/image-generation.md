@@ -135,3 +135,11 @@ For FLUX: convert this list into positive exclusions inside the prompt prose (e.
 ## 9. Pre-ship check (stills)
 
 Run the photo checklist in `../core/quality-control.md`: one light source explains all shadows/highlights/catchlights · skin texture uneven · hands (count, joints, contact) · signage legible-or-blurred, never almost-readable · frame edges carry grain/softness · passes at thumbnail AND at 100%. Finish grain/CA/vignette as a deterministic post pass, not by re-rolling generations.
+
+---
+
+## §8 (2026-11-30) — Model notes: set generation, group variation, natural skin
+
+- **Kling Image 4.0** (Kling AI, launched Nov 23, 2026 — GlobeNewswire): photographic-realism image model, native 8K, legible text up to ~2,000 characters, and **set generation — up to 10 cohesive images from one prompt** with consistent style and subject identity across varied framing/angles. URI use: this is the stills equivalent of the consistency lock — generate character/scene **sets** from one brief instead of re-prompting per image, then bind video work to the set (see video-generation §11, technique 2). Its group portraits deliberately vary faces, ages, body types and poses — the anti-same-face behaviour URI's crowd guidance asks for; state the variation explicitly in the brief anyway.
+- **Seedream 5.5** (ByteDance, Nov 9): release emphasis on **more natural skin** and sharper text — a candidate when the skin block is the critical dimension; validate against the QC skin checks before adopting.
+- **MiniMax H3-Image** (Nov 11): open weights, native 4K in ~10 s, up to 16 reference images, ranked #1 among open-weight models on Artificial Analysis for both text-to-image and editing (via vendor/press citation — re-verify in the December pass). The current default recommendation when a local/open pipeline is required.

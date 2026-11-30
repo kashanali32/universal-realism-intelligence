@@ -87,3 +87,16 @@ Apply the same bands to every dimension:
 - **Pause at four points, not just the worst moments:** watch at normal speed, then pause at the **opening, midpoint, ending, and any suspicious transition** — the pause is where you catch the failures smooth playback hides. (Supplements §4's "frame-step the worst moments" with fixed inspection points.)
 - **Why consistency is the hard part:** a survey of generative-video evaluation methods found leading models above **97% on motion smoothness** while overall consistency stays around **26–28%**. Smooth movement is the part models already do well; everything that has to stay the same is what still fails. Weight QC time toward consistency checks (1), (2) and (3) accordingly.
 - **The human baseline (do not over-claim):** in a 2024 CSIS study, adults told synthetic from authentic media apart correctly **51.2% of the time — barely above chance**. A polished clip cannot be treated as proof that an event happened. Realistic does not mean deceptive: decide what the clip claims before polishing it, and label AI content where a platform requires it.
+
+---
+
+## v1.1 Addendum (2026-11-30) — Acceptance gates and the regression rule
+
+A URI version may claim it improves output only when all of these gates pass on the *same brief, same model, same settings class*, A/B against the unprocessed baseline:
+
+1. **No critical failure:** no dimension under 50 in the URI output (the standing rule), **and** the camera relationship (Decision Engine Q0) is correct — a wrong camera relationship is an automatic critical failure even if it is not one of the 12 scored dimensions.
+2. **Net win:** the URI output's weighted total is **≥ baseline** overall, and it does not lose any *critical-for-the-brief* dimension (declared in advance, per Q10) by more than 5 points.
+3. **Replication:** the result repeats in **≥ 3 trials** of the same brief (generation is stochastic; one trial is an anecdote — Run 001 Trial 1 vs Trial 2 is the standing example).
+4. **Regression rule:** if a URI version loses a gated A/B, the loss is recorded in the benchmark scorecard with the same prominence as a win, the failing mechanism is named, and the next version must address that mechanism before any new technique is added. Wins may not be cherry-picked across briefs.
+
+**On pass rates:** URI does not publish a universal pass percentage. A "pass" exists only per benchmark, per model, under this protocol. Any aggregate claim requires ≥ 5 completed gated runs of the same task/model class (per `research/validation.md` §5). Claims of near-total reliability (e.g. "99.9%") for generative output are not made by this project, because no prompt system controls the model's sampling — URI controls the *inputs and the evaluation*, and reports measured results.

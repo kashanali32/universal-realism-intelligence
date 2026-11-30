@@ -140,3 +140,22 @@ Ranked by Runway's realistic-video guide: **text-to-video** invents everything (
 ### 10.4 Sound is half of believability
 
 A silent video, or a voice with no room around it, gives AI away as fast as anything visual. Ask for **the room, not a track**: traffic outside a car, a kitchen hum, a chair creak — stated in separate sentences from the visual description. Keep music under speech or leave it out. In the edit, generate multiple ~5-second clips and cut them together, then grade for cohesion so separate renders sit in the same world; keep lighting logic consistent across the cut. (Runway, Google and Fairytale guides via Superdirector, 2026-11-30.)
+
+---
+
+## §11 (2026-11-30) — Model landscape refresh: long takes, keyframe locks, targeted edits
+
+The model table earlier in this module predates the October–November 2026 releases and now steers readers wrong in three places. This dated refresh corrects the steering (per the update policy's refinement rule; full monthly re-verification remains due December 2026):
+
+**What changed in the market (Oct–Nov 2026):**
+- **Kling 4.0** (Kuaishou, Oct 15): single clips of 3–30 s up to 4K, up to **10 keyframes** per clip, **Omni Reference with up to 15 inputs** (10 images + 5 videos), stereo audio, improved lip-sync, and **targeted edits** — change an expression or a camera move while the rest of the shot stays put.
+- **Seedance 2.5** (ByteDance, Jul 31): 30 s single pass, up to 30 image + 10 video + 10 audio references, timestamp-level editing.
+- **Gemini Omni 1.2 Flash** (Google, GA Nov 5) has **replaced Veo in the Gemini app**, and the Veo 3.1 Preview was shut down in the Gemini API (Oct 22) — Google-app workflows should now be written against Gemini Omni (15 s clips, multi-turn conversational editing). Veo survives on Google's enterprise platform.
+- **Blind-vote realism leaders** (Artificial Analysis Video Arena, human votes, checked Nov 9–13, 2026, via AIVeed's citation): text-to-video #1 **Wan 3.0** (Elo 1,175), image-to-video #1 **Seedance 2.5** (Elo 1,161), MiniMax H3 top-4 on both boards. Prefer arena evidence over vendor claims when choosing a model for realism work. (Second-hand citation — flagged for the December re-verification pass.)
+
+**The three techniques this unlocks (apply immediately):**
+1. **The long-take rule.** URI has always said identity drifts at cuts and across temporal windows. With 30 s single-pass models (Kling 4.0, Seedance 2.5), a continuous scene should now be generated as **one long take instead of stitched 10 s clips** whenever the action fits one shot — every avoided cut removes a face-change opportunity. The per-shot requirement budget (prompt-discipline §2) still applies; a long take is one shot, not an excuse to stack scenes.
+2. **Keyframe + reference locking is the new consistency lock.** The Decision Engine Q8 lock-list is no longer just prompt text: on Kling 4.0, pin it with first/last frames + up to 10 keyframes and the Omni Reference set; on Seedance 2.5, with the reference batch. Same face/wardrobe/set across a sequence = generate the lock stills first, then bind every clip to them.
+3. **Targeted edits industrialise subtract-before-add.** Kling 4.0's expression/camera-only edits and Gemini Omni's multi-turn editing let you change **one variable per iteration** (prompt-discipline §8) without re-rolling the whole shot — the previous workflow (regenerate everything, hope the good parts survive) is obsolete on these models.
+
+*Sources: AI-0 November 2026 release roundup (ai0.sevensoft.net); The Brief Script AI video news tracker (updated Nov 22, 2026); AIVeed realism ranking citing Artificial Analysis Video Arena (Nov 2026); Kuaishou/Kling release notes as summarised therein. Vendor capability claims are as-reported; arena rankings are the load-bearing evidence.*

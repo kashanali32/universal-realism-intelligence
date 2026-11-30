@@ -61,3 +61,13 @@ Versions are preserved, never rewritten. New entries are appended at the top.
   - Model-specific parameters reflect sources as of late November 2026 and churn monthly; first monthly re-verification is due December 2026.
   - No benchmark runs have been executed yet: all validation tables are empty templates awaiting real runs.
 - **Re-verification:** Baseline set at release; monthly cycle starts December 2026.
+
+## [1.1.0] — 2026-11-30
+- **New core module:** `core/prompt-discipline.md` — Priority Stack (Core/Stage/Life/Texture), hard-requirement budgets (≤7 video / ≤10 image), front-loading, conflict scan, numbers-to-beats rule, restraint defaults, mode rules (T2V/I2V/V2V), failure-mode library, subtract-before-add iteration loop, pre-flight checklist.
+- **Decision Engine:** Q0 Camera-Relationship Lock + Priority Stack step (v1.1 amendment).
+- **Quality Control:** v1.1 acceptance gates (no critical failure incl. camera relationship; net win vs baseline; ≥3-trial replication; regression rule) + explicit no-universal-pass-rate position.
+- **Validation:** §6 acceptance protocol; external tester feedback logging.
+- **Anti-AI-Slop:** v1.1 addendum — measured too-clean vs wrong-fact tell families (Hiroska VBench study), temporal-window note.
+- **Facial expressions:** Run 002 calibration note (dose words for skin colour accents; anchor light temperature).
+- **Benchmark:** Run 001 Trial 2 (URI v1.1) — C 83.3 vs A 79.9 vs B 74.9; camera authenticity 45→90; gates 1–2 passed, replication (gate 3) outstanding.
+- Reason: external testers and URI's own Run 001 Trial 1 showed URI-processed prompts could underperform plain briefs; diagnosis = requirement overload without priority (Aelia Vision; Pippit/T2V-CompBench; Creatide; PixVerse).

@@ -2,6 +2,23 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.0] — 2026-11-30
+
+### Added
+- **`core/prompt-discipline.md` (new core module):** the Priority Stack (Tier 1 Core — identity, camera relationship, one primary action — front-loaded in the first 1–2 sentences; Tier 2 Stage; Tier 3 Life; Tier 4 Texture), hard-requirement budgets (≤7 per video shot, ≤10 per image), conflict scan, numbers-to-beats conversion, restraint defaults, T2V/I2V/V2V mode rules, a symptom→cause→fix failure-mode library, the subtract-before-add iteration loop, and a 30-second pre-flight checklist.
+- **Decision Engine Q0 — Camera-Relationship Lock** (v1.1 amendment): who/what the camera is, stated before Q1 and placed in the prompt's opening sentences; a wrong camera relationship is an automatic critical failure.
+- **Quality Control acceptance gates:** no critical failure, net win vs the unprocessed baseline, ≥3-trial replication, and a regression rule (losses recorded with the same prominence as wins). URI publishes no universal pass-rate claim.
+- **Validation §6 — acceptance protocol** for version changes, including logging external tester feedback.
+- **Model-landscape refresh (same day, pre-release):** video-generation §11 — the long-take rule (30 s single-pass models: Kling 4.0, Seedance 2.5), keyframe + multi-reference locking as the enforceable consistency lock, targeted one-change edits (Kling 4.0, Gemini Omni), Gemini Omni replacing Veo in Google apps, Artificial Analysis blind-vote leaders (Wan 3.0 T2V, Seedance 2.5 I2V); image-generation §8 — Kling Image 4.0 set generation, Seedream 5.5, MiniMax H3-Image.
+- **Anti-AI-Slop v1.1 addendum:** measured tell research (generated footage scores *cleaner* than real film on flicker/stability/quality — the core tell is missing imperfection), the too-clean vs wrong-fact tell families with generation-time fixes, and the temporal-window note behind the short-shots rule.
+
+### Changed
+- **Benchmark Run 001, Trial 2 (URI v1.1): 83.3 vs baseline 79.9 vs URI v1.0 74.9** — camera authenticity 45 → 90, no critical failures, with a prompt less than half the length of v1.0's. Gates 1–2 passed; replication (gate 3) and blind review outstanding, stated openly in the scorecard.
+- Facial-expressions module: Run 002 calibration note (dose words for skin colour accents; anchor light temperature when the brief fixes it).
+
+### Reason
+External testers reported URI v1.0 prompts producing worse output than plain briefs — matching URI's own Run 001 Trial 1 loss. Diagnosis, from Aelia Vision, Pippit (citing CVPR 2025 T2V-CompBench), Creatide and PixVerse: requirement overload without priority; models pattern-match and resolve overload toward the most typical interpretation.
+
 ## [1.0.1] — 2026-11-30
 
 ### Added
