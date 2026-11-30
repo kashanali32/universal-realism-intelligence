@@ -22,6 +22,21 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.0.1 — 2026-11-30 — Sora 2, AI game trailers, Nano Banana Pro, six-check QC
+
+- **Type:** Technique additions (patch).
+- **Added:**
+  - Sora 2 official-guide material: Characters API identity lock, sora-2/sora-2-pro resolutions and duration parameters, full-clip-context extension (up to 120 s), beats/counts actions, Dialogue block, palette anchors, edit discipline, director's-brief template (`creative-domains/video-generation.md` §7, §10).
+  - Input-strength hierarchy (text < image < video-to-video) and sound-as-half-of-believability (`video-generation.md` §10.3–10.4); Higgsfield Standard model row.
+  - AI game-trailer routing, HUD authenticity rule, gameplay-to-cinematic gap and labelling/Steam/Kickstarter guidance (`creative-domains/animation-and-games.md` §B8).
+  - Gemini 3 Pro Image / Nano Banana Pro model row (`creative-domains/image-generation.md` §7).
+  - Six separate video QC checks with fixed pause points; motion-smoothness vs consistency finding; CSIS 51.2% baseline (`core/quality-control.md` §7).
+- **Refined:** Sora-class row in the video model table replaced with a full Sora 2 entry (source: OpenAI's official guide, read 2026-11-30).
+- **Corrected (with source):** None.
+- **Conflicts documented:** None. (Note: Sora 2's "two 4 s clips beat one 8 s clip" confirms, rather than conflicts with, the existing motion-budget rule.)
+- **Research basis:** 2026-11-30 daily update pass — see `research/research-log.md`, entry "2026-11-30 — Daily update pass (v1.0.1)"; sources in `research/references.md` §12.
+- **Re-verification:** Not due (monthly cycle starts December 2026). New claims only; v1.0.0 model table not re-checked this pass.
+
 ## v1.0.0 — 2026-11-29 — Founding release
 
 - **Type:** Founding release.

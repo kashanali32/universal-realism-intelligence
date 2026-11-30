@@ -2,6 +2,23 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.0.1] — 2026-11-30
+
+### Added
+- **Sora 2 (official OpenAI guide):** Characters API identity lock (2–4 s reference clip, max 2 characters per generation), sora-2 720p / sora-2-pro up to 1080p, duration 4–20 s as an API parameter, extension using the full clip as context (up to 6× = 120 s), actions in beats/counts, separate labelled Dialogue block, palette anchors (3–5 named colours), one-change-at-a-time edit discipline, strip-back remedy for misfiring shots, ultra-detailed director's-brief template — in `creative-domains/video-generation.md` §7 and new §10.
+- **Input-strength hierarchy:** text-to-video < image-to-video < video-to-video (Runway) — use the lowest rung that can carry the shot (`creative-domains/video-generation.md` §10.3).
+- **Sound as half of believability:** ask for the room, not a track; silent video gives AI away as fast as anything visual (`creative-domains/video-generation.md` §10.4).
+- **Higgsfield Standard row** in the video model table: identity-locked character shots, same reference every session, never mix Higgsfield faces with Kling clips of the "same" character.
+- **AI game trailers (tested practitioner sourcing):** model routing by shot type/genre, concept stills first (4–6), HUD/UI authenticity rule (never generate gameplay UI in-image — composite in post or use real engine captures), the gameplay-to-cinematic gap with on-screen "cinematic trailer" labelling, Kickstarter "accurately represent" rule, Valve/Steam trailer and AI-disclosure guidance — in `creative-domains/animation-and-games.md` §B8. Partly closes the founding release's open question #1 (games sourcing).
+- **Gemini 3 Pro Image / Nano Banana Pro row** in the image model table: Google's [Subject]+[Action]+[Location]+[Composition]+[Style] formula, one job per reference image, quoted text for rendering, 1K/2K/4K output, SynthID watermark (`creative-domains/image-generation.md` §7).
+- **Six separate video QC checks** (subject/background consistency, temporal flicker, motion smoothness, imaging quality, prompt adherence) with fixed pause points (opening/midpoint/ending/suspicious transition), plus the motion-smoothness >97% vs consistency ~26–28% finding and the CSIS 2024 51.2% human-detection baseline — in `core/quality-control.md` §7.
+- **Research apparatus:** 2026-11-30 research-log entry and `research/references.md` §12 (6 new sources).
+
+### Known limitations (carried forward)
+- In-engine gameplay *capture* guidance (locked-clock recording) remains synthesis — a future pass should read the game-trailer capture skills and integrate it.
+- Nano Banana Pro's Google prompting-guide details were read via a verbatim-quoting summary, not Google's own pages directly — re-verify against ai.google.dev in a later pass.
+- Monthly model-parameter re-verification is due December 2026; this pass added new claims without re-checking the v1.0.0 model table.
+
 ## [1.0.0] — 2026-11-29
 
 ### Added

@@ -83,6 +83,17 @@ All sources below were read via web research on 2026-11-29 for the founding rese
 - https://www.versely.studio/blog/grain-flare-and-vignette-against-the-ai-sheen — Finishing order (de-flicker → step resolution → camera error → compression last) and the principle "the gap is missing error": grain, vignette, chromatic aberration, motivated flare in physical amounts.
 - https://comfy.icu/node/PhotoFilmGrain — Concrete post-pass parameter values (ComfyUI PhotoFilmGrain node): gaussian grain ~0.022–0.025, luminance-dependent grain ~0.1–1.0, CA ~0.3–0.8, halation from ~0.2, vignette ~0.15, adaptive grain 0.8–1.5 for portraits.
 
+## 12. Daily update 2026-11-30 — Sora 2, game trailers, Nano Banana Pro, six-check QC
+
+All sources below were read on 2026-11-30 for the v1.0.1 update pass (see `research-log.md`).
+
+- https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide — OpenAI's official Sora 2 Prompting Guide: sora-2/sora-2-pro resolutions, duration as an API parameter (4–20 s), Characters API (2–4 s reference clip, max 2 characters), extension using the full clip as context (up to 6× = 120 s), actions in beats/counts, separate labelled Dialogue block, palette anchors, one-change-at-a-time editing, strip-back remedy, ultra-detailed director's-brief template.
+- https://superdirector.app/how-to/how-do-you-make-an-ai-video-look-real — Realism guide synthesising official vendor guides (Higgsfield, Kling, Runway, Google, Wan, Fairytale) and Revid's QC framework: three tells/three fixes, input-strength hierarchy (text < image < video-to-video), sound as half of believability, six separate QC checks, motion smoothness >97% vs consistency ~26–28%, CSIS 2024 51.2% human detection baseline.
+- https://www.8frame.co/blog/how-to-make-gaming-trailer-with-ai — Tested AI game-trailer workflow (real indie Kickstarter trailer, $32.15 costed): model routing by shot type (Higgsfield Standard / Veo 3.1 / Kling v3), concept stills first, HUD/UI authenticity rule, gameplay-to-cinematic gap, cross-model identity warning.
+- https://flockbay.com/blog/ai-game-trailer-maker/ — AI game-trailer guidance citing Valve Steamworks: first Steam trailer primarily gameplay from the player's perspective with HUD visible; AI-generated footage ≠ gameplay; Steam AI disclosure; use AI for the edit, keep the footage real.
+- https://aistudio.google.com/models/gemini-3-pro-image — Google AI Studio: Gemini 3 Pro Image (Nano Banana Pro) — identity retention, legible text rendering, 1K native with 2K/4K upscaling, SynthID watermark on all images.
+- https://aliteq.com/nano-banana-pro-prompts — Summary of Google's four official Nano Banana Pro guides (read 2026-11-08): [Subject]+[Action]+[Location]+[Composition]+[Style] formula, full-sentence prompts, exact words in quotes for text rendering, give every reference image a job, Google's photorealistic/product/text/editing templates quoted verbatim. (Second-hand for Google's own pages — re-verify against ai.google.dev in a later pass.)
+
 ## 11. Detectors and provenance — factual reference only
 
 These sources document how detection and provenance work. URI teaches this so creators understand the landscape and keep required disclosure/provenance intact — never as evasion instructions.

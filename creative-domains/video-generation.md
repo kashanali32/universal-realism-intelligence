@@ -87,7 +87,8 @@ Performance (gaze, blinks, emotion tells, lip-sync closures) is specified in `..
 | Kling | Partially ignores negatives → ALL constraints positive in the main prompt | Strong for high-volume iteration; native dialogue/lip-sync |
 | Luma | Cap duration; prompt `smooth slow motion` for fast action | Physically plausible motion/HDR, but temporal flicker in fast motion |
 | Pika-class | Short, simple actions | Fast effects + lip-sync for social |
-| Sora-class | Single-field: all constraints positive (`the face remains identical in every frame`) | "Cinematic" is over-interpreted → replace with explicit lens + light |
+| Sora 2 | Single-field: all constraints positive (`the face remains identical in every frame`); "cinematic" is over-interpreted → replace with explicit lens + light | **Full Sora 2 guidance in §10 (2026-11-30, official OpenAI guide):** `sora-2` 720p, `sora-2-pro` up to 1080p; duration 4–20 s (API parameter, not prose); Characters API — reusable character from a 2–4 s reference clip, max 2 per generation; extension uses the full clip as context, up to 6× = 120 s total; two 4 s clips stitched beat one 8 s clip; actions in beats/counts; dialogue in a separate labelled block (4 s = 1–2 short exchanges); palette anchors = 3–5 named colours; edit one thing at a time |
+| Higgsfield Standard | Identity-locked character shots: upload one front-facing reference still; same reference every time, re-upload it when returning to a session; 3–4 variants per character beat | Strongest current option for multi-cut character work — face, skin tone and proportions hold across cuts within a session. Prompt structure: `[character] in [setting and lighting]. [action/expression]. [camera angle]. [mood]. Cinematic. [aspect ratio]` (8frame, tested workflow, 2026-11-30). **Do not mix** Higgsfield face shots with Kling clips of the "same" character — Kling has no such locking, so the face will differ; cut to over-shoulder, silhouette or action-blur angles instead |
 | Seedance | Specify the capture hardware and its artifacts explicitly; explicit exclusion lists work (`no tripod, no cinematic camera work, no text overlays`) | Strong for vertical 9:16 phone work, 4–15 s |
 
 ## 8. Multimodal consistency rules (sequences and series)
@@ -109,3 +110,33 @@ Failure names to check for: temporal flicker, object morphing, inconsistent face
 ## 9. Finishing and QC
 
 Finishing order (de-flicker → step resolution → shadow-weighted grain → vignette → chromatic aberration → motivated flare → shutter-consistent blur → delivery-pipeline compression last) and the full video QC checklist live in `../core/quality-control.md` — run them on the edited sequence, not on single generations. Watch at 1× first, then frame-step the worst moments.
+
+---
+
+## 10. 2026-11-30 additions — Sora 2 (official guide), input hierarchy, sound
+
+*Source: OpenAI Sora 2 Prompting Guide (developers.openai.com), read 2026-11-30; Runway/Higgsfield/Kling/Google guides via Superdirector's realism guide, read 2026-11-30. These extend — never replace — the rules above.*
+
+### 10.1 Sora 2 — capabilities and parameters (official, current as of 2026-11-30)
+
+- **Models:** `sora-2` (720p: 720×1280 / 1280×720) and `sora-2-pro` (up to 1080p: 1920×1080 / 1080×1920, plus 1024×1792 / 1792×1024). Duration is an API parameter, not prose: `seconds` = 4, 8, 12, 16 or 20 (default 4). Writing "make it longer" in the prompt does nothing — set the parameter.
+- **Characters API (identity lock, new in Sora 2):** upload a short reference clip (MP4, 2–4 s, 720p–1080p, 16:9 or 9:16) to create a reusable character, then refer to it by name with its character ID in later generations. Up to **two characters per generation**; works for animals and objects, not only people. This is the strongest Sora-native answer to the identity-drift problem in §8 — use it instead of re-describing the character in prose every shot.
+- **Video extension:** extend an existing video with the **full original clip as context** (not just the last frame). Individual extensions up to 20 s; a video can be extended up to **6 times, for a total of 120 s**. Prefer extension over one long generation when continuity matters.
+- **Instruction-following degrades with length:** OpenAI's own advice is that two 4-second clips stitched in editing beat a single 8-second clip. This is the official confirmation of the §3 motion budget — short shots are not a workaround, they are the intended workflow.
+
+### 10.2 Sora 2 — prompt craft that is new or newly confirmed
+
+- **Actions in beats and counts, not verbs alone:** "Actor walks across the room" is weak; "Actor takes four steps to the window, pauses, and pulls the curtain in the final second" is strong. Describe actions as timed beats so they land inside the clip's seconds.
+- **Dialogue block:** put dialogue in a separate labelled block below the prose description, speakers labelled consistently, alternating turns. A 4-second shot holds **one or two short exchanges**; an 8-second clip a few more. Long, complex speeches will not sync and will break pacing — write the line to fit the seconds.
+- **Palette anchors:** name **3–5 colours** (e.g. "amber, cream, walnut brown") alongside the lighting description — this is what keeps the palette stable when several clips are cut together.
+- **Light quality, stated as a rule:** diffuse light across the frame reads calm and neutral; a single strong source creates sharp contrast and tension. Pick one and write it as a physical fact.
+- **Edit discipline (one change at a time):** when editing a video, change exactly one thing per pass ("same shot, switch to 85 mm" / "same lighting, new palette: teal, sand, rust") and pin the result as a reference before the next tweak. If a shot keeps misfiring, **strip it back — freeze the camera, simplify the action, clear the background — then layer complexity back step by step.** Do not re-roll the same failing prompt.
+- **Ultra-detailed director's brief (for shots that must match real cinematography):** structure the prompt as labelled sections — Format & Look (duration, shutter, capture emulation, grain, halation) · Lenses & Filtration (primes, diffusion filter, CPL) · Grade/Palette (highlights/mids/blacks) · Lighting & Atmosphere (source direction, bounce, negative fill, practicals, atmos) · Location & Framing (foreground/midground/background) · Wardrobe/Props/Extras · Sound (diegetic only, with levels) · Timed shot list (e.g. 0.00–2.40 "Arrival Drift", 2.40–4.00 "Turn and Pause") · Camera Notes (why it reads) · Finishing. This is the format to use when the brief is "match a 35mm handheld documentary" rather than "make a nice clip."
+
+### 10.3 Input-strength hierarchy — start from the strongest input the shot allows
+
+Ranked by Runway's realistic-video guide: **text-to-video** invents everything (least consistent) < **image-to-video** (composition, lighting and subject locked in the still) < **video-to-video** (motion based on real motion — usually the most realistic motion). Use the **lowest rung that can carry the shot**: shoot or source a reference clip when the motion must be right; start from a still when identity and framing must hold; use text only to explore. For ads, reference-to-video with separate images of the person, the product and the place — the model composes the shot while holding each element to its reference — is usually the best fit. This extends §2: image-to-video is the default, video-to-video is the upgrade when motion is the risk.
+
+### 10.4 Sound is half of believability
+
+A silent video, or a voice with no room around it, gives AI away as fast as anything visual. Ask for **the room, not a track**: traffic outside a car, a kitchen hum, a chair creak — stated in separate sentences from the visual description. Keep music under speech or leave it out. In the edit, generate multiple ~5-second clips and cut them together, then grade for cohesion so separate renders sit in the same world; keep lighting logic consistent across the cut. (Runway, Google and Fairytale guides via Superdirector, 2026-11-30.)

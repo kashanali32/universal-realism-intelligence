@@ -76,3 +76,14 @@ Apply the same bands to every dimension:
 
 - QC measures *perceived realism against real-world causes*. It does not measure, target or defeat detection systems. Detector science is documented factually in the research base (frequency-domain artifacts, pixel statistics, EXIF/provenance — https://afip.org/guides/ai-image-detection/) so reviewers understand the landscape; URI scores must never be reported as "detector-proof" or "indistinguishable" claims.
 - Where a platform or jurisdiction requires labelling synthetic media, apply the label. A QC pass is about quality, not concealment.
+
+---
+
+## 7. 2026-11-30 additions — six separate video checks; the human baseline
+
+*Source: Superdirector, "How Do You Make an AI Video Look Real?" (citing Revid's quality-check framework and a 2024 CSIS study), read 2026-11-30.*
+
+- **Judge a clip on six separate checks, not one overall impression:** (1) subject consistency, (2) background consistency, (3) temporal flicker, (4) motion smoothness, (5) imaging quality, (6) prompt adherence. Each has its own failure sign and its own fix — match the fix to the actual failure. A higher-resolution render will not repair an impossible grip, and a grade cannot restore an identity that changes across frames. This sharpens Stage B/C: score and fix per check, never by "overall feel."
+- **Pause at four points, not just the worst moments:** watch at normal speed, then pause at the **opening, midpoint, ending, and any suspicious transition** — the pause is where you catch the failures smooth playback hides. (Supplements §4's "frame-step the worst moments" with fixed inspection points.)
+- **Why consistency is the hard part:** a survey of generative-video evaluation methods found leading models above **97% on motion smoothness** while overall consistency stays around **26–28%**. Smooth movement is the part models already do well; everything that has to stay the same is what still fails. Weight QC time toward consistency checks (1), (2) and (3) accordingly.
+- **The human baseline (do not over-claim):** in a 2024 CSIS study, adults told synthetic from authentic media apart correctly **51.2% of the time — barely above chance**. A polished clip cannot be treated as proof that an event happened. Realistic does not mean deceptive: decide what the clip claims before polishing it, and label AI content where a platform requires it.
