@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/URI-v1.0.0-00C2A8?style=flat-square" alt="URI v1.0.0">
+  <img src="https://img.shields.io/badge/URI-v1.1.0-00C2A8?style=flat-square" alt="URI v1.1.0">
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
-  <img src="https://img.shields.io/badge/modules-27-00C2A8?style=flat-square" alt="27 modules">
+  <img src="https://img.shields.io/badge/modules-28-00C2A8?style=flat-square" alt="28 modules">
   <img src="https://img.shields.io/badge/research-40%2B%20sources-00C2A8?style=flat-square" alt="40+ sources">
   <img src="https://img.shields.io/github/stars/kashanali32/universal-realism-intelligence?style=flat-square&color=00C2A8" alt="GitHub stars">
 </p>
@@ -24,6 +24,12 @@
   &nbsp;·&nbsp; <a href="SKILL.md"><strong>Read the Skill →</strong></a>
   &nbsp;·&nbsp; <a href="examples/"><strong>See Examples →</strong></a>
 </p>
+
+---
+
+## What is Universal Realism Intelligence (URI)?
+
+**Universal Realism Intelligence (URI)** is a free, open-source **AI realism skill** — a modular knowledge system that teaches AI agents and generators how the real world actually looks, moves, lights and wears, so their output stops looking AI-generated. It is also known as an **anti-AI-slop system** and a **photorealism prompt framework**: instead of "photorealistic, 8K" buzzwords, URI encodes the *causes* of realism — multi-scale skin behaviour, gaze and blink science, lip-sync discipline, environment entropy, camera physics, material behaviour, prompt discipline and scored quality control (0–100 with fail gates). URI works with any model or agent (Midjourney, FLUX, Kling, Seedance, Wan, Runway, Sora-class and Gemini video models, coding and design agents) because it is plain markdown: load [`SKILL.md`](SKILL.md) and the relevant modules, and the agent generates — or writes production prompts — with real-world intelligence.
 
 ---
 
@@ -106,6 +112,19 @@ URI is model-agnostic: text models, image generators (Midjourney, FLUX, SDXL…)
 
 ---
 
+## Benchmark results (real runs, honestly reported)
+
+URI is tested against plain prompting on the same brief, same model, same settings — and losses are published, not hidden ([full scorecards](benchmark-runs/)).
+
+| Benchmark | Baseline (no URI) | URI v1.0 | URI v1.1 |
+|---|---|---|---|
+| Documentary selfie vlog (video, 12 dimensions) | 79.9 | 74.9 — **lost**: prompt overload broke the camera relationship | **83.3 — won**: camera authenticity 45 → 90 with the Q0 Camera-Relationship Lock and prompt discipline |
+| Fisherman portrait at dawn (image, 12 dimensions) | 80.9 | **87.7 — won** | — |
+
+v1.1 exists *because* v1.0 lost a benchmark: the failure was diagnosed (requirement overload, no priority), fixed with a new core module, and re-tested. Replication trials and blind review are tracked openly in [`research/validation.md`](research/validation.md).
+
+---
+
 ## FAQ
 
 **Is URI free?** Yes — MIT licensed. Use it in your agents, products and pipelines.
@@ -118,13 +137,23 @@ URI is model-agnostic: text models, image generators (Midjourney, FLUX, SDXL…)
 
 **Are the benchmark results real?** The 15-task benchmark protocol ships with empty result tables on purpose — results are only recorded from real runs, never fabricated. See [`research/validation.md`](research/validation.md).
 
+**How do I make AI videos look real?** The short version of URI's method: one primary action per shot, a named capture device (a phone, not "a camera"), one motivated light source, skin and behaviour written as physical tells instead of emotion words, 3–5 specific traces of use in the environment, and a prompt short enough that its core instruction can't be outvoted. The full system is in [`core/`](core/) and [`creative-domains/video-generation.md`](creative-domains/video-generation.md).
+
+**Why do my AI generations look fake ("AI slop")?** Measured research cited in this repo found generated footage is *cleaner and smoother than real film* — the core tell is missing imperfection, not low quality. The rest splits into too-clean tells (poreless skin, sourceless light, floating camera, showroom sets) and wrong-fact tells (changing finger counts, face drift, garbled text, impossible reflections). Fixes: [`core/anti-ai-slop.md`](core/anti-ai-slop.md).
+
+**How do I keep the same character consistent across AI video clips?** Lock the still first (image-to-video), bind every clip to the same reference set and keyframes, keep one action per shot, and prefer long single takes on models that support them (Kling 4.0, Seedance 2.5) — every cut is a face-change opportunity. See the consistency locks in [`core/realism-decision-engine.md`](core/realism-decision-engine.md) (Q8) and the long-take rule in [`creative-domains/video-generation.md`](creative-domains/video-generation.md).
+
+**Which AI video generator is most realistic in 2026?** By blind human votes (Artificial Analysis Video Arena, Nov 2026): Wan 3.0 for text-to-video and Seedance 2.5 for image-to-video, with MiniMax H3 and Kling 4.0 close behind. URI is model-agnostic — it improves output on all of them.
+
+**How do I install URI in my AI agent?** Point your agent at this repository and have it load [`SKILL.md`](SKILL.md) first, then the module files for the task. No plugins, no API keys, no fine-tuning — it is plain markdown.
+
 ---
 
 ## Repository structure
 
 ```
 SKILL.md                  Entry point — read this first
-core/                     Principles · Decision Engine · Quality Control · Anti-AI-Slop
+core/                     Principles · Decision Engine (Q0–Q10) · Prompt Discipline · Quality Control · Anti-AI-Slop
 environments/             Urban · Indoor · Natural · Aerial · Weather & Atmosphere
 human-realism/            Anatomy · Facial Expressions · Movement · Speech & Lip-Sync · Interaction
 cinematography/           Cameras · Lenses · Lighting · Composition · Color Science
