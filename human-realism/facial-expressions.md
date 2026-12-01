@@ -56,6 +56,8 @@ catches — she ends with a small, wet smile."
 ```
 (start: neutral → trigger: recognises the photo → end: small wet smile)
 
+**2026-12-01 addition — the emotional trajectory within one shot (Luma, read 2026-12-01):** a face whose expression *shifts* inside a single shot reads as a real performance; a single frozen emotion reads as a still. Write the shift as two cue-sets with the turn between them — e.g. "her expression shifts from concentration to joy as her hands release the bike handles" — rather than one static emotion. This is the same start → trigger → end structure as step 3 above, applied inside one continuous take instead of across cuts.
+
 ## 5. Emotion cue table — pick 2–3 cues per row, never all
 
 ### Grief

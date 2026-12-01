@@ -78,3 +78,13 @@ Camera rule: locked-off OR a single tracking move — never both (see the motion
   - Prompt: `background crowd out of focus, flowing in one direction, simple movements only`.
 - Individuals inside a crowd still obey gait rules at thumbnail level: bounce + opposite arm swing reads as "walking" even blurred.
 - Traffic follows the same rule: one direction per lane, gaps and queues at lights, consistent speed within a lane.
+
+---
+
+## 9. 2026-12-01 additions — anticipation–action–recovery; the material clue; the settle test
+
+*Source: Media.io, "How to Make AI Video Look Real" (read 2026-12-01); Picsart Seedance 2.5 realism guide (read 2026-12-01). These extend §1's physics vocabulary — they do not replace it.*
+
+- **Anticipation–action–recovery: write all three phases, not just the action.** Natural movement contains a lead-in and a landing. Before reaching for a cup, the eyes look toward it and the shoulder shifts; after placing it down, the fingers release and the hand returns. Prompting only "woman picks up cup" skips both cues and the motion reads as a teleport between poses. For any object interaction, write the glance/shift before and the release/return after.
+- **One material clue beats "realistic physics".** Do not ask for generic realistic physics — name one material behaviour that proves the weight: a heavy metal door accelerates slowly and affects the carrier's posture; a paper bag deforms where it is gripped; water flows *around* objects rather than passing through them. One concrete material response in the prompt anchors the whole shot's physics.
+- **The settle test — viewers judge weight by how things settle after they move.** A coat must swing heavily and then settle; a door bumps back against the wall and settles; hair overshoots and settles. If the motion ends the instant the body stops, with no lagging settle, the object reads weightless. Write the settle explicitly ("the heavy wet wool swings and drips as she hangs it, and the door bumps gently against the wall and settles") — and use it as a QC check: no settle, no weight.

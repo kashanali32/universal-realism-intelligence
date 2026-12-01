@@ -2,6 +2,24 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.3] — 2026-12-01
+
+### Fixed
+- **Sora 2 is retired — December monthly re-verification, part 1:** OpenAI discontinued the Sora web/app on April 26, 2026 and the Sora API (sora-2 / sora-2-pro) on September 24, 2026, with no one-to-one replacement (OpenAI Help Center, read 2026-12-01). The §10 Sora 2 guidance added 2026-11-30 is now annotated RETIRED in place (banner + archived §10.1 heading + retired §7 table row) — the prompt-craft rules (beats/counts, Dialogue block, palette anchors, one-change-at-a-time edits, strip-back remedy) transfer to Kling 4.0, Seedance 2.5, Gemini Omni and Runway Gen-4.5; the Sora-only parameters (Characters API, `seconds` parameter, 6× extension to 120 s) have no live equivalent. Nothing deleted, per the additive-only policy.
+
+### Added
+- **Runway Gen-4.5 + Aleph 2.0** (video-generation §7 table): Gen-4.5 (Dec 1, 2025) — 2–10 s clips, 720p, silent, 12 credits/s; Aleph 2.0 (May 21, 2026) — in-context editing of existing clips up to 30 s at 1080p, 28 credits/s; Runway's own named Gen-4.5 weak spots (causality errors, object permanence). Second-hand from Runway docs via Nov 2026 comparisons — flagged for re-verification.
+- **Gemini Omni 1.2 Flash pricing/duration** (video-generation §11): ~$0.07/s at 720p, 3–15 s clips, 360p drafts upscalable to 1080p/4K; Omni 1.1 API calls auto-route to 1.2 from Dec 3, 2026; Veo 3.1 GA on Google Cloud until at least May 4, 2027.
+- **I2V motion-prompt formula** (video-generation §13): [primary action] + [secondary environmental response] + [camera behavior] + [timing and intensity] + [details that remain stable]; frame-logically-complete rule (walking needs feet + floor in frame); long-take timeline (a 30 s take needs a destination or it lingers on its opening beat); sound perspective (distant subjects must not sound mic-close); Seedance Draft Mode (480p draft, 1080p render of the approved take only).
+- **Human motion** (movement §9): anticipation–action–recovery (glance/shift → action → release/return); one material clue instead of generic "realistic physics"; the settle test — viewers judge weight by how things settle after they move.
+- **Hands** (anatomy §3): four failure conditions to design against — contact with objects, crossing the face, rapid rotation, leaving the frame.
+- **Facial expressions** (§4): emotional trajectory within one shot (concentration → joy) reads as performance; a frozen emotion reads as a still.
+- **QC** (§8): repair-vs-regenerate decision table by defect; test at intended viewing size AND full resolution; generate 3–5 variations per prompt, pick the best 1–2 and note what worked.
+- **Short-form evidence** (documentary-and-vlogging §6): Revid TikTok studies — POV beats selfie ~2× (139.9K vs 67K median); say less (under 40 chars speech 122.7K vs 300+ chars 67.7K median); AI videos win reach, lose approval (1.4M views vs 661.4K; 3.9% vs 7.7% like rate); platform AI-label rules, no distribution penalty. Caveats recorded in-module.
+
+### Notes
+- December monthly re-verification is only part-done: the full model table (Kling 4.0, Seedance 2.5, Wan 3.0, MiniMax H3, image models) has not yet been re-checked against current official docs; Gen-4.5/Aleph and Omni 1.2 details are second-hand and flagged. Veo 3.1's reported Dec 5, 2026 Flow exit was not independently confirmed and is not recorded as fact. Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.2] — 2026-11-30
 
 ### Fixed
@@ -9,7 +27,7 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 - **Video drift, finding 2 — closing expression escalates (Benchmark Run 001, Trial 3):** a specified "small half-smile" became an eyes-closed laugh at the tail. New rule in `core/prompt-discipline.md` §D (Beat contract) and `human-realism/facial-expressions.md` §6: write the tail as a **settled state with eyes open** — "eyes stay open, small closed-lip smile, face relaxed" — a state the clip can hold, not a peak it can overshoot. Both findings also added to the §7 failure-mode library.
 
 ### Notes
-- Local only — **not yet pushed to GitHub**; push awaits the owner's approval tap, per the v1.1.0/v1.1.1 pattern. Next step after push: Trial 4 re-run of the same vlog brief with v1.1.2 to test whether the two fixes restore URI's margin (Trial 3 was a tie: D 80.7 vs E 80.4). Gate 3 (≥3-trial replication) and blind review still outstanding.
+- Pushed to GitHub 2026-11-30 (commit c2cb4196, remote VERSION verified 1.1.2 — corrected 2026-12-01; the "local only" note below was stale). Next step: Trial 4 re-run of the same vlog brief with v1.1.2 to test whether the two fixes restore URI's margin (Trial 3 was a tie: D 80.7 vs E 80.4). Gate 3 (≥3-trial replication) and blind review still outstanding.
 
 ## [1.1.1] — 2026-11-30
 

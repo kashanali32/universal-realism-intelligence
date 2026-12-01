@@ -38,6 +38,8 @@ the held object presses into the fingertips with a contact shadow
 ```
 **QC:** count fingers on every hand in every frame; check joints bend one way only; check the grip actually wraps the object; check both hands are the same person's size and skin tone.
 
+**2026-12-01 addition — the four hand failure conditions (Media.io, read 2026-12-01):** hands break most often when they (1) contact objects, (2) cross the face, (3) rotate rapidly, or (4) leave the frame mid-motion. Design the shot around the failure list: keep the hand large enough to resolve, slow it down, and avoid unnecessary contact; if the hands are not essential to the story, frame the shot around the face or torso instead of asking the model to render a hand it will get wrong. This extends the reduce-exposure strategy above with the specific conditions to design against.
+
 ## 4. Age-related characteristics — age is a system, not a filter
 
 - **Children:** larger head-to-body ratio, shorter limbs, no sharp jaw definition, skin near-featureless (do NOT add adult pore texture), movements less damped — bigger, faster, less economical.

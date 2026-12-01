@@ -90,6 +90,28 @@ Apply the same bands to every dimension:
 
 ---
 
+## 8. 2026-12-01 additions — repair vs regenerate; viewing-size test; variation batches
+
+*Sources: Media.io, "How to Make AI Video Look Real" (read 2026-12-01); Luma, "How to Prompt Realistic AI Videos" (read 2026-12-01).*
+
+- **Repair vs regenerate — decide by defect, not by hope.** Enhancement can fix a stable-but-soft render; it cannot fix structure. Use this table at the Stage B/C decision point:
+
+  | Defect | Repair | Regenerate |
+  |---|---|---|
+  | Soft but stable image | Enhance after approval | Not usually necessary |
+  | One weak cut point | Trim, or cover with B-roll | Only if the action itself is essential |
+  | Minor colour mismatch | Grade and match | No |
+  | Temporary background distraction | Mask, crop, local cleanup | If geometry collapses |
+  | Face or body morphing | Only for a very short isolated frame | Usually yes |
+  | Incorrect hand contact | Cut before contact, or composite | Yes, when central to the shot |
+  | Impossible camera path | Rarely | Yes — and simplify the camera prompt |
+  | Character identity drift | Replace the affected shot | Yes — and improve the references |
+
+- **Test at the intended viewing size AND at full resolution.** A small social clip hides minor background errors but makes faces and on-screen text central; a cinema or desktop frame reveals texture crawl and geometry defects. A clip that passes at phone size and fails at full frame has not passed — run both checks before approving.
+- **Generate in batches of 3–5 variations per prompt; comparison is the workflow, not a workaround.** Pick the best 1–2 takes, note what made them successful, and refine the prompt for the next round from that note — do not re-roll the same prompt hoping for a better draw. (Luma's production workflow; applies to every model, and pairs with prompt-discipline §8's one-change-at-a-time iteration.)
+
+---
+
 ## v1.1 Addendum (2026-11-30) — Acceptance gates and the regression rule
 
 A URI version may claim it improves output only when all of these gates pass on the *same brief, same model, same settings class*, A/B against the unprocessed baseline:

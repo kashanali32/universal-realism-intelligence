@@ -74,7 +74,12 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ## [1.1.2] — 2026-11-30
 - **Corrections (from Benchmark Run 001, Trial 3 — a tie, D 80.7 vs E 80.4):** (1) video skin-colour accents amplify frame by frame — new drop-or-anchor rule for video prompts in `core/prompt-discipline.md` §5 (dose words stay image-only); (2) closing expressions escalate — new settled, eyes-open tail rule in prompt-discipline §D and `human-realism/facial-expressions.md` §6 + v1.1.2 calibration note. Both findings added to the §7 failure-mode library.
-- **Status:** local only, GitHub push pending owner approval. Next: Trial 4 re-run of the same vlog brief to test the fixes.
+- **Status:** pushed to GitHub 2026-11-30 (commit c2cb4196; corrected 2026-12-01 — the earlier "local only" status was stale). Next: Trial 4 re-run of the same vlog brief to test the fixes.
 
 ## [1.1.1] — 2026-11-30
 - **Competitor distillation:** the six skills ChatGPT recommends for AI realism were read in full; 20+ techniques that passed the quality gate were integrated across prompt-discipline (v1.1.1 A–H), video-generation (§12), anatomy, composition, lenses, lighting and cameras — each attributed to its source repo. Two source conflicts (exclusions in prose; character restatement) were documented and ruled on by channel/unit instead of silently picking a winner. One repo contributed nothing new (vocabulary duplicating URI rules); one had no written AI-generation techniques yet.
+
+## [1.1.3] — 2026-12-01
+- **Corrections (December monthly re-verification, part 1):** **Sora 2 retired** — OpenAI discontinued the Sora web/app Apr 26, 2026 and the Sora API Sep 24, 2026, no replacement (OpenAI Help Center, read 2026-12-01). §10 Sora guidance annotated RETIRED in place (banner, archived §10.1, retired §7 table row); craft rules transfer to other models, Sora-only parameters do not. Nothing deleted (additive-only policy §2).
+- **Added:** Runway Gen-4.5 + Aleph 2.0 (§7 table; second-hand, flagged); Gemini Omni 1.2 Flash pricing/duration (§11); new video-generation §13 (I2V motion-prompt formula, frame-logically-complete rule, long-take timeline, sound perspective, draft-first workflow); movement §9 (anticipation–action–recovery, material clue, settle test); anatomy §3 (four hand failure conditions); facial-expressions §4 (emotional trajectory in one shot); quality-control §8 (repair-vs-regenerate table, viewing-size test, 3–5 variation batches); documentary-and-vlogging §6 (Revid TikTok studies: POV vs selfie, say-less, AI reach-vs-approval gap, AI-label rules).
+- **Status:** GitHub sync per run report. December re-verification only part-done — full model table still to be re-checked against official docs. Trial 4 and blind review still outstanding.
