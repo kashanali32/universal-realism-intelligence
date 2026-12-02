@@ -22,6 +22,28 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.4 — 2026-12-02 — Veo 3.1 Flow exit, Kling 4.0 verified, Seedance 1.5 Pro audio, locked-clock capture
+
+- **Type:** Technique additions + corrections (patch).
+- **Added:**
+  - Veo 3.1 Flow exit confirmed (Dec 5, 2026; Lite stays in Flow; Cloud GA until at least May 4, 2027) — `creative-domains/video-generation.md` §7, §11.
+  - Kling 4.0 vendor-verified specs + Flash tier + API/ultrawide availability + reference types (`video-generation.md` §11).
+  - Seedance 1.5 Pro native joint audio-video, dialogue-markup surface rule, fixed-camera toggle, flex/draft pricing (`video-generation.md` §12).
+  - Locked-clock in-engine game capture + shot-list-first + sound split (`creative-domains/animation-and-games.md` §B9) — closes the founding release's open question #1.
+  - Nano Banana Pro re-verified against Google's own prompting guide (`creative-domains/image-generation.md` §7).
+- **Refined:** Kling 4.0 10-bit HDR and 2-minute extension marked as roadmap ("coming soon"), not live.
+- **Corrected (with source):** §11's "up to 10-bit HDR" for Kling 4.0 — press release vs Nov 17 product-checked tracker; tracker wins until HDR is seen in the product.
+- **Conflicts documented:** Seedance dialogue markup — double quotes (API/Dreamina surface) vs `{}` (nigo-studio production workflow); use one convention per surface, never mix.
+- **Research basis:** 2026-12-02 daily update pass — see `research/research-log.md`, entry "2026-12-02 — Daily update v1.1.4"; sources in `research/references.md` §14.
+- **Re-verification:** December monthly cycle, part 2 — Kling 4.0 and Nano Banana Pro verified against vendor/Google sources; Veo 3.1 Flow exit tracker-verified (three sources citing Flow's help page). Seedance 2.5, Wan 3.0, MiniMax H3, FLUX 3, GPT Image 2.6 and image-model rows still unchecked.
+
+## v1.1.3 — 2026-12-01 — Sora retirement, Runway Gen-4.5/Aleph 2.0, I2V motion formula (backfilled 2026-12-02 from CHANGELOG.md; version-history entry was missing)
+
+- **Type:** Technique additions + retirement annotation (patch).
+- **Added:** Sora 2 retirement annotation (OpenAI Help Center); Runway Gen-4.5 + Aleph 2.0; Gemini Omni 1.2 Flash pricing/duration; I2V motion-prompt formula, frame-logically-complete rule, long-take timeline, sound perspective, draft-first workflow; movement §9, anatomy §3, facial-expressions §4, quality-control §8, documentary-and-vlogging §6 additions; Revid short-form evidence.
+- **Research basis:** 2026-12-01 daily update pass — see `research/research-log.md`, entry "2026-12-01 — Daily update v1.1.3"; sources in `research/references.md` §13.
+- **Re-verification:** December monthly cycle, part 1 — Sora retirement verified against OpenAI's own pages; Gen-4.5/Aleph and Omni 1.2 second-hand, flagged.
+
 ## v1.0.1 — 2026-11-30 — Sora 2, AI game trailers, Nano Banana Pro, six-check QC
 
 - **Type:** Technique additions (patch).

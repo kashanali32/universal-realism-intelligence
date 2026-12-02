@@ -2,6 +2,22 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.4] — 2026-12-02
+
+### Fixed
+- **Kling 4.0 HDR status corrected:** §11's "up to 10-bit HDR" is now recorded as **coming soon, not live** — Kuaishou's press release announces it, but the Nov 17, 2026 product-checked tracker reports it still coming soon, as is video extension to 2 minutes. Both are roadmap until seen in the product. Verified against Kuaishou's Oct 16, 2026 press release (GlobeNewswire/Nasdaq) + fal.ai spec table + saeedai tracker.
+
+### Added
+- **Veo 3.1 Flow exit confirmed** (video-generation §7 Veo row + §11): Google Flow retires Veo 3.1 Fast, Veo 3.1 Quality and Omni Flash 1.1 on **Dec 5, 2026**; Veo 3.1 Lite stays in Flow (4/6/8 s, 720p); Veo 3.1 stays GA on Google Cloud until at least May 4, 2027. Closes the Dec 1 open item. Tracker-verified via three sources citing Flow's help page (Cirrela, Filmora, appfor.ai) — not read on Flow's help page directly.
+- **Kling 4.0 verified** (§11): launch Oct 15, 2026 confirmed; 3–30 s, up to 10 keyframes, Omni Reference up to 15 assets, stereo audio, 4K/1080p/720p, 21:9 ultrawide, prompts up to 8,000 tokens; developer API live Oct 28, 2026; Kling 4.0 Flash fully live (3–20 s, 720p, no keyframes) as the draft tier; ~15 credits/s at 1080p; reference types include three-view character sheets, grids, storyboards, wireframes.
+- **Seedance 1.5 Pro native audio-video** (video-generation §12): joint audio-video in a single pass with millisecond-precision lip-sync across 8 languages + Chinese dialects (ByteDance paper, arXiv Dec 15, 2025); fixed parameters 24 fps, 4–12 s, 480/720/1080p; `camera_fixed` toggle; `flex` offline tier at 50% price; BytePlus Draft Sample Mode as the platform version of the draft-first workflow.
+- **In-engine game capture — locked clock** (animation-and-games §B9): Unity `Time.captureFramerate = 30`, frames out as 1920×1080 JPGs; drive `Camera.main` yourself, freeze/script AI, 6 warm-up frames; shot-list-first (2.5–5 s shots, 4–6 shots, hook in first 3 s, 20–30 s total); browser/WebGL virtual-clock equivalent; clips carry SFX only, music/titles in post, −14 LUFS; wall-clock ≠ playback time — key beats off the frame-locked counter. Closes the founding release's open question #1 (games sourcing).
+- **Nano Banana Pro re-verified** (image-generation §7): Google's own prompting guide read in full (blog.google, Nov 20, 2025) — up to 14 reference images, role-assignment wording, factual-accuracy constraints for diagrams, brand-look draping onto 3D objects, Google's own limitations list. Closes the Dec 1 open item.
+
+### Notes
+- `updates/version-history.md` had no entries for v1.1.0–v1.1.3; a compact v1.1.3 entry was backfilled from the changelog in this pass. v1.1.0–v1.1.2 entries remain missing — backfill from their changelog sections in a later pass.
+- December monthly re-verification still part-done: Seedance 2.5, Wan 3.0, MiniMax H3, FLUX 3, GPT Image 2.6 and the image-model rows have not yet been re-checked against current official docs.
+
 ## [1.1.3] — 2026-12-01
 
 ### Fixed
