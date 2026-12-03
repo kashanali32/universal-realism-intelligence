@@ -22,6 +22,22 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.5 — 2026-12-03 — December re-verification part 3; era lock, score separation, five-panel sheet
+
+- **Type:** Technique additions + re-verification (patch).
+- **Added:**
+  - Wan 3.0 / MiniMax H3 / FLUX 3 Max model rows + Seedance 2.5 and Higgsfield Cinema Studio 4.0 extensions (`creative-domains/video-generation.md` §7).
+  - Gemini Omni 1.2 multi-source verification + 1.1→1.2 auto-routing live today (`video-generation.md` §11).
+  - Seedance 2.5 timestamp prompting + reference-clip length rule + task separation (`video-generation.md` §12).
+  - New `video-generation.md` §14: era lock + anachronism sweep, score separation, plan-first pipeline.
+  - Five-panel character sheet (`human-realism/anatomy.md`); hands restraint in dialogue (`human-realism/movement.md` §10); phonetic name spelling (`human-realism/speech-and-lipsync.md` §9); take-budget rule (`core/quality-control.md` §9).
+  - GPT Image 2.6 Flare/Sunburst row (`creative-domains/image-generation.md` §7).
+- **Refined:** Gemini Omni 1.2's Dec 1 second-hand flag upgraded to multi-source-verified (Google's own pages still not opened directly).
+- **Corrected (with source):** None.
+- **Conflicts documented:** None. (Note: Seedance 2.0 prompts with rapid 1-second cuts give glitchy results on 2.5 — re-time into whole-second beats, don't reuse; the 180-second mode is Dreamina-only, not an API feature.)
+- **Research basis:** 2026-12-03 daily update pass — see `research/research-log.md`, entry "2026-12-03 — Daily update v1.1.5"; sources in `research/references.md` §15.
+- **Re-verification:** December monthly cycle, part 3 — Wan 3.0, Seedance 2.5, MiniMax H3, FLUX 3 Max, GPT Image 2.6 and Gemini Omni 1.2 verified; Runway Gen-4.5/Aleph 2.0, Higgsfield Cinema Studio 4.0 and arena figures still second-hand; Veo 3.1 Flow exit Dec 5, 2026 (two days out).
+
 ## v1.1.4 — 2026-12-02 — Veo 3.1 Flow exit, Kling 4.0 verified, Seedance 1.5 Pro audio, locked-clock capture
 
 - **Type:** Technique additions + corrections (patch).

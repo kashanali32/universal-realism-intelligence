@@ -2,6 +2,23 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.5] — 2026-12-03
+
+### Added
+- **Wan 3.0, MiniMax H3, FLUX 3 Max model rows** (video-generation §7): Wan 3.0 (2–30 s, 480/720/1080p, $0.05/$0.10/$0.20 per s, document-to-video input, up to 20 references, API-only, no 4K); MiniMax H3 (4–15 s, up to 2K, 24 fps fixed, native stereo audio, omni-reference up to 12 files, instruction-based editing, motion transfer, open weights Aug 3, 2026 with regional exclusions); FLUX 3 Max (5–20 s, 720p native, keyframes-to-video with up to 10 images pinned to exact 24 fps frames, ~11 s render per 10 s clip, $0.17/s 720p). Seedance row extended with verified Seedance 2.5 specs (4–30 s, 50 references, 1080p 10-bit); Higgsfield row extended with Cinema Studio 4.0 (camera/lens/aperture/move/lighting as settings, Genre/Era/Tempo, Emotion Wheel, Soul ID — second-hand, flagged).
+- **Gemini Omni 1.2 verified** (§11): pricing/duration confirmed against Google's official pricing page via four independent Nov 2026 checks ($12.00/1M video output tokens, ~$0.07/s at 720p, 3–15 s, first/last frame 3–10 s, extension to 30 s API / 40 s Cloud, Interactions API only, no free tier); Omni 1.1 → 1.2 auto-routing takes effect today, Dec 3, 2026 — treat 1.1 as gone. Dec 1 second-hand flag upgraded to multi-source-verified.
+- **Seedance 2.5 timestamp prompting** (§12): whole-second beats (2–3 s per beat, one action + one camera move); reference clips best at 5–10 s (2 s too little, 30 s dilutes); reference/edit/extension are distinct tasks with different locked parameters; 180-second mode is Dreamina-only, not API.
+- **New video-generation §14 — era lock, score separation, plan-first pipeline** (NOLGIA, tested, updated Dec 2, 2026): name the era in every prompt, sweep every still/take for anachronisms (their 1990s rooftop kept One World Trade Center, opened 2014); NO background music in shot prompts — dialogue + ambience only, score made separately and ducked under voice; plan-first pipeline (script → plan → sheets → locations → shot list → locked stills → prompts → score → edit).
+- **Five-panel character sheet** (anatomy.md): front portrait, full-body front/back with no face, two three-quarter close-ups written as "toward the LEFT/RIGHT edge of the frame" (the "her left/right side" wording failed); mid-grey, no text; Sunburst drew it right first try; "fix the sheet, not the shot".
+- **Hands restraint in dialogue prompts** (movement §10): list allowed small gestures, hands sometimes completely still, no pointing/influencer gestures.
+- **Phonetic name spelling** (speech-and-lipsync §9): spell brand names the way they sound ("That's the nol-jia workflow"); keep lines short enough for the shot's seconds.
+- **Take-budget rule** (quality-control §9): retakes scale with actions per shot (2-action ≈ 3 takes, 6-action ≈ 10 takes in the tested short); change one thing per take; check face/hands/wardrobe/era before judging the rest.
+- **GPT Image 2.6 Flare/Sunburst row** (image-generation §7): Nov 4, 2026; complexity parameter (low/medium/high, high default); animated GIF + SVG output; image markup; gpt-image-2 leaves the API Feb 10, 2027; identical token rates ($5/$8/$30 per 1M).
+
+### Notes
+- December monthly re-verification is now substantially done for the video/image model tables. Still second-hand: Runway Gen-4.5/Aleph 2.0 (not yet re-verified against runway.com), Higgsfield Cinema Studio 4.0, arena figures for Wan 3.0 / MiniMax H3 / FLUX 3 Max, Veo 3.1 Flow exit (tracker-verified; exit happens Dec 5, 2026 — two days from this pass).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.4] — 2026-12-02
 
 ### Fixed

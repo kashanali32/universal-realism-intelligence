@@ -110,6 +110,13 @@ Apply the same bands to every dimension:
 - **Test at the intended viewing size AND at full resolution.** A small social clip hides minor background errors but makes faces and on-screen text central; a cinema or desktop frame reveals texture crawl and geometry defects. A clip that passes at phone size and fails at full frame has not passed — run both checks before approving.
 - **Generate in batches of 3–5 variations per prompt; comparison is the workflow, not a workaround.** Pick the best 1–2 takes, note what made them successful, and refine the prompt for the next round from that note — do not re-roll the same prompt hoping for a better draw. (Luma's production workflow; applies to every model, and pairs with prompt-discipline §8's one-change-at-a-time iteration.)
 
+## 9. 2026-12-03 additions — the take-budget rule
+
+*Source: NOLGIA, "How to make realistic AI videos" (read in full 2026-12-03) — a tested Seedance 2.5 short, three shots, take counts recorded. Extends §8's variation batches — it does not replace them.*
+
+- **Retakes scale with actions per shot — budget takes by action count, not by optimism.** In NOLGIA's tested short, a 2-action shot took **3 takes**, a 4-action shot took **4**, and a 6-action shot (walk, line, hail a taxi, two people getting in, second line, car driving away) took **10**. The 3–5 variation batch in §8 is the floor for simple shots; a busy shot needs a bigger budget. When scoping a sequence, count the actions per shot first and price the takes accordingly — a shot with six actions is not a one-roll shot.
+- **Change one thing per take; check the big four before judging the rest.** Watch each take for the face, the hands, the wardrobe and the era before judging anything else — a take that fails one of those is a failed take whatever else it got right. When a shot keeps missing its framing or its place, add a locked still first: it is cheaper to fix a picture than a video (see video-generation.md §14, plan-first pipeline).
+
 ---
 
 ## v1.1 Addendum (2026-11-30) — Acceptance gates and the regression rule

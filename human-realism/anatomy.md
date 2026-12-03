@@ -89,3 +89,12 @@ The identity artefact that feeds every consistency lock: generate ONE 16:9 sheet
 - The outfit is written **item by item** (garment, material, colour, wear), because the full-body panels are built entirely from that text.
 - A wardrobe change means a **new sheet**, never an ad-hoc description mid-sequence.
 - Ship the sheet with a fixed role line: *"@Image 1 defines NAME's facial features, hairstyle, and clothing. Do not use the grey background or the panel layout."*
+
+## v1.1.5 (2026-12-03) — The five-panel character sheet (NOLGIA, tested on GPT Image 2.6)
+
+*Source: NOLGIA, "How to make realistic AI videos" (read in full 2026-12-03; guide updated Dec 2, 2026). Extends the v1.1.1 three-panel sheet above — it does not replace it: use five panels when profile/three-quarter identity matters; three panels when the brief is front-facing only.*
+
+- **Layout — five panels on mid-grey:** (1) front portrait, waist up, face exactly forward, head level — the one straight-on face; (2) full-body front, **no face** (cropped below the chin, so the outfit and both shoes are the subject); (3) full-body back, **no face** (back of the hair and the whole back of the outfit); (4–5) two three-quarter close-ups, one from each side. Plain mid-grey seamless backdrop, soft even light from the front in every panel, thin white gutters, **no text**. One outfit in every panel — the sheet is what every shot copies.
+- **Wording trap — write the close-ups as frame directions, not body directions.** Write "the face turned toward the LEFT edge of the frame" and "toward the RIGHT edge". Written as "her left side" / "her right side", one of NOLGIA's two sheets came back with **both close-ups facing the same way**. Then check the body panels show no face.
+- **Proven on GPT Image 2.6 Sunburst** — the five-panel layout came back as written on the first try; Flare drew it too (NOLGIA, Dec 2026). See image-generation.md §7 for the Flare/Sunburst split.
+- **Fix the sheet, not the shot.** Anything wrong on the sheet is wrong in every shot that uses it: a modern haircut, a logo, a second outfit, an era leak. Regenerate the sheet until it is right — it costs one image, and a shot costs far more. Check the sheet for the era before saving it (see video-generation.md §14, era lock).

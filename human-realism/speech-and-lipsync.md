@@ -69,3 +69,9 @@ Order matters more than any single setting:
 - **Kling:** native dialogue/lip-sync cited as a strength; state all constraints positively in the main prompt (negatives are partially ignored).
 - **Pika-class:** fast lip-sync suitable for short social clips.
 - **Any model:** if native lip-sync is weak, the fallback is the §7 pipeline — locked audio + a dedicated lip-sync pass on a realism-graded still beats re-rolling whole generations.
+
+## 9. 2026-12-03 additions — spell names the way they sound
+
+*Source: NOLGIA, "How to make realistic AI videos" (read in full 2026-12-03). Extends §7's upstream workflow — it does not replace it.*
+
+- **Spell brand and proper names phonetically in dialogue.** Write the name the way it is said, so the model knows how to pronounce it: NOLGIA's street prompt writes *"That's the nol-jia workflow"* — the brand spelled as it sounds. A misread name means another take, and a line that runs past the end of the shot means another take: keep lines short enough for the seconds you picked, and put the phonetic spelling in the dialogue block itself, not in a note the model may ignore.
