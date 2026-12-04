@@ -2,6 +2,22 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.6] — 2026-12-04
+
+### Added
+- **Runway Gen-4.5 / Aleph 2.0 re-verified** (video-generation §7): closes the Dec 1 open item — read on runway.com/pricing directly today (Gen-4.5 12 credits/s confirmed in Runway's own FAQ; Standard 625 credits = 52 s, Pro 2,250 = 187 s, Max 9,500 = 791 s; Free 125 one-time credits, no Gen-4.5; Max rolls credits 1 month and is the only tier with HDR/ProRes/image-sequence output). Aleph 2.0: 28 credits/s, 56-credit minimum per edit; ProRes/PNG +5 credits/s, 10-bit HDR +20/s (40/s above 4 MP). Gen-4.5 help-article details: 2–10 s, 720p, 24/25 fps, 9:16–21:9 for I2V. Legacy Unlimited → Max migration from Dec 1, 2026.
+- **FLUX 3.1 Image row** (image-generation §7): launched Dec 3, 2026 (BFL announcement read in full) — ~3 s per 1 MP, up to 16 MP/4K (BFL's own chart: 13.0–20.5 s at 16 MP, so "under 15 s" is the best case); fast $0.015 / quality $0.030 per 1 MP; mask-based editing, hex codes, bounding boxes (1–32), in-image text editing/translation, multi-reference consistency; Artificial Analysis #7 T2I / #8 editing (independent check).
+- **Video post pass** (quality-control §10): upscale first (video-tuned upscaler), light gaussian blur, 35mm grain 20–40% opacity, desaturate 10–15%, lift blacks, warm/teal cast — in that order (invideo, read in full). Room-tone bed + diegetic detail under every shot; sound is half the pass.
+- **Yield budget** (quality-control §10): ~25% of generated clips editorially usable (41 of 164 in a documented 3-minute episode; ~5 s used per 15 s generation; ~3 generations per usable shot) — the planning number for a whole sequence.
+- **10-second test** (quality-control §10): Runway's Jan 2026 study (1,043 people, 57.1% correct; people clips 58–65% correct, animals/buildings fooled viewers more often than real footage) + five-question phone check (faces/hands, weight, shadows, sound, consistency) + disclosure mechanics (YouTube auto-labels, TikTok, Meta AI info, EU Aug 2026).
+- **"You can't prompt your way to gravity"** (movement §11): T2VPhysBench (arXiv:2505.00337) — all 10 models below 0.60 compliance in every one of 12 physical-law categories; law-specific prompt hints failed to fix violations and some made them worse. Slow-camera vocabulary that holds (slow push-in, static locked shot, gentle pan left) vs fast/sudden/whip pan; energy from the edit; medium-distance framing for people; cut before a big head turn.
+- **Cast the face first** (video-generation §13): generate close-up portraits in a skin-texture image model (Recraft V4 named) before driving video off the reference still.
+- **Disclosure mechanics** (anti-ai-slop.md): platform labeling facts added as a dated note.
+
+### Notes
+- December monthly re-verification is now done for the video/image model tables except remaining second-hand items: Higgsfield Cinema Studio 4.0, Wan 3.0 / MiniMax H3 / FLUX 3 Max arena figures, Veo 3.1 Flow exit (tracker-verified; exit happens tomorrow, Dec 5, 2026).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.5] — 2026-12-03
 
 ### Added

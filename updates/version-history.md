@@ -22,6 +22,21 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.6 — 2026-12-04 — Runway re-verification closes; FLUX 3.1 Image; video post pass; physics-hint finding
+
+- **Type:** Technique additions + re-verification (patch).
+- **Added:**
+  - Runway Gen-4.5 / Aleph 2.0 re-verification (`creative-domains/video-generation.md` §7) — read on runway.com/pricing directly; Aleph minimum + export surcharges; plan/rollover details; closes the Dec 1 open item.
+  - FLUX 3.1 Image row (`creative-domains/image-generation.md` §7) — launched Dec 3, 2026; mask-based editing, hex codes, bounding boxes, in-image text editing.
+  - New `core/quality-control.md` §10: video post pass (upscale → blur → grain 20–40% → desaturate 10–15%), yield budget (~25% usable), 10-second test, disclosure mechanics.
+  - New `human-realism/movement.md` §11: T2VPhysBench finding (you can't prompt your way to gravity), slow-camera vocabulary, energy from the edit, medium-distance framing, head-turn cut.
+  - Cast-the-face-first (`video-generation.md` §13, Recraft V4); disclosure-mechanics note (`core/anti-ai-slop.md`).
+- **Refined:** Runway Gen-4.5/Aleph 2.0's Dec 1 second-hand flag removed — now first-hand verified against runway.com.
+- **Corrected (with source):** None.
+- **Conflicts documented:** None. (Note: BFL's "under 15 s" 16 MP claim vs its own chart's 13.0–20.5 s range — recorded as best-case, not range.)
+- **Research basis:** 2026-12-04 daily update pass — see `research/research-log.md`, entry "2026-12-04 — Daily update v1.1.6"; sources in `research/references.md` §16.
+- **Re-verification:** December monthly cycle, part 4 — Runway Gen-4.5/Aleph 2.0 verified first-hand; FLUX 3.1 Image added from BFL's own announcement. Still second-hand: Higgsfield Cinema Studio 4.0, arena figures for Wan 3.0 / MiniMax H3 / FLUX 3 Max; Veo 3.1 Flow exit Dec 5, 2026 (tomorrow).
+
 ## v1.1.5 — 2026-12-03 — December re-verification part 3; era lock, score separation, five-panel sheet
 
 - **Type:** Technique additions + re-verification (patch).
