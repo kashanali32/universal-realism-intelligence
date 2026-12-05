@@ -22,6 +22,21 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.7 — 2026-12-05 — Veo 3.1 Flow exit in effect; consequences-not-verbs; voice-first ads; Nano Banana Cloud guide
+
+- **Type:** Technique additions + re-verification (patch).
+- **Added:**
+  - Veo 3.1 Flow exit, first-hand (`creative-domains/video-generation.md` §7) — read on Google Flow's help page on the day it took effect; Lite-only Flow, Omni 1.2 Flow specs, Cloud route; closes the Dec 4 open item.
+  - "Consequences, not verbs" + restraint clause (`human-realism/movement.md` §12) — diminishing-sequence physics, "Realistic, not a monster", restraint reads as real.
+  - Two-state sheet, real stock start frame, grayboxing, black-video performance transfer, Nano Banana→Veo keyframes, captured grain (`creative-domains/video-generation.md` §14).
+  - Voice-first talking-ad workflow (`human-realism/speech-and-lipsync.md` §10) — lock voice first, script as spoken, accent naming, one take, three-spot check.
+  - Nano Banana Pro Cloud-guide refinement (`creative-domains/image-generation.md` §7) — strong verb, positive framing, multimodal formula, semantic masking, text-first hack, context windows, C2PA/SynthID, Nano Banana 2 Lite/2.1; closes the Dec 4 known-limitation note.
+- **Refined:** Veo row's Dec 2 tracker-verified exit note upgraded to first-hand on the effective date; Nano Banana Pro row's Dec 2 blog.google verification joined by the Cloud guide.
+- **Corrected (with source):** None.
+- **Conflicts documented:** None. (Note: elabsai's supermarket-tins regression recorded as a compositing fix, not a prompt fix — the baked-text rule has a known hard case.)
+- **Research basis:** 2026-12-05 daily update pass — see `research/research-log.md`, entry "2026-12-05 — Daily update v1.1.7"; sources in `research/references.md` §17.
+- **Re-verification:** December monthly cycle, part 5 — Veo 3.1 Flow exit verified first-hand; Nano Banana guides read on Google's own pages. Still second-hand: Higgsfield Cinema Studio 4.0, arena figures for Wan 3.0 / MiniMax H3 / FLUX 3 Max, Veo 3.1 Cloud pricing and Lite credit cost.
+
 ## v1.1.6 — 2026-12-04 — Runway re-verification closes; FLUX 3.1 Image; video post pass; physics-hint finding
 
 - **Type:** Technique additions + re-verification (patch).

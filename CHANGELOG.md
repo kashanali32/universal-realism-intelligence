@@ -2,6 +2,19 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.7] — 2026-12-05
+
+### Added
+- **Veo 3.1 Flow exit — now in effect, first-hand** (video-generation §7): read on Google Flow's own help page today, Dec 5, 2026 — Veo 3.1 Fast, Veo 3.1 Quality and Omni Flash 1.1 retired from Flow; Flow now offers Veo 3.1 Lite only (720p, 4/6/8 s, no video-to-video editing, no extend) plus Gemini Omni 1.2 Flash (3–10 s without a subscription, 3–15 s with Plus/Pro/Ultra; 360p drafts at one-third the 720p credit cost; Extend/Upscale with a subscription; custom voices). Lite costs 10 Flow credits a clip, 50 free daily credits (second-hand, flagged); full Veo 3.1 after Dec 5 means Google Cloud at $0.40/s with audio (second-hand, flagged), also on Higgsfield/Luma/Hailuo/Dreamina/Firefly. Closes the Dec 4 open item.
+- **"Consequences, not verbs"** (movement §12): write physics as a diminishing sequence — "bounces, each lower and shorter, losing energy, stops against a can" — plus the restraint clause ("Realistic, not a monster: no glowing eyes, no fangs, no gore") and restraint-as-real performance ("hands trembling, not shaking; lowers the rifle slowly, and does not sob") — elabsai, read in full with LTX 2.5 rendered proof.
+- **Two-state character sheet, real stock start frame, grayboxing, black-video performance transfer** (video-generation §14): one sheet, intact + wounded halves, flashback = damage change not recasting; build the I2V start frame from a real stock still (supplies grade/lens/grain, reduces waxy skin); lock motion with a video reference (character sheet + start frame + stock video); record a real performance and export it as black video with sound baked in so the model transfers the inflection; Nano Banana keyframes → Veo animation; finish with real captured grain; honest limit — supermarket baked-text is a compositing fix, not a prompt fix.
+- **Voice-first talking-ad workflow** (speech-and-lipsync §10): lock the voice first and let the face follow it (Aurora 2.0 vendor validation: 99.97% waveform correlation, 0 ms offset); write the script as spoken ("twelve ninety-nine", not "$12.99"); match portrait mood to voice; name the accent per speaker; one portrait for the whole ad; run the script in one take, don't chunk-and-stitch; three-spot export check (hard consonants p/b/m, first-line accent, last second).
+- **Nano Banana Pro — Google Cloud guide read first-hand** (image-generation §7): strong-verb open, positive framing ("empty street" not "no cars"), multimodal formula [Reference images] + [Relationship instruction] + [New scenario], semantic masking via text, text-first hack, context windows (131,072 Nano Banana 2 vs 65,536 Pro), knowledge cutoff Jan 2025, C2PA + SynthID on all outputs, Nano Banana 2 Lite (free default) / 2.1 (standard). Closes the Dec 4 known-limitation note.
+
+### Notes
+- December monthly re-verification is now done for the video/image model tables except remaining second-hand items: Higgsfield Cinema Studio 4.0, Wan 3.0 / MiniMax H3 / FLUX 3 Max arena figures, Veo 3.1 Cloud pricing and Lite credit cost (flagged in-module).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.6] — 2026-12-04
 
 ### Added
