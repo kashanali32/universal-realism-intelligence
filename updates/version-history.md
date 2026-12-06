@@ -22,6 +22,19 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.8 — 2026-12-06 — Shot Card v2; Kling 4.0 first-hand; faceless-channel seams
+
+- **Type:** Technique additions + re-verification (patch).
+- **Added:**
+  - Shot Card v2 (`creative-domains/video-generation.md` §15) — one card, reordered per model; reference-role binding; negatives rule; six words to cut; beat-density warning; 3-take check; camera-move precision.
+  - Kling 4.0 first-hand confirmation (`creative-domains/video-generation.md` §15) — read on Kling's own User Guide today; 10-bit HDR and 2-minute extension still "coming soon".
+  - Faceless channels (`creative-domains/documentary-and-vlogging.md` §7) — seams not the model: 3–5 s clips, AI/real mix, hands rule, melting pass, audio numbers, script/edit/account rules.
+- **Refined:** Kling 4.0 row's Dec 2 press-release + tracker verification upgraded to first-hand (official guide read today); NOLGIA's Dec 3 read re-verified (no re-additions — era lock, score separation, five-panel sheet, take budget already in URI).
+- **Corrected (with source):** None.
+- **Conflicts documented:** None. (Note: ClipNovia states no controlled test of prompt order has been published — the reorder rule is what each maker's guide recommends, not a measured ranking; recorded in-module.)
+- **Research basis:** 2026-12-06 daily update pass — see `research/research-log.md`, entry "2026-12-06 — Daily update v1.1.8"; sources in `research/references.md` §18.
+- **Re-verification:** December monthly cycle, part 6 — Kling 4.0 verified first-hand against its official guide. Still second-hand: Higgsfield Cinema Studio 4.0, arena figures for Wan 3.0 / MiniMax H3 / FLUX 3 Max, Veo 3.1 Cloud pricing and Lite credit cost, BytePlus Seedance 2.5 guide content (JS-gated page, via ClipNovia).
+
 ## v1.1.7 — 2026-12-05 — Veo 3.1 Flow exit in effect; consequences-not-verbs; voice-first ads; Nano Banana Cloud guide
 
 - **Type:** Technique additions + re-verification (patch).

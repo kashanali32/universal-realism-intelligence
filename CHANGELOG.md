@@ -2,6 +2,17 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.8] — 2026-12-06
+
+### Added
+- **Shot Card v2** (video-generation §15): one fixed-field card (MODEL / LENGTH / REFERENCES / SUBJECT / SETTING / LOOK / CAMERA / BEATS / AUDIO / EXCLUDE) — write the shot once, change only the order and time format per model. Per-model reorder rule (Kling 4.0 refs-first, Seedance 2.5 refs + one sentence + whole-second beats, Seedance 2.0 shot numbers only, Veo 3.1 camera-first with [00:00-00:02] segments, Kling 3.0 Custom Multi-Shot); reference-role binding ("@Image1 defines ___; preserve its ___"); negatives rule — Kling first-hand: "Negative prompts can increase the likelihood of errors", only no subtitles + no background music; six words to cut (beautiful, cinematic, epic, stunning, premium, high quality) with Kling's replacement table; beat-density warning; 3-take check; camera-move precision (say which way and how far; pick a move or write one, not both).
+- **Kling 4.0 — first-hand confirmation** (video-generation §15): read on Kling's own User Guide today — 10-bit HDR output and 2-minute extension are still "coming soon", not live (Dec 3 correction still holds); Omni Reference up to 15 assets, 10 keyframes, 3–30 s, 8,000-token prompts, targeted edits; Omni Reference and Keyframes entry points cannot be combined in one task.
+- **Faceless channels** (documentary-and-vlogging §7): the seams, not the model — 3–5 s clips; one grade/lens/lighting setup; 50–70% AI / 30–50% real mix with real footage for hands/crowds/complex motion; hands out of frame (0.3 s edge gesture invisible vs 2 s typing close-up); post shake <2% of frame; melting pass (scrub at 2× frame by frame); audio numbers (150–400 ms silences, slow last 3 words ~5%, VO −3 to −6 dB peak, room tone −35 dB, music 12–18 dB below narration); avatars sparingly (3–8 s hooks); script rules (kill the generic opener, read aloud, one slightly-off aside, four-question checklist); edit rules (cut every 2–4 s, break the karaoke-caption template); account-level tells (1–3 posts/day, vary times/lengths, skip a day, vary thumbnails).
+
+### Notes
+- December monthly re-verification is now done for the video/image model tables except remaining second-hand items: Higgsfield Cinema Studio 4.0, Wan 3.0 / MiniMax H3 / FLUX 3 Max arena figures, Veo 3.1 Cloud pricing and Lite credit cost (flagged in-module). BytePlus Seedance 2.5 guide content is second-hand via ClipNovia (page is JS-gated).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.7] — 2026-12-05
 
 ### Added

@@ -290,3 +290,46 @@ Quality-control §10 already prescribes 35mm grain at 20–40% opacity in the po
 
 ### Honest limit — the baked-text rule is hardest on supermarket sets
 elabsai's rendered proof (LTX 2.5, 768×1024, 65 frames, 24 fps, 8 steps, seed 39393) carries an honest regression: the tins in the supermarket aisle kept insisting on labels. A supermarket is the hardest set for the no-baked-text rule; plain unlabelled cans reduced it but did not remove it — and that is a **compositing fix, not a prompt fix**. When a set is full of labelled products, plan to composite or relabel in post; do not burn generations on a prompt the model cannot obey.
+
+---
+
+## §15 (2026-12-06) — The Shot Card v2: one card, reordered per model; reference-role binding; six words to cut
+
+*Sources: Kling, "Kling 4.0 User Guide" (Nov 4, 2026 — read directly 2026-12-06); ClipNovia, "AI Video Prompt Template 2026: Timestamped Shot Card" (updated Nov 20, 2026 — read in full 2026-12-06), which maps the official guides for Kling 4.0, Seedance 2.5 (BytePlus, updated Nov 19, 2026 — the BytePlus page itself is JavaScript-gated, so its content is via ClipNovia's reading and is flagged second-hand below), Veo 3.1 (Google Cloud guide, Oct 15, 2025) and Seedance 2.0; NOLGIA, "How to make realistic AI videos" (read in full 2026-12-03, re-checked 2026-12-06) for the camera-move precision rule. These extend §§1, 6, 12 and 13 (five-part formula, one camera move per shot, timestamp beats, I2V formula) — they do not replace them.*
+
+The newest models (Kling 4.0, Seedance 2.5) converged on the same prompt skeleton: **references first, scene set once, action as timed beats, audio last**. Write the shot once as a fixed-field card, then change only the order and the time format when you switch models — not the idea.
+
+```
+SHOT CARD v2
+MODEL: [Veo 3.1 / Kling 3.0 / Kling 4.0 / Seedance 2.0 / Seedance 2.5]
+LENGTH: [seconds; start with the shortest length the model allows]
+REFERENCES: [@Image1 = the barista; keep face, hair, green apron]
+  [@Video1 = camera move only; do not use its background]
+  (leave empty for text-only prompts)
+SUBJECT: [one fixed label, e.g. "the barista, 30s, green apron"]
+SETTING: [place, time of day, light source, surfaces you can see]
+LOOK: [palette, lens, texture; no mood words]
+CAMERA: [shot size + one named move + height or speed + what it ends on]
+BEATS: 0-3 s: [one visible action]
+  3-6 s: [next action or camera change]
+  6-8 s: [closing shot]
+AUDIO: [dialogue in "double quotes", sounds tied to actions, ambience]
+EXCLUDE: [only what the model adds unasked: no subtitles, no background music]
+```
+
+- **Two filling rules.** Every field must hold something a camera or microphone could capture; a field that only holds a mood is empty. Every beat gets **one action that fits its slot** — BytePlus warns (via ClipNovia) that if a time range holds too little, "the model may improvise more freely," and if it holds too much, the result "may contain excessive cuts or omit parts of the plot."
+- **The reorder rule, per model.** Keep the card; change only the order of the lines and the time format:
+  | Model | Order to paste | Time format |
+  |---|---|---|
+  | Kling 4.0 | REFERENCES → SETTING + LOOK + CAMERA as one "Overall settings" line → BEATS → AUDIO → EXCLUDE | Second ranges: "0–X s", "X–Y s", "Y s–end"; 3–30 s |
+  | Seedance 2.5 | REFERENCES by upload order → one sentence of SUBJECT + SETTING + event + LOOK + CAMERA → BEATS → constants (camera position, light, sound) → EXCLUDE | Whole seconds, no gaps; up to 30 s |
+  | Seedance 2.0 | SUBJECT and ACTION first | **No timestamps** — "only responds to shot numbers": "Shot 1 … cut to Shot 2 …" |
+  | Veo 3.1 | CAMERA first (Google calls cinematography "the most powerful tool for conveying tone and emotion"), then SUBJECT, ACTION, SETTING, LOOK, then AUDIO with "SFX:" and quoted dialogue | `[00:00-00:02]` segments; 8 s max per clip, one card per clip |
+  | Kling 3.0 | SUBJECT and SETTING first, then Custom Multi-Shot "Shot 1", "Shot 2" labels, each beat with its own framing and motion | Time points ("At the 4th second") |
+  ClipNovia is explicit that **no controlled test of prompt order has been published** — this is what each maker's guide recommends, not a measured ranking. Re-check the current guide for the model you use.
+- **Reference-role binding — the load-bearing line.** Kling's guide, read directly: give every asset its role in the prompt text — *"@Image1 defines the scene. Preserve its spatial layout, furnishings, and lighting"* / *"@Image2 defines the female protagonist. Preserve her facial features, hairstyle, and clothing."* If you provide only asset IDs without roles, "the model will infer their intended use, making the results less predictable." When several assets supply different information, state each asset's scope and explicitly exclude what must **not** carry over. Two traps: do not rely on a name written inside a reference image — bind each image to its role in the prompt text (BytePlus, via ClipNovia); and bind image and voice in one line when a character speaks — *"Image 1 depicts the protagonist John and uses the voice timbre from Audio 1."* To keep one face across a whole Short, store those bindings once in an identity block and paste it into REFERENCES on every card.
+- **Negatives — Kling's rule, first-hand.** *"Use descriptive language and minimize abstract terms and negative instructions… Negative prompts can increase the likelihood of errors."* Only two negatives are truly necessary: **no subtitles** and **no background music** — the model may add both by default. For Veo, Google's guide recommends the positive form instead: describe the empty street rather than writing "no cars."
+- **Six words to cut from every card:** beautiful, cinematic, epic, stunning, premium, high quality. Kling's own replacement table: *"Premium look"* → *"Side backlighting outlines the object's edges, the background is blurred, and fine matte grain is visible on the surface."* Replace each word with something visible: a light source and its direction, a surface, a lens, a named camera move. (This is the card-level application of prompt-discipline's restraint and numbers-to-beats rules.)
+- **The 3-take check (before committing a whole video).** Pick the cheapest model that suits the shot. Run the same card twice at the shortest length: once with BEATS as timestamps, once as plain sentences in order — three takes each. Count how many takes put each action where you asked. If both land equally, keep the simpler version and spend the effort on the fields. Skip the test on Seedance 2.0 (timestamps are ignored there).
+- **Camera-move precision — say which way, and how far (NOLGIA).** §6 already says one move per shot; the precision rule is: describe the move from start to end with direction *and* distance — the rooftop pan in NOLGIA's short is written as the shortest turn toward him, at the same height, with no tilt, orbit or push-in. The more exactly you describe the move, the less the model invents. And: pick a standard move **or** write one — not both.
+- **Kling 4.0 — first-hand confirmation (read on Kling's own guide, 2026-12-06).** The guide confirms the Dec 3 correction still holds: **10-bit HDR output and video extension to 2 minutes are both still marked "coming soon," not live** — do not brief HDR delivery or 2-minute extensions on Kling 4.0 yet. Confirmed live: Omni Reference up to **15 assets** (10 images, 5 videos totalling ≤30 s, 7 elements incl. 3 video elements, 3 voice profiles), up to **10 keyframes**, **3–30 s** in 1-second steps, 720p/1080p/4K, 21:9, stereo audio, prompts up to **8,000 tokens**, targeted edits (expression, body movement, camera position/move, background, style) that keep the rest of the shot stable. The two entry points (Omni Reference vs Keyframes) **cannot be combined in one generation task** — pick one per shot.
