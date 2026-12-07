@@ -129,6 +129,17 @@ Apply the same bands to every dimension:
 
 ---
 
+## 11. 2026-12-07 additions — the ordered QA checklist; the 20-attempt rule; the five-word failure log
+
+*Sources: Orelon, "Photorealistic AI Video: A Practical Workflow Guide" and "Photorealistic AI Video: A Cinematic Workflow Guide" (both published Dec 3, 2026, read in full 2026-12-07). These extend §§4, 8 and 10 — they do not replace them.*
+
+- **The ordered QA checklist — run it on every clip before it enters the edit.** (1) Play at full speed once without pausing — tells that vanish in stills appear instantly in motion. (2) Check hands, then eyes, then feet, in that order. (3) Look for texture drift — a surface that changes pattern mid-clip. (4) Verify shutter and blur consistency with the neighbouring shots. (5) Confirm the grade matches across the sequence, not just within the clip. (6) Watch with sound off, then with sound on — problems hide in whichever mode you skip. (7) Check the first and last frame; cuts land on them. The recurring mistakes are predictable: prompting with style words instead of physical description, asking one generation to do too much, ignoring sound until the end, grading each clip separately, and chasing a perfect single take instead of cutting around an imperfect one. Editors solve in the timeline what generators cannot: two mediocre clips joined by a motivated cut will always beat one ambitious clip that falls apart at second four.
+- **The 20-attempt rule — past roughly twenty attempts on a simple shot with no improvement, the problem is not the seed.** Change one variable per generation, batch three to five variations of the same brief, compare them side by side at the same playback size, and log what you changed. Past ~20 attempts with no improvement, stop rerolling and rewrite the brief — the description, the reference, or the duration is wrong. Plan for five to fifteen attempts per usable shot on complex subjects, fewer on simple ones. (Pairs with §9's take-budget rule and §8's variation batches: the batch is the floor, the take budget prices the shot, the 20-attempt rule is the stop condition.)
+- **The five-word failure log.** Log why a clip failed in five words or fewer — "soft hands", "sliding feet", "plastic skin", "wrong shutter", "dead eyes". That log becomes more valuable than any tutorial, because it describes your subjects and your taste rather than someone else's demo reel. Keep the seeds and settings of anything that nearly worked alongside the log.
+- **Cut on motion; deliver soft, not sharp.** Trim a frame or two into a movement to hide imperfections at the clip boundary and make the edit feel intentional. Deliver at a sensible bitrate with normal compression: a slightly soft, grainy export reads as footage, while a crisp, over-sharpened one reads as a render. (Extends §5's finishing order: compression last, and the delivery choice is part of the finish, not an afterthought.)
+
+---
+
 ## v1.1 Addendum (2026-11-30) — Acceptance gates and the regression rule
 
 A URI version may claim it improves output only when all of these gates pass on the *same brief, same model, same settings class*, A/B against the unprocessed baseline:

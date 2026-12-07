@@ -2,6 +2,19 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.9] — 2026-12-07
+
+### Added
+- **Production loop** (video-generation §16, new): four-layer diagnosis (optical / material / motion / atmospheric — name the layer before rewriting the prompt); frame-rate rule (24 fps + motion blur reads as cinema, 60 fps with crisp edges reads as a render); aperture + light level as one decision (bright interior f/8 vs candlelit f/1.4); one focal length per scene (24mm / 50mm / 85mm roles); reference set per scene (3–5 images — lighting, palette, wardrobe/material, framing) + still frame before motion; generation-mode decision rule (T2V for ideas, I2V for a specific look, first/last-frame pinning when the ending matters); exclusions capped at five items; shot bible + continuity sheet (track the sun; "descriptions drift, images do not"); engine bake-off (two hours, same three shots — face, hand + object, moving camera through a space — judged at full speed, budget by time per usable second); export wider than final framing; 3–5 attempts per shot, two alternates for the two riskiest.
+- **QC §11** (new): ordered QA checklist (full speed, hands → eyes → feet, texture drift, shutter consistency with neighbours, grade across the sequence, sound off then on, first/last frames); 20-attempt rule (past ~20 attempts on a simple shot, rewrite the brief, not the seed; 5–15 attempts per usable shot); five-word failure log; cut on motion; deliver soft, not sharp (slightly soft, grainy export reads as footage; crisp, over-sharpened reads as a render).
+
+### Verified
+- **Higgsfield Cinema Studio 4.0 — first-party, closes the Dec 3 open item** (video-generation §7): read on Higgsfield's own blog (updated Nov 5, 2026; features checked against Higgsfield's Help Center Oct 24, 2026) — settings table confirmed (Camera / Lens / Aperture / Lighting / Genre / Era 60s–2020s / Tempo / 50+ palettes / Emotion Wheel 8 emotions × 3 intensities / 30+ camera moves); Soul ID trains from 20–80 photos (3–5 min); up to 50 references per generation; clips capped 30 s / 1080p; Colorgrade panel, Video Relight, speed ramps as generation settings, Edit Video in 4.0; vendor's own stated limits recorded (fast/erratic motion, crowds, complex hands, reflective surfaces, extreme style shifts still artifact; small Soul ID drift at extreme angles).
+
+### Notes
+- December monthly re-verification is now done for the video/image model tables except remaining second-hand items: Wan 3.0 / MiniMax H3 / FLUX 3 Max arena figures, Veo 3.1 Cloud pricing and Lite credit cost (flagged in-module), BytePlus Seedance 2.5 guide content (JS-gated, via ClipNovia).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.8] — 2026-12-06
 
 ### Added

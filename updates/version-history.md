@@ -22,6 +22,18 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.9 — 2026-12-07 — Production loop; Higgsfield Cinema Studio 4.0 vendor-verified
+
+- **Type:** Technique additions + re-verification (patch).
+- **Added:**
+  - Production loop (`creative-domains/video-generation.md` §16) — four-layer diagnosis, frame-rate rule, aperture + light-level pairing, one focal length per scene, reference set per scene + stills-first, generation-mode decision rule, five-item exclusion cap, shot bible + continuity sheet, engine bake-off, export wider than final framing.
+  - Ordered QA checklist, 20-attempt rule, five-word failure log, cut on motion, soft-not-sharp delivery (`core/quality-control.md` §11).
+- **Refined:** Higgsfield Cinema Studio 4.0 row's Dec 3 second-hand flag removed — now verified against Higgsfield's own blog (updated Nov 5, 2026; features checked against the Help Center Oct 24, 2026); Soul ID 20–80 photos, 50 references, 30 s / 1080p cap, Colorgrade/Video Relight/speed ramps, vendor's own limits recorded.
+- **Corrected (with source):** None.
+- **Conflicts documented:** None. (Note: Orelon's "one dominant light source" and room-tone guidance duplicate existing lighting/sound rules — cross-referenced, not re-added; its prompt-layer order duplicates prompt-discipline + §15.)
+- **Research basis:** 2026-12-07 daily update pass — see `research/research-log.md`, entry "2026-12-07 — Daily update v1.1.9"; sources in `research/references.md` §19.
+- **Re-verification:** December monthly cycle, part 7 — Higgsfield Cinema Studio 4.0 verified first-party. Still second-hand: arena figures for Wan 3.0 / MiniMax H3 / FLUX 3 Max, Veo 3.1 Cloud pricing and Lite credit cost, BytePlus Seedance 2.5 guide content (JS-gated page, via ClipNovia).
+
 ## v1.1.8 — 2026-12-06 — Shot Card v2; Kling 4.0 first-hand; faceless-channel seams
 
 - **Type:** Technique additions + re-verification (patch).
