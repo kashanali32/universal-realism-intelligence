@@ -2,6 +2,19 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.10] — 2026-12-08
+
+### Added
+- **Midjourney V7 deepening** (image-generation §7 row, dated refinement): `--oref` (Omni Reference) replaces `--cref` in V7 (`--cref` removed, does nothing if copied from V6); `--ow` 0–100 (100 locks character/object, 70 lets expression/lighting shift; product shots at 100); Draft Mode as the stills draft-first loop (test in Draft, pay for the standard render only for the approved take); opening words carry maximum weight — subject first; quality-word spam burns positional weight; photorealism combo `--s 25–100 + --style raw` (product `--s 25–75`); `--chaos` 0–20 for useful variation; personalization (`--p`) on by default; write prompts in English; V8.1 exists separately behind a Global V7/V8 Personalization Profile, not the default.
+- **Stills fix ladder** (image-generation §10, new): edit locally → retry one prompt variable → regenerate → reframe, in that order; label each retry by the variable changed; after three controlled retries with the failure unchanged, switch model or editing method. Face-preserving edit formula (name the features/regions that must stay unchanged; shorten the creative description, strengthen the preservation sentence; local mask for one-region defects). Texture-to-framing rule (tight beauty portrait can demand pores; waist-up uses "natural skin texture" without macro detail). Text rule (1–4 words, simple font, flat surface, high contrast; default: generate textless, add text in an editor). Modest apertures (f/4 not f/1.4 for documentary realism; 35mm f/4 ISO 800 handheld block). Do not stack flattering conditions (golden hour + rim + glowing background). Grain does not rescue plastic skin. Imperfect composition, specified ("nothing arranged for the camera"). Negative-set additions: `over-sharpened, excessive bokeh`.
+
+### Conflicts documented
+- **Draft Mode cost/speed figures conflict between the two V7 sources** (policy §2 — recorded, not resolved): DigitBin says one-tenth the GPU cost at 5× speed; Opten says 0.5× cost at 10× speed. Both agree Draft is much cheaper/faster and not for finals.
+
+### Notes
+- December monthly re-verification is now done for the video/image model tables except remaining second-hand items: Wan 3.0 / MiniMax H3 / FLUX 3 Max arena figures, Veo 3.1 Cloud pricing and Lite credit cost (flagged in-module), BytePlus Seedance 2.5 guide content (JS-gated, via ClipNovia).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.9] — 2026-12-07
 
 ### Added

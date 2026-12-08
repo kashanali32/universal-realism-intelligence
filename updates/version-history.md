@@ -22,6 +22,18 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.10 — 2026-12-08 — Midjourney V7 deepening; stills fix ladder; anti-AI-look faults
+
+- **Type:** Technique additions (patch).
+- **Added:**
+  - Midjourney V7 deepening (`creative-domains/image-generation.md` §7 row, dated refinement) — `--oref` replaces `--cref`; `--ow` 0–100; Draft Mode as the stills draft-first loop; opening-words weight; quality-word spam burns positional weight; `--s 25–100 + --style raw` photorealism combo; `--chaos` 0–20; personalization on by default; English prompts; V8.1 status (separate, not default).
+  - Stills fix ladder + face-preserving edits + texture-to-framing + text rule + modest apertures (`creative-domains/image-generation.md` §10, new) — edit → retry one variable → regenerate → reframe; 3 controlled retries then switch model/method; face-preserving edit formula with preservation sentence and local mask; texture matched to shot scale; generate textless, add text in an editor; f/4 documentary block; do not stack flattering conditions; grain does not rescue plastic skin; imperfect composition specified; negative-set additions `over-sharpened, excessive bokeh`.
+- **Refined:** Midjourney V7 row expanded from a two-line summary to a full reference/draft/wording guide; §8 negative set extended.
+- **Corrected (with source):** None.
+- **Conflicts documented:** Draft Mode cost/speed figures conflict between the two V7 sources — DigitBin: one-tenth GPU cost at 5× speed; Opten: 0.5× cost at 10× speed. Recorded in-module as conflicting, not resolved. (Note: QuestStudio's use-size diagnosis, Visiora's skin/single-light/negative guidance duplicate existing rules — cross-referenced, not re-added; Runway Aleph aggregator pages added nothing beyond the existing Aleph 2.0 row.)
+- **Research basis:** 2026-12-08 daily update pass — see `research/research-log.md`, entry "2026-12-08 — Daily update v1.1.10"; sources in `research/references.md` §20.
+- **Re-verification:** December monthly cycle, part 8 — no model re-verification this pass (stills-technique additions only). Still second-hand: arena figures for Wan 3.0 / MiniMax H3 / FLUX 3 Max, Veo 3.1 Cloud pricing and Lite credit cost, BytePlus Seedance 2.5 guide content (JS-gated page, via ClipNovia).
+
 ## v1.1.9 — 2026-12-07 — Production loop; Higgsfield Cinema Studio 4.0 vendor-verified
 
 - **Type:** Technique additions + re-verification (patch).
