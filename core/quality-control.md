@@ -140,6 +140,18 @@ Apply the same bands to every dimension:
 
 ---
 
+## 12. 2026-12-10 additions — interpolation ghosting; the high-density display rule; texture-boiling and background remediations
+
+*Sources: Flova, "How to Create Realistic AI Videos: The Complete 2026 Workflow" (Dec 9, 2026, read in full 2026-12-10); therankmasters, "How to Create Realistic AI Videos? (2026)" (updated Dec 2026, read in full 2026-12-10, citing an arXiv eye-tracking study on how people watch AI-generated physical scenes). These extend §§8, 10 and 11 — they do not replace them.*
+
+- **Frame interpolation: check for ghosting around moving subjects.** When motion looks choppy and you turn on high-quality frame interpolation, review the result specifically for ghosting — faint double edges trailing anything that moves. Interpolation invents in-between frames, and the invented frames smear exactly where motion is fastest. If ghosting appears, the interpolation is worse than the choppiness: turn it off and cut around the choppy beat instead. (Flova.)
+- **Review on a high-density display — a laptop screen is a low-pass filter that lies to you.** Lower-resolution monitors smooth over micro-flicker and texture swimming, creating false confidence: a clip that looks polished on a laptop can break down on a 4K audience screen. Before shipping, review the finished footage frame by frame at full resolution on the densest display you have. (therankmasters. Extends §8's viewing-size test — phone size *and* full resolution — with the mechanism: the phone check catches what reads wrong small, the high-density check catches what the laptop hid.)
+- **Texture boiling: enhance contextually, never sharpen.** When skin, hair, fabric or grass "boils" (high-frequency detail regenerated frame by frame without temporal locking), do not sharpen — sharpening worsens the swimming. Regenerate the detail in post with a context-aware enhancement, or regenerate the shot with a simpler prompt and pick the stable take. (therankmasters' remediation table; pairs with §10's upscale-first post pass — the upscaler must be video-tuned, not a sharpening pass.)
+- **Background instability: separate the subject from the background.** When the background churns while the subject holds, stop regenerating the whole shot: generate or composite the subject over a stable plate instead. A locked background plate removes the model's hardest job (holding a whole scene still) and leaves it the one it does best (moving the subject). (therankmasters.)
+- **The eye hunts for the seams — check motion boundaries first.** An eye-tracking study on how people watch AI-generated videos of physical scenes found gaze concentrates on **motion boundaries and interacting objects** — exactly where temporal and physics errors surface. In practice: spend your first QC seconds on the places where things touch, cross, or change direction (hands meeting objects, feet meeting ground, one body passing another), not on the middle of a static frame. (therankmasters citing the arXiv eye-tracking study; research note, not a technique — it tells you where to look, and it is why §11's checklist starts with hands, eyes, feet.)
+
+---
+
 ## v1.1 Addendum (2026-11-30) — Acceptance gates and the regression rule
 
 A URI version may claim it improves output only when all of these gates pass on the *same brief, same model, same settings class*, A/B against the unprocessed baseline:

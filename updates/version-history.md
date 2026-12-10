@@ -22,6 +22,20 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.11 — 2026-12-10 — HappyHorse 1.1 model row; slow motion in post; export-frame chaining; QC interpolation/high-density rules
+
+- **Type:** Technique additions (patch).
+- **Added:**
+  - HappyHorse 1.1 model row (`creative-domains/video-generation.md` §7) — Alibaba, Jun 23, 2026; 720p/1080p, 24 fps, 3–15 s; joint audio-video single pass; phoneme-level lip-sync in seven languages; reference-to-video 1–9 images (character1…character9); multi-shot in one prompt via timecode ranges; commercial use OK; caps at 1080p, no 4K; I2V lip-sync only when the source image shows a face (Artlist help page, read in full; arena figures second-hand, not in the module).
+  - New video-generation §17 — slow motion in post, not in the prompt; export-frame chaining (approved clip's best frame as the next shot's start frame); default generation length 3–8 s with the §11 long-take rule as the locked-model exception; review order identity → hands → motion → flicker (Flova, Dec 9, 2026; therankmasters, Dec 2026 — both read in full).
+  - New quality-control §12 — frame-interpolation ghosting check; high-density display rule (laptop screens are low-pass filters that hide micro-flicker); texture boiling fixed by context-aware enhancement, never sharpening; background instability fixed by separating the subject onto a stable plate; eye-tracking note (gaze concentrates on motion boundaries — check seams first).
+  - New speech-and-lipsync §11 — review lip-sync at slower playback; dialogue-in-prompt rule for joint audio-video models; face-visible precondition for I2V lip-sync.
+- **Conflicts documented:**
+  - **Default length vs long take (policy §2 — recorded, resolved by context):** §17's 3–8 s default generation length conflicts with §11's 30 s long-take rule. Resolution: long takes only on Kling 4.0 / Seedance 2.5 where keyframes + reference locks hold the shot; everywhere else, 3–8 s per generation and build the sequence in the edit.
+- **Research basis:** `research/research-log.md` — 2026-12-10 entry.
+- **Re-verification:** No model claims re-checked this pass; December re-verification status unchanged (remaining second-hand items: Wan 3.0 / MiniMax H3 / FLUX 3 Max arena figures; Veo 3.1 Cloud $0.40/s and Lite 10-credit figures; BytePlus Seedance 2.5 guide via ClipNovia). HappyHorse arena figures second-hand (invideo, Aug 2026) and excluded from the module. Flova's "Seedance 2.5 lists 480p to 4K" conflicts with the verified 1080p 10-bit — not added. therankmasters' Sora 2 model-table row is stale (Sora retired Apr/Sep 2026, verified 2026-12-01) — rejected.
+- **Status:** GitHub sync per run report. Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## v1.1.10 — 2026-12-08 — Midjourney V7 deepening; stills fix ladder; anti-AI-look faults
 
 - **Type:** Technique additions (patch).

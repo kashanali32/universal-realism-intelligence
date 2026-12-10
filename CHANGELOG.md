@@ -2,7 +2,20 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
-## [1.1.10] — 2026-12-08
+## [1.1.11] — 2026-12-10
+
+### Added
+- **HappyHorse 1.1 model row** (video-generation §7): Alibaba, released Jun 23, 2026 — 720p/1080p, 24 fps, 3–15 s, joint audio-video in a single pass, phoneme-level lip-sync in seven languages, reference-to-video with 1–9 images named character1…character9, multi-shot in one prompt via timecode ranges (00-05, 05-10), commercial use OK; caps at 1080p, no 4K; I2V lip-sync only when the source image shows a face (Artlist help page, read in full; arena figures second-hand, not in the module).
+- **New video-generation §17**: slow motion in post, not in the prompt (AI rarely produces clean slow-motion cadence); export-frame chaining (export the best frame of an approved clip and use it as the next shot's start frame); default generation length 3–8 s; review order identity → hands → motion → flicker (Flova Dec 9, 2026; therankmasters Dec 2026 — both read in full).
+- **New quality-control §12**: frame-interpolation ghosting check (if it ghosts, cut around the choppy beat); high-density display rule (a laptop screen is a low-pass filter that hides micro-flicker — review frame by frame at full resolution); texture boiling fixed by context-aware enhancement, never sharpening; background instability fixed by separating the subject onto a stable plate; eye-tracking note (gaze concentrates on motion boundaries — check seams first).
+- **New speech-and-lipsync §11**: review lip-sync at slower playback (a half-beat slip hides at full speed); dialogue-in-prompt rule for joint audio-video models (the lines are prompt content, not a dub); face-visible precondition for I2V lip-sync.
+
+### Conflicts documented
+- **Default length vs long take (policy §2 — recorded, resolved by context):** §17's 3–8 s default generation length conflicts with §11's 30 s long-take rule. Resolution: long takes only on Kling 4.0 / Seedance 2.5 where keyframes + reference locks hold the shot; everywhere else, 3–8 s per generation and build the sequence in the edit.
+
+### Notes
+- December monthly re-verification status unchanged; remaining second-hand items: Wan 3.0 / MiniMax H3 / FLUX 3 Max arena figures, Veo 3.1 Cloud pricing and Lite credit cost (flagged in-module), BytePlus Seedance 2.5 guide content (JS-gated, via ClipNovia).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
 
 ### Added
 - **Midjourney V7 deepening** (image-generation §7 row, dated refinement): `--oref` (Omni Reference) replaces `--cref` in V7 (`--cref` removed, does nothing if copied from V6); `--ow` 0–100 (100 locks character/object, 70 lets expression/lighting shift; product shots at 100); Draft Mode as the stills draft-first loop (test in Draft, pay for the standard render only for the approved take); opening words carry maximum weight — subject first; quality-word spam burns positional weight; photorealism combo `--s 25–100 + --style raw` (product `--s 25–75`); `--chaos` 0–20 for useful variation; personalization (`--p`) on by default; write prompts in English; V8.1 exists separately behind a Global V7/V8 Personalization Profile, not the default.
