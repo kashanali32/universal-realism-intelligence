@@ -22,6 +22,24 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.12 — 2026-12-11 — Agnes Video 3.0 Preview takes the arena; H3 post-train family; Vidu S3 real-time streaming; deliberate-imperfection kit
+
+- **Type:** Technique additions (patch).
+- **Added:**
+  - Agnes Video 3.0 Preview model row (`creative-domains/video-generation.md` §7) — announced Dec 9, 2026; MiniMax H3 post-train; #1 on the AA T2V board (1,176 Elo); 1080P fixed, $0.08/s, up to 15 s claimed; T2V only, no I2V yet; Agent Plan credits; async polling (vendor docs read in full; audio and 15 s cap are launch-post claims, not in the API reference).
+  - Utopai X + Hyperflow H3 model rows (§7; closes the Dec 10 open item) — Utopai X (Sep 30, 2026; H3 post-train; #2 T2V 1,173, #1 silent 1,144; PAI platform only, no public API); Hyperflow H3 (Sep 2026; open H3 add-on cutting generation steps; #5 T2V 1,156; open weights).
+  - MAGI-2 model row (§7) — Sand.ai, Nov 24, 2026; T2V 1,150 (#7 tied), silent #2 (1,144); I2V #1 ties second-hand via rctv; arena-only, no technique attached.
+  - Vidu S3 model row (§7) + new games §B10 (`creative-domains/animation-and-games.md`) — weights + code Dec 7, 2026; 1080p real-time streaming in ~0.5 s chunks; S3-Avatar + S3-Editing; Avatar Pro 132.8B MoE / 23.6B active; S3-Game paper-only; community license excludes US/EU/UK/KR without written permission, $1M revenue threshold.
+  - FLUX 3.1 Video note (§7 FLUX 3 Max row; second-hand via orcarouter) — shipped Dec 9, 2026; up to 8 mixed references, 5–20 s, HD–UHD, audio included; promo halves the rate card until Dec 23, repricing Dec 24.
+  - New video-generation §18 — the board's top is one H3 family; route by access first; buy handles (never plan a deliverable at a model's duration ceiling); preview discipline (read the API reference, not the launch post); real-time streaming as a new job; price per Elo point as a routing number.
+  - New image-generation §11 — deliberate-imperfection kit (SYNTX, Dec 10, 2026, read in full): spoil the exposure (1–2 faults per scene); optical flaws only with a bright source, never stacked; accidental-observer effect; freeze the motion not the pose; name the genre not the style; 4–7 dosing rule; close/medium shots for fantasy realism; hard flash as a presence device; creature materials named specifically; treat the character like an actor.
+  - Arena refresh (§11 addendum; AA board read in full — closes the second-hand flag on the T2V board): Agnes 1,176 / Utopai X 1,173 / Wan 3.0 1,171 / H3 1,162 / Hyperflow 1,156 / Seedance 2.5-MAGI-2-FLUX 3 Max 1,150; silent board Utopai X / MAGI-2 / HeyGen 1,144.
+- **Corrected (with source):**
+  - Wan 3.0 arena standing (§7 row, in place): no longer #1 — Agnes (1,176) and Utopai X (1,173) lead the Dec 11 board; Wan 3.0 is #3 (1,171). Read on Artificial Analysis's own board, 2026-12-11.
+- **Research basis:** `research/research-log.md` — 2026-12-11 entry.
+- **Re-verification:** T2V board figures now read first-hand on Artificial Analysis's own board; I2V board figures still second-hand. Remaining second-hand items: Veo 3.1 Cloud $0.40/s and Lite 10-credit figures; BytePlus Seedance 2.5 guide via ClipNovia. New open item: Cinemadrop claims Kling 4.0 added native 4K and 10-bit HDR on Nov 19–20, 2026 — conflicts with URI's Dec 2/Dec 6 "coming soon" note; first-hand check against Kling's own release notes still owed. Vidu S3 vendor repo and arXiv paper not opened directly this pass (explainer reads only) — flagged in the module.
+- **Status:** GitHub sync per run report. Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## v1.1.11 — 2026-12-10 — HappyHorse 1.1 model row; slow motion in post; export-frame chaining; QC interpolation/high-density rules
 
 - **Type:** Technique additions (patch).
