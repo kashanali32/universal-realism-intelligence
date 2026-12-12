@@ -22,6 +22,21 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.13 — 2026-12-12 — Kling 4.0 4K/HDR live; Midjourney V8; Boreal-H3; Vidu S3 vendor-verified; I2V board first-hand
+
+- **Type:** Technique additions + corrections (patch).
+- **Added:**
+  - Midjourney V8 model row (`creative-domains/image-generation.md` §7) — launched Dec 2026, alpha website only; ~5× faster, native 2K via `--hd`, `--q 4` coherence, better short-text rendering, Relax mode unavailable, sref/moodboard 4× cost, `--hd` is a new image not an upscale, fixed seed + small prompt change holds composition (~94%); brief V7 for production until V8 leaves alpha. Alpha-stage, practitioner-tested (geeky-gadgets read in full); vendor release notes not read directly.
+  - Boreal-H3 model row (`creative-domains/video-generation.md` §7) — Creatify Labs, Oct 2, 2026; H3 post-train for ads; #4 I2V with audio (1,141 Elo); $2.42/min; I2V-only; arena-only, self-reported ad figures NOT added.
+  - Vidu S3 vendor verification (§7 row + `creative-domains/animation-and-games.md` §B10; closes the Dec 11 open item) — HF model card read in full (published Dec 8, 2026): weights GensPI/Vidu-S3, code github.com/shengshu-ai/Vidu-S3, arXiv 2612.05429; four checkpoints confirmed; access gated; S3-Game still no weights.
+  - I2V board read first-hand (§11 addendum; closes the second-hand flag on I2V figures): MAGI-2 1,158 (#1) · Seedance 2.5 1,156 · Utopai X 1,148 · Boreal-H3 1,141 · Seedance 2.0 1,139 · Kling 4.0 1,137 · Wan 3.0 1,110. T2V re-checked: top unchanged.
+- **Corrected (with source):**
+  - Kling 4.0 native 4K + 10-bit HDR now LIVE (§11 + §15; closes the Dec 11 open item): Kling's own API changelog 11/19/2026 — `settings.resolution: "4k"`, `settings.dynamic_range: "hdr"` at 1080p/4K; settings-not-prompt-words technique; 4K 3.5 units/s, HDR +0.5/+0.3 units/s (pricing-page figures via tracker reads); HDR delivery HEVC/BT.2020/HLG MP4 (Runware docs, second-hand); Kling's own pages still disagree (feature page said "coming soon" Nov 20–21) — changelog wins; 2-minute extension still coming soon.
+  - MAGI-2 I2V standing (§7 row, in place): outright #1 at 1,158 — the Dec 11 "ties #1" note was second-hand via rctv, now confirmed first-hand.
+- **Research basis:** `research/research-log.md` — 2026-12-12 entry.
+- **Re-verification:** T2V and I2V board figures now both read first-hand. Remaining second-hand items: Veo 3.1 Cloud $0.40/s and Lite 10-credit figures; BytePlus Seedance 2.5 guide via ClipNovia; FLUX 3.1 Video vendor docs; Midjourney V8 vendor release notes.
+- **Status:** GitHub sync per run report. Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## v1.1.12 — 2026-12-11 — Agnes Video 3.0 Preview takes the arena; H3 post-train family; Vidu S3 real-time streaming; deliberate-imperfection kit
 
 - **Type:** Technique additions (patch).

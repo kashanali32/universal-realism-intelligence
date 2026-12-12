@@ -2,6 +2,22 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.13] — 2026-12-12
+
+### Added
+- **Midjourney V8 model row** (image-generation §7): launched Dec 2026, alpha website only — ~5× faster than V7, native 2K via `--hd`, `--q 4` coherence mode, much better short-text rendering (quote the text; long passages still produce gibberish), Relax mode not yet available, style references/mood boards cost 4×, `--hd` is a new image not an upscale (same-seed test), fixed seed + small prompt change holds composition (~94% similar), V7 profiles/`--sref` carry over, personalization now a grid not ranked pairs, Midjourney recommends personalization or `--stylize` 1,000 (default aesthetics unfinished). Brief V7 for production stills until V8 leaves alpha. Alpha-stage — practitioner tests (geeky-gadgets, read in full); Midjourney's own release notes not read directly, flagged.
+- **Boreal-H3 model row** (video-generation §7): Creatify Labs, announced Oct 2, 2026 — H3 post-train built for advertising, #4 I2V with audio (1,141 Elo), $2.42/min (cheapest in the I2V top five by ~14× vs Seedance 2.5), reference caps 9 images / 3 videos / 3 audio, 1088p ~3× the 768p rate, I2V-only (not on the T2V board). Arena-only — Creatify's self-reported ad-quality figures NOT added.
+- **Vidu S3 vendor verification** (video-generation §7 row + animation-and-games §B10): Hugging Face model card read in full (published Dec 8, 2026) — weights at GensPI/Vidu-S3, code at github.com/shengshu-ai/Vidu-S3, arXiv 2612.05429; four checkpoints confirmed (Avatar Pro 133B/24B W4A8, Avatar Mini 19B INT8, Editing Pro 125B/16B W4A8, Editing Mini 12.8B INT8; shared refiners 13B/6B INT8; LightVAE + T5Gemma + Wan encoder); access gated (HF sign-in + T5Gemma terms); S3-Game still no weights — checkpoint table lists Avatar/Editing only. Closes the Dec 11 open item.
+- **I2V board read first-hand** (video-generation §11 addendum — closes the second-hand flag on I2V figures): MAGI-2 1,158 (#1) · Seedance 2.5 1,156 (#2) · Utopai X 1,148 (#3) · Boreal-H3 1,141 (#4) · Seedance 2.0 1,139 (#5) · Kling 4.0 1,137 (#6) · Wan 3.0 1,110 (#16). T2V re-checked same day: top unchanged (Agnes 1,176 · Utopai X 1,173 · Wan 1,170 — 1-point moves are vote noise).
+
+### Corrected
+- **Kling 4.0 native 4K + 10-bit HDR are now LIVE (video-generation §11 + §15; closes the Dec 11 open item):** Kling's own API changelog entry dated 11/19/2026 — T2V, I2V and omni-video endpoints accept `settings.resolution: "4k"`; new `settings.dynamic_range: "hdr"` at 1080p or 4K (default `sdr`); HDR fee per second. The Dec 2/Dec 6 "coming soon" notes are now historical (annotated in place). **Technique — output settings are switches, not prompt words** (writing "4K"/"HDR" in the prompt does nothing). Cost: 4K 3.5 units/s, HDR +0.5 units/s at 4K / +0.3 at 1080p (pricing-page figures via Dec 3–4 tracker reads, flagged). Delivery: HDR clips arrive as HEVC/BT.2020/HLG MP4 (Runware docs, second-hand) — check the pipeline can handle HDR before promising it. 720p stays SDR-only; Flash stays 720p. **Honest conflict:** Kling's own pages still disagree (spec table + developer banner say live; feature page still said "coming soon" Nov 20–21) — the API changelog (Nov 19) is the newest vendor record and wins. 2-minute extension still coming soon.
+- **MAGI-2 I2V standing (video-generation §7 row, in place):** leads I2V with audio outright at 1,158 (#1) — the Dec 11 "ties #1" note was second-hand via rctv and is now confirmed first-hand as an outright lead.
+
+### Notes
+- December monthly re-verification: T2V and I2V board figures now both read first-hand; remaining second-hand items: Veo 3.1 Cloud pricing and Lite credit cost (flagged in-module), BytePlus Seedance 2.5 guide content (JS-gated, via ClipNovia), FLUX 3.1 Video vendor docs (via orcarouter), Midjourney V8 vendor release notes (practitioner tests only).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.12] — 2026-12-11
 
 ### Added
