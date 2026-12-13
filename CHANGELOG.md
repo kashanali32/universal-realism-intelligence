@@ -2,6 +2,22 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.14] — 2026-12-13
+
+### Added
+- **Midjourney V9 model row** (image-generation §7): default since Dec 9, 2026 — prompts up to 4× longer than V8.2, paragraph-length text in images and simple diagrams hold, live preview in the web prompt bar, `--thinking` first-pass mode, new 4K upscaler (4096px, 2.5 GPU min), HD now 2 GPU min (~54% more than V8.2). **The edit-model trap:** V9 has no edit model of its own — edits run through the V8.2 Edit Model and return a V8.2 image. Omni Reference / Niji / Turbo not supported yet; `--tile x` / `--tile y` one-way tiling; fallback `--v 8.2`. Brief V9 for generation (especially text-bearing stills), V8.2 for reference-locked or edit-heavy work. Vendor docs behind Cloudflare — cross-checked against four outlets, flagged.
+- **Kung Fu Santa Preview model row** (video-generation §7): stealth model appeared Dec 12, 2026 — #1 I2V with audio (1,172 Elo) and #1 silent I2V (1,162), #4 T2V (1,170). Maker unknown ("Kung Fu Santa" is an invented name), no website, price, API or release date — arena-only, a benchmark not a tool; watch for the reveal.
+- **Both AA boards read first-hand** (video-generation §11 addendum): T2V Agnes 1,175 · Utopai X 1,173 · Wan 3.0 1,171 · Kung Fu Santa 1,170 (new) · MiniMax H3 1,162 · Hyperflow 1,155 · Seedance 2.5 1,152 · FLUX 3 Max 1,150 · Gemini Omni Flash 1.2 1,149 · MAGI-2 1,148 · HeyGen 1,147 · Kling 4.0 1,143. I2V: Kung Fu Santa 1,172 · MAGI-2 1,157 (#2) · Seedance 2.5 1,156 · Utopai X 1,148 · Boreal-H3 1,140 · Seedance 2.0 1,139 · Kling 4.0 1,136 · Wan 3.0 1,107. New board entries: HiDream-O1-Video-1.1 (#11), P-Video-2-Pro (#15), Pika H3 Flex (#16, another open-weights H3), Vidu Q4 Preview (#27).
+
+### Corrected
+- **Midjourney V8 timeline (image-generation §7 V8 row + V7-row note):** the Dec 12 row said V8 "launched Dec 2026, alpha website only" — wrong. V8.0 alpha launched Mar 17, 2026; V8.1 Apr 14, 2026 (default Jun 10); V8.2 Jul 24, 2026 (default until Dec 8, 2026, when V9 replaced it). Corrected against Midjourney's own Version help article via aiformortals, read in full. **V8.2 Edit Model + parameter corrections:** the Edit Model replaces Omni Reference, Character Reference and Retexture; `--oref`/`--cref` are rejected on V8.2, and the old `--q` parameter and `::` weights do not work; Relax mode was switched on for V8 after the alpha (Standard/Pro/Mega) — the Dec 12 "not yet available" note was alpha-stage only. Nothing deleted — the wrong claims are annotated as corrected in place.
+- **MAGI-2 I2V standing (video-generation §7 row, in place):** now #2 I2V (1,157) — Kung Fu Santa Preview took #1 on Dec 12; the Dec 12 "#1" note is now historical. T2V 1,148 (#11).
+- **Boreal-H3 / Agnes Elo (video-generation §7 rows, in place):** Boreal-H3 1,140 (was 1,141), Agnes 1,175 (was 1,176) — 1-point moves are vote noise.
+
+### Notes
+- December monthly re-verification: both boards now read first-hand; remaining second-hand items: Veo 3.1 Cloud pricing and Lite credit cost (flagged in-module), BytePlus Seedance 2.5 guide content (JS-gated, via ClipNovia), FLUX 3.1 Video vendor docs (via orcarouter), Midjourney V9/V8 vendor docs (Cloudflare-blocked; cross-checked, flagged).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.13] — 2026-12-12
 
 ### Added
