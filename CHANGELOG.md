@@ -2,6 +2,17 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.15] — 2026-12-14
+
+### Added
+- **HappyWan model row + §19 techniques** (video-generation §7/§19): Alibaba, launched Dec 7, 2026 — **2–45 s in a single pass** (the ceiling was 30 s) with dialogue/music/sound together, **up to 70 references** (50 images + 10 videos + 10 audio), $0.05/$0.10/$0.20 per second at 480p/720p/1080p, `happywan-prime` same capability faster at +36–40%. **Billing trap:** reference-to-video bills input reference-video seconds as well as output. Launch discount ended Dec 14 00:00 UTC — budget at list. No tech report or benchmarks; "Black Falcon" arena identity unconfirmed. Techniques: brief 30 s+ takes as **time bands** with identity re-anchored at band boundaries; treat the reference pool as an **allocated budget** (role order, trim billed reference video). Conflict with §17's 3–8 s default documented, resolved by reference lock.
+- **SenseNova Realita model row + chunk-direction technique** (video-generation §7/§19, speech-and-lipsync §12): SenseTime — inference code open-sourced Dec 10, 2026, single-RTX-5090 FP8 path Dec 11, official press release + enterprise API (Basic/Agent) Dec 14. MiniMax-H3 base; audio+video in **17-frame chunks (~0.71 s)**, motion prompts swappable every chunk; two-level grammar (one global prompt + short motion prompts); Ref2VA / RefA2V / RefA2VA voice-ownership modes. 24-hour consistency is a vendor claim, flagged unverified. Real-time needs 4× (544p) to 8× (768p) RTX 5090. **License trap:** Apache-2.0 code, but MiniMax-H3 base terms exclude EU/US/UK/South Korea.
+- **SANA-Video 2.5 model row + prompt-grammar technique** (video-generation §7/§19, speech-and-lipsync §12): NVIDIA open weights Dec 7, 2026 — 16B audio-video, 5/10/15 s at 1344×768, English/Chinese dialogue, text-only. Exact three-section prompt (`integrated_multimodal_description` / `overall_soundscape` / `non_diegetic_music`), dialogue as `<d>[English] …</d>` tags bound to speaker IDs, no-subtitles clause; **short prompts are out of distribution** (LLM rewriter by default — write the structure yourself); few-step 4/8 steps no CFG for iteration, 30-step base for quality; score separation is now a native field (`non_diegetic_music: N/A`).
+
+### Notes
+- Skipped this pass: Google Pomelli promo formats (no transferable realism technique), MAGI-2 pricing reports (consistent with §7, no change), Midjourney V9 prompt guides and skin-texture guides (duplicative).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.14] — 2026-12-13
 
 ### Added

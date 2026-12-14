@@ -22,6 +22,21 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.15 — 2026-12-14 — HappyWan 45 s single pass; SenseNova Realita open-sourced; SANA-Video 2.5 open weights
+
+- **Type:** Technique additions (patch).
+- **Added:**
+  - HappyWan model row + §19 techniques (`creative-domains/video-generation.md` §7/§19) — Alibaba, Dec 7, 2026; 2–45 s single pass, 70 references (50/10/10), $0.05/$0.10/$0.20 per second, Prime +36–40%, reference-video seconds billed on top of output, launch discount ended Dec 14 00:00 UTC, no tech report/benchmarks, "Black Falcon" unconfirmed. Time-band prompting + reference-pool budgeting.
+  - SenseNova Realita model row + chunk-direction (`creative-domains/video-generation.md` §7/§19, `human-realism/speech-and-lipsync.md` §12) — SenseTime; code Dec 10, single-5090 FP8 Dec 11, press release + enterprise API Dec 14, 2026; 17-frame chunks (~0.71 s), global + motion prompt grammar, Ref2VA/RefA2V/RefA2VA modes, 24 h consistency vendor-claimed (flagged), 4–8× RTX 5090 for real time, Apache-2.0 code over MiniMax-H3 base terms (EU/US/UK/South Korea excluded).
+  - SANA-Video 2.5 model row + prompt grammar (`creative-domains/video-generation.md` §7/§19, `human-realism/speech-and-lipsync.md` §12) — NVIDIA weights Dec 7, 2026; 16B, 5/10/15 s at 1344×768, English/Chinese dialogue, three-section prompt with `<d>` dialogue tags, short prompts out of distribution, few-step 4/8 no-CFG vs 30-step base.
+- **Refined:** none.
+- **Corrected (with source):** none.
+- **Conflicts documented:** §19 long-take rule vs §17's 3–8 s default — resolved by context (reference/keyframe lock present or not).
+- **Research basis:** `research/research-log.md` — 2026-12-14 entry; `research/references.md` §25.
+- **Re-verification:** SenseTime press release and NVIDIA model card read first-hand today; HappyWan via fal/Alibaba listings compiled by four outlets (no vendor tech report exists). Standing second-hand items unchanged.
+
+---
+
 ## v1.1.14 — 2026-12-13 — Midjourney V9 default; V8 timeline corrected; Kung Fu Santa Preview takes I2V #1; both boards first-hand
 
 - **Type:** Technique additions + corrections (patch).
