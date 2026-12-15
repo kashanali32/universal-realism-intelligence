@@ -2,6 +2,18 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.16] — 2026-12-15
+
+### Added
+- **PixVerse V7 model row + §20 techniques** (video-generation §7/§20): launched Dec 15, 2026 — **up to 60 s continuous video with native audio in a single pass (beta)**, up to 40 shots, up to 2K, **0.1 s timestamp grammar** (`[0.5s]`), references 50 images + 5 video + 5 audio, clean output without subtitles/music/voiceover. **Kung Fu Santa Preview revealed as V7's preview build** (PixVerse, Dec 14) — the Dec 13 stealth row is now historical; preview Elo (#1 T2V / tied #1 I2V) does not automatically transfer to the released build. No per-second price published. Techniques: brief 60 s as a timestamped shot list; bands direct the scene, decimals sync the moment.
+- **Kling 4.5 Preview model row + draft-mode technique** (video-generation §7/§20): Dec 14, 2026 — **3–45 s** single generation (was 30 s), T2V + I2V, **Draft Mode 480p → 1080p final**, dialogue/music/SFX together in 18+ languages (Arabic new; Urdu not announced), Precision Mode via API. Token ceiling (16,000) and pricing second-hand, flagged. Technique: judge drafts for motion/performance, never texture.
+- **Runway Swap model row + scaffold technique** (video-generation §7/§20): Dec 14, 2026, in Runway Agent (paid plans, + MCP) — replace any character/object/location in existing footage (incl. phone clips), motion/lighting/camera/cuts carry over, up to 29 references. No price/resolution/length limits published. Technique: approve the performance once, vary the subject; QC hands-crossing, shadows, identity.
+- **Seedance watch item** (video-generation §20): new Seedance debuts at FORCE Shanghai Dec 16–18; "2.6 / 45 s / 70 references" is unconfirmed teaser reporting — re-check after Dec 18, do not plan around it.
+
+### Notes
+- Skipped this pass: December skin-texture/realism prompt guides (duplicative — pores, one light direction, imperfection slot already covered).
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.15] — 2026-12-14
 
 ### Added

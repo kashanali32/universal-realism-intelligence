@@ -22,6 +22,22 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.16 — 2026-12-15 — PixVerse V7 60 s single pass (Kung Fu Santa revealed); Kling 4.5 Preview; Runway Swap
+
+- **Type:** Technique additions (patch).
+- **Added:**
+  - PixVerse V7 model row + §20 techniques (`creative-domains/video-generation.md` §7/§20) — launched Dec 15, 2026; 60 s single-pass with native audio (beta), 40 shots, 2K, 0.1 s timestamps, 50+5+5 references; Kung Fu Santa Preview confirmed as its preview build; no per-second price published.
+  - Kling 4.5 Preview model row + draft-mode technique (`creative-domains/video-generation.md` §7/§20) — Dec 14, 2026; 3–45 s, Draft Mode 480p→1080p, 18+ dialogue languages, Precision Mode API; pricing/token ceiling second-hand, flagged.
+  - Runway Swap model row + scaffold technique (`creative-domains/video-generation.md` §7/§20) — Dec 14, 2026; character/object/location replacement in existing footage, up to 29 references, limits unpublished.
+  - Seedance FORCE watch item (`creative-domains/video-generation.md` §20) — debut Dec 16–18, "2.6" specs unconfirmed.
+- **Refined:** Kung Fu Santa Preview row (§7) is now historical following the Dec 14 reveal; the row itself is preserved, the reveal is recorded in the V7 row and §20.
+- **Corrected (with source):** none.
+- **Conflicts documented:** §20 60 s single-pass vs §17's 3–8 s default — resolved by reference lock, as in §19.
+- **Research basis:** `research/research-log.md` — 2026-12-15 entry; `research/references.md` §26.
+- **Re-verification:** PixVerse and Kling press releases read first-hand (syndicated) today; Runway Swap via two reports of Runway's announcement (own page not read); Kling pricing/tokens and Seedance 2.6 second-hand, flagged.
+
+---
+
 ## v1.1.15 — 2026-12-14 — HappyWan 45 s single pass; SenseNova Realita open-sourced; SANA-Video 2.5 open weights
 
 - **Type:** Technique additions (patch).
