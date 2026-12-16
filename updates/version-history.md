@@ -22,6 +22,21 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.17 — 2026-12-16 — Seedance 2.6 launches at FORCE (specs unpublished); Google Flow agent; Nano Banana 3
+
+- **Type:** Technique additions (patch).
+- **Added:**
+  - Seedance 2.6 model row + §21 launch discipline (`creative-domains/video-generation.md` §7/§21) — launched Dec 16, 2026 at FORCE Shanghai; transitional, 3.0 early 2027; no specs/API/pricing published; rumoured 45 s/70 refs unconfirmed.
+  - Google Flow agent model row + §21 techniques (`creative-domains/video-generation.md` §7/§21) — Dec 15, 2026; 60 s multi-shot orchestrated edit in one thread; approve shot list first; exact-logo grounding; targeted fixes; Ultra early access.
+  - Nano Banana 3 model row + §12 (`creative-domains/image-generation.md` §7/§12) — GA Dec 8, 2026 (gap closed); edit-precision model, layers/transparency/SVG, native 1K/2K, no seed/temperature; lock realism at 2K, generate in Pro/2.1 and edit in 3.
+- **Refined:** §20 Seedance watch item resolved as launched-but-unspecified (watch note preserved; resolution in §21).
+- **Corrected (with source):** none.
+- **Conflicts documented:** Flow agent default Lyria soundtrack vs §14 score separation — resolved by deliverable type (§21).
+- **Research basis:** `research/research-log.md` — 2026-12-16 entry; `research/references.md` §27.
+- **Re-verification:** Google Flow announcement read first-hand (blog.google); Seedance 2.6 via single news-flash source, specs unpublished (flagged); Nano Banana 3 via two guides compiled from Google docs (flagged).
+
+---
+
 ## v1.1.16 — 2026-12-15 — PixVerse V7 60 s single pass (Kung Fu Santa revealed); Kling 4.5 Preview; Runway Swap
 
 - **Type:** Technique additions (patch).

@@ -2,6 +2,17 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.17] — 2026-12-16
+
+### Added
+- **Seedance 2.6 model row + launch discipline** (video-generation §7/§21): officially launched Dec 16, 2026 at Volcano Engine FORCE, Shanghai — transitional release, **Seedance 3.0 confirmed early 2027**; upgrades in multimodal reference/editing/extension, motion stability/instruction following/consistency, acting/editing/camera choreography/effects, autonomous creativity. **No specs, API date or pricing published at launch**; Dreamina preview claims only longer single-shot, more references, cross-style character consistency. Rumoured "45 s / 70 references" stays unconfirmed — keep briefing 2.5's verified 30 s ceiling, re-check after FORCE ends Dec 18.
+- **Google Flow agent model row + orchestrated-edit techniques** (video-generation §7/§21): Dec 15, 2026 (blog.google, read first-hand) — plan/generate/score/edit **multi-shot videos up to 60 s** in one chat thread, an orchestrated edit distinct from PixVerse V7's 60 s single pass (§20). Techniques: approve the shot list before generation; upload exact logo/references (never re-describe brand marks); targeted fixes without redoing the piece. Early access Ultra-only desktop web; wider rollout early 2027. Conflict documented: default continuous Lyria soundtrack vs §14 score separation.
+- **Nano Banana 3 model row + §12 techniques** (image-generation §7/§12; Dec 8 launch, gap closed): `gemini-nano-banana-3`, GA Dec 8, 2026 — object isolation/hard-mask editing, 3–6 layer decomposition, transparent RGBA, hex recolour, layered SVG; native 1K/2K (4K/8K are upscales); **no seed/temperature — setting them errors**; thinking minimal/medium/high; $0.0336–$0.3402 per image, layers billed per image. Techniques: lock realism at native 2K, upscale last; four-part prompt without quality boosters; generate in Pro/2.1, edit in 3.
+
+### Notes
+- Seedance 2.6 launch rests on a single news-flash source; caps/pricing/API unpublished — flagged in-module, re-check after Dec 18.
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.16] — 2026-12-15
 
 ### Added
