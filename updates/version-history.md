@@ -22,6 +22,18 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.18 — 2026-12-17 — Muse Video 2 + Muse Image 2; Seedance 2.6 specs land
+
+- **Type:** technique additions (two new model rows + one spec refinement)
+- **Added:** Muse Video 2 row + §22 (video-generation); Muse Image 2 row + §13 (image-generation); references §28.
+- **Refined:** Seedance 2.6 §7 row with published specs (4–30 s, 50 references, tiers, pricing, API still closed).
+- **Corrected (with source):** stage-reported Seedance 2.6 "45 s / 70 references" falsified by ByteDance's own BytePlus/Dreamina pages (Fastlane, checked Dec 17) — Dec 16 keep-briefing-30 s decision vindicated.
+- **Conflicts documented:** three long-video architectures (single pass §20 vs orchestrated edit §21 vs multi-shot-in-one-generation §22) resolved by structure; Seedance stage numbers vs model-card numbers resolved in favour of docs.
+- **Research basis:** research-log entry 2026-12-17; references §28.
+- **Re-verification:** Seedance 2.6 watch item re-checked (specs landed, API still closed — re-check when it opens); Muse AA Elo figures are launch-week reports, re-check on the board.
+
+---
+
 ## v1.1.17 — 2026-12-16 — Seedance 2.6 launches at FORCE (specs unpublished); Google Flow agent; Nano Banana 3
 
 - **Type:** Technique additions (patch).

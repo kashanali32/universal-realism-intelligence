@@ -2,6 +2,17 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.18] — 2026-12-17
+
+### Added
+- **Muse Video 2 model row + §22 techniques** (video-generation §7/§22): Meta, launched Dec 16, 2026 with Muse Image 2 (gap closed) — **4–30 s multi-scene stories stitched in one generation**, 720p API, six aspect ratios, native synchronised audio, references **20 images + 5 videos + 5 audio**, extend-from-final-frame, **keyframe/timestamp edits**, natural-language editing; **$0.08/s on input AND output** via Meta Model API/fal/Higgsfield; launch-week #1 on five of six AA video boards (reported, re-check). Vendor-flagged limits: character drift, voice shift, music across extension joins, 720p ceiling. Techniques: three long-video architectures (single pass vs orchestrated edit vs multi-shot-in-one-generation) routed by structure; lock look in stills first; trim before editing (input+output billing).
+- **Muse Image 2 model row + §13 techniques** (image-generation §7/§13): Dec 16, 2026 — **$0.01/image**, up to **10 reference images**, 1:4–4:1, ~4.6 MP; multi-turn identity and agentic search/code refinement are vendor claims. Techniques: one-cent stills as the lock stage for video; one-change-per-turn; fact-check agentic output.
+- **Seedance 2.6 specs published** (video-generation §7 refinement + §22): flagship + Flash; **4–30 s, up to 50 references** per ByteDance's own BytePlus/Dreamina pages — **stage-reported 45 s/70 references falsified**; flagship 720p/1080p/4K (480p dropped on BytePlus), Flash gains 1080p; API/trial still "coming soon", prices listed ~6% above 2.5; editing bills input+output. Techniques: brief from the model card, not the keynote; draft-floor rise; regenerate-the-opening economics; hold-one-failing-brief test.
+
+### Notes
+- Meta/ByteDance vendor pages read via citing sources (TechToday, AI Gem Scout, Fastlane), not fetched directly — flagged in-module.
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.17] — 2026-12-16
 
 ### Added
