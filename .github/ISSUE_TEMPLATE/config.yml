@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security policy
+    url: https://github.com/kashanali32/universal-realism-intelligence/blob/main/SECURITY.md
+    about: Report security problems through the security policy, not a public issue.
+  - name: Documentation website
+    url: https://kashanali32.github.io/universal-realism-intelligence/
+    about: Guides, FAQ, installation and benchmark results.

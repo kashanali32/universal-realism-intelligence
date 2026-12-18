@@ -4,6 +4,23 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.1.23] — 2026-12-18
+
+### Added
+- Dedicated HTML guide pages on the documentation website: `what-is-uri.html`, `how-uri-works.html`, `uri-vs-prompting.html`, `ai-image-realism.html`, `ai-video-realism.html`, `human-realism.html`, `website-ui-realism.html` — direct answer first, method, example, failure modes, module links, sources/limitations, related guides. `docs.html` now links the HTML guides instead of GitHub Markdown.
+- `docs/about.html` — About/maintainer page (Kashan Ali), linked in site navigation.
+- Structured data: WebSite + Organization JSON-LD on the homepage, TechArticle on guide pages, ProfilePage on About.
+- Controlled A/B test protocol documented on the Benchmarks and Examples pages (same model/brief/settings, multiple runs, blind evaluation, publish failures) — protocol only, no results claimed yet.
+- Issue moderation: spam policy in CONTRIBUTING.md and `.github/ISSUE_TEMPLATE/config.yml` (blank issues disabled).
+
+### Fixed
+- Unique meta description and canonical URL on every website page (previously near-duplicate descriptions, no canonicals); descriptive alt text on logo images.
+- `sitemap.xml` now lists all 16 pages with accurate `lastmod`; `robots.txt` adds an explicit `OAI-SearchBot` allow rule (wildcard allow unchanged).
+- README "Why URI wins" renamed to "What URI adds"; absolute comparison marks replaced with documented-capability wording and an explicit no-superiority-claim note.
+
+### Research
+- No new realism techniques; technical-correctness and content-depth fixes from the round-3 external audit. Still pending maintainer/browser steps: upload `assets/logo.png` + `assets/social-preview.png` binaries (snapshot push is text-only, references currently 404), publish the v1.1.23 GitHub Release, close/report the open spam issue, Search Console + Bing verification (maintainer accounts). Gate 3 + blind review still outstanding.
+
 ## [1.1.22] — 2026-12-18
 
 ### Changed

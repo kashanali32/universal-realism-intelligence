@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/URI-v1.1.22-00C2A8?style=flat-square" alt="URI v1.1.22">
+  <img src="https://img.shields.io/badge/URI-v1.1.23-00C2A8?style=flat-square" alt="URI v1.1.23">
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
   <img src="https://img.shields.io/badge/modules-28-00C2A8?style=flat-square" alt="28 modules">
@@ -66,18 +66,20 @@ It happens for a learnable reason: **AI output is a statistical average.** Real 
 
 ---
 
-## Why URI wins
+## What URI adds
 
-| | "Photorealistic, 8K" prompting | Generic prompt packs | **URI** |
+| Documented capability | "Photorealistic, 8K" prompting | Generic prompt packs | **URI** |
 |---|:---:|:---:|:---:|
-| Based on real-world causes, not vibes | ✗ | ✗ | **✓** |
-| Skin, gaze, blink & lip-sync science | ✗ | ✗ | **✓** |
-| Environment entropy & wear system | ✗ | ✗ | **✓** |
-| Motion budget for video | ✗ | ✗ | **✓** |
-| Scored quality control (0–100, fail gates) | ✗ | ✗ | **✓** |
-| Works across image, video, web, slides, games | ✗ | Partial | **✓** |
-| Model-agnostic — any agent, any generator | — | ✗ | **✓** |
-| Open source, free forever (MIT) | — | ✗ | **✓** |
+| Based on real-world causes, not vibes | Not typically | Varies | **✓ documented** |
+| Skin, gaze, blink & lip-sync science | Not typically | Varies | **✓ documented** |
+| Environment entropy & wear system | Not typically | Varies | **✓ documented** |
+| Motion budget for video | Not typically | Varies | **✓ documented** |
+| Scored quality control (0–100, fail gates) | Not typically | Varies | **✓ documented** |
+| Works across image, video, web, slides, games | Partial | Partial | **✓ documented** |
+| Model-agnostic — any agent, any generator | — | Varies | **✓ plain Markdown** |
+| Open source (MIT) | — | Varies | **✓** |
+
+This table describes documented scope, not measured superiority. Generic prompt packs vary widely, and URI's own published benchmarks include a loss and a tie (see Benchmarks below) — no general superiority claim is made.
 
 ---
 
@@ -234,7 +236,7 @@ Current: see [`VERSION`](VERSION) · History: [`updates/version-history.md`](upd
 
 <p align="center">
   <strong>URI — Universal Realism Intelligence</strong><br>
-  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.1.22<br>
+  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.1.23<br>
   <em>Realism is not resolution. Realism is cause and effect.</em><br><br>
   <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ If URI helps your work, star the repo — it helps every creator find it.</strong></a>
 </p>

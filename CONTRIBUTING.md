@@ -33,3 +33,10 @@ A contribution is accepted when it is all four:
 ## Templates
 
 Use the issue templates (`.github/ISSUE_TEMPLATE/`: bug report, technique request) and the pull request template (`.github/pull_request_template.md`) — they encode the quality gate above so reviews stay fast and honest.
+
+## Spam and moderation
+
+- Issues and pull requests must be about URI: techniques, corrections, examples, research, bugs in the docs or validation.
+- Spam, unrelated promotion, and off-topic content are closed without discussion and reported as spam where GitHub allows. Repeat spam accounts may be blocked by the maintainer.
+- Blank issues are disabled; use the bug report or technique request templates so reports carry the information reviews need.
+- Security problems go through `SECURITY.md`, not public issues.

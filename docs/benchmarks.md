@@ -13,3 +13,7 @@ Scorecards: [`benchmark-runs/`](../benchmark-runs/) · Protocol: [`research/vali
 
 ---
 [URI home](../README.md) · [Skill entry point](../SKILL.md)
+
+## Controlled A/B test protocol (planned — no results claimed yet)
+
+Before/after proof will only be published from a controlled test: same model, same brief, same settings and aspect ratio; version A = base prompt only, version B = same base prompt + URI instructions. Multiple runs per version, original outputs preserved without misleading edits, model/settings/URI version disclosed, blind human evaluation where possible, and failed or negative results published too. Until that test is complete, no comparison image is presented as proven before/after evidence.
