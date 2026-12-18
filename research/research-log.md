@@ -363,3 +363,7 @@ Rule for this log: **never claim to have researched something that was not actua
 - **Method:** full repo file audit (modules incl. anatomy, references, benchmarks, releases metadata); QC tool tested on A/B test images + logo (sample output in tools/qc/).
 - **Findings:** existing — 28 modules, 12-dimension QC, A/B validation protocol, 4 benchmark runs, 44 unverified/vendor flags. Gaps added — evidence tagging schema, executable QC, multi-model blind protocol, Realism Specification translation layer.
 - **Open:** multi-model runs not executed; Blender/UI mappings untested; evidence tag coverage partial (core first); Gate 3 + blind review outstanding.
+
+## 2026-12-18 — Competitor-adoption upgrade (v1.3.0)
+- External competitor audit (17 projects) mapped against actual repo; genuinely new systems added in original wording, existing coverage not duplicated (evidence policy, QC framework, identity references already present and extended only at gaps).
+- Honesty notes: competitor findings mostly README-level, not implementation-verified; star figures recorded only as reported in the audit; gallery A/B entry pending owner approval, not presented as proof; new protocols untested standalone. Gate 3 + blind review outstanding.

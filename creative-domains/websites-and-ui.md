@@ -99,3 +99,24 @@ Emulate a real published design system where one fits the platform — real syst
 ## 6. Pre-ship check
 
 Run the web checklist in `../core/quality-control.md`: §2 table literally, filler-word search, every number sourced, no invented testimonials/logos, tokens from §3 applied consistently across every page/state.
+
+## 7. 2026-12-18 additions — browser-based UI audit
+
+*Source: competitor landscape review 2026-12-18. Design rules are necessary; rendered evidence decides. Audit the built page in a real browser, not the mock.*
+
+- **Screenshot review:** capture the live page (full-page and viewport) and review the captures against §2 tell→fix table. Review screenshots, not intentions: spacing, hierarchy and contrast are judged as rendered.
+- **Responsive viewport checks:** inspect at minimum 360 / 768 / 1024 / 1440 px widths. No horizontal scroll, no orphaned headings, tap targets ≥ 44 px, type scale holds without overlap.
+- **Real asset & icon verification:** every photo, logo and icon is real and attributable; no invented brand marks, no emoji-as-icon, no stock-photo people presented as customers/team.
+- **Content & functionality preservation (redesigns):** inventory existing real content, links, forms and data before redesign; the new design must preserve all of it or explicitly log removals with reasons. Prettier but emptier is a regression.
+- **Fresh-context reviewer:** someone/agent who did not build it runs `core/independent-reviewer.md` on the screenshots; Floor-tier items (accessibility, fake data) block shipping (`core/quality-control.md` §13).
+
+### Before/after redesign report template
+```markdown
+# Redesign Report — <site/page>
+- Date / URI version / reviewer:
+- Before screenshots (viewports): <files>  After screenshots: <files>
+- Preserved: <content, links, forms, data — verified list>
+- Removed/changed with reasons: <list or none>
+- Floor findings: / Reflex findings (exceptions documented): / Finish notes:
+- Verdict: ship / fix-and-recheck
+```

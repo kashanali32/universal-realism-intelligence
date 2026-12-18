@@ -10,7 +10,7 @@ description: >
 license: MIT
 metadata:
   author: Kashan Ali
-  version: "1.2.0"
+  version: "1.3.0"
   homepage: https://github.com/kashanali32/universal-realism-intelligence
 ---
 
@@ -71,7 +71,13 @@ metadata:
 | Action titles, data integrity, deck craft | `creative-domains/slides-and-presentations.md` |
 | Style lock, easing, HUD/camera/NPC realism | `creative-domains/animation-and-games.md` |
 | Documentary grammar, vlog/UGC, travel registers | `creative-domains/documentary-and-vlogging.md` |
+| Physical scene audit: geometry/contact/material/lighting | `core/physical-scene-audit.md` |
+| Independent reviewer workflow, animation gates | `core/independent-reviewer.md` |
+| Reference-first staged reconstruction workflow | `core/reference-first-workflow.md` |
+| Model-specific adapters (core stays model-agnostic) | `adapters/` |
 | Worked examples (prompts, briefs, evaluations) | `examples/` |
+| Example gallery: brief → instructions → output → review | `examples/gallery/` |
+| Competitor landscape: adopt / convert / avoid | `research/competitor-landscape.md` |
 | Sources & evidence base | `research/references.md` · `CITATIONS.md` |
 | Benchmark protocol (never fabricate results) | `research/validation.md` |
 | How this skill improves over time | `updates/update-policy.md` |

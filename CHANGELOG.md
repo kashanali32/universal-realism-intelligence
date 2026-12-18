@@ -4,6 +4,15 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.3.0] — 2026-12-18
+
+### Added
+- **Competitor-adoption upgrade (external competitor audit):** `core/physical-scene-audit.md` (geometry/contact/material/lighting audit + scene report template, universal not Blender-bound); `core/independent-reviewer.md` (fresh-context reviewer, evidence-based review, animation quality gates, one-change-at-a-time); `core/reference-first-workflow.md` (reference analysis → camera/layout → white-model review → materials/lighting → multi-view → comparison → stage acceptance → unseen-view validation); three-tier Floor/Reflex/Finish quality gates in `core/quality-control.md` §13 mapping the 12 dimensions; `examples/gallery/` (index, template, chai-stall A/B entry marked pending owner approval — not proof); character identity lock procedure + shot/temporal checklists in `creative-domains/video-generation.md` §24; browser-based UI audit + redesign report template in `creative-domains/websites-and-ui.md` §7; `adapters/` structure + template (core stays model-agnostic); `research/competitor-landscape.md` (adopt/convert/avoid table, README-level vs verified distinction, star figures as reported in audit only).
+- Module count 28 → 31; SKILL.md/README module maps linked.
+
+### Research
+- Competitor findings are README-level unless stated; no competitor text/code copied, concepts rewritten in URI terms. New protocols are untested as standalone URI procedures; gallery outputs pending approval; no new benchmark results claimed. Gate 3 + blind review still outstanding.
+
 ## [1.2.0] — 2026-12-18
 
 ### Added

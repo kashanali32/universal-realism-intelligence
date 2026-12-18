@@ -164,3 +164,30 @@ A URI version may claim it improves output only when all of these gates pass on 
 4. **Regression rule:** if a URI version loses a gated A/B, the loss is recorded in the benchmark scorecard with the same prominence as a win, the failing mechanism is named, and the next version must address that mechanism before any new technique is added. Wins may not be cherry-picked across briefs.
 
 **On pass rates:** URI does not publish a universal pass percentage. A "pass" exists only per benchmark, per model, under this protocol. Any aggregate claim requires ≥ 5 completed gated runs of the same task/model class (per `research/validation.md` §5). Claims of near-total reliability (e.g. "99.9%") for generative output are not made by this project, because no prompt system controls the model's sampling — URI controls the *inputs and the evaluation*, and reports measured results.
+
+## 13. 2026-12-18 additions — three-tier quality gates (Floor / Reflex / Finish)
+
+*Source: competitor landscape review 2026-12-18 (gate-tier concept observed in anti-slop design systems; rewritten in URI terms). Not every rule deserves the same force. Classify every QC finding into one tier before deciding whether output ships.*
+
+- **Floor — hard blockers.** Physical impossibility, broken anatomy (extra/missing fingers, melted hands), identity drift, accessibility failure (contrast below 4.5:1 body text, unreadable type), invented claims/data, garbled near-readable text. A Floor failure = output does not ship, regardless of scores. This tier operationalises the critical-failure rule (§1): any dimension below 50 is automatically Floor.
+- **Reflex — default rules, documented exceptions allowed.** One light source, uneven skin texture, motivated motion, real data in charts, ban-list patterns (`anti-ai-slop.md`). Breaking a Reflex rule is permitted only with a written reason tied to the brief (e.g. deliberate flat illustration style, beauty-brief retouching) recorded in the QC report.
+- **Finish — polish checks.** Grain amount, vignette strength, corner softness, micro-contrast, spacing refinements. Finish items never block shipping alone and never compensate for Floor/Reflex failures; fix them last, in the §5 finishing order.
+
+**Mapping the 12 dimensions (§2) to tiers** — a dimension's tier depends on severity: score <50 → Floor; 50–74 → Reflex (fix or document exception); 75+ with only nitpicks → Finish.
+
+| Dimension | Typical Floor trigger | Typical Reflex trigger |
+|---|---|---|
+| 1 Physical plausibility | floating/interpenetrating objects | weak contact shadows |
+| 2 Environmental authenticity | impossible place logic | too-clean, no history |
+| 3 Human realism | malformed hands/eyes | uniform skin, dead gaze |
+| 4 Camera authenticity | mixed capture devices | missing optical imperfection |
+| 5 Material realism | material behaving as another | uniform wear |
+| 6 Lighting consistency | shadow directions disagree | unmotivated fill |
+| 7 Spatial coherence | wrong scale/perspective | flat depth layering |
+| 8 Temporal consistency | identity morph/flicker | minor exposure drift |
+| 9 Color authenticity | implausible skin under stated light | default saturation cast |
+| 10 Contextual accuracy | wrong era/culture facts | generic signage logic |
+| 11 Design quality | accessibility failure, fake data | template layout, filler copy |
+| 12 Absence of artifacts | visible melting/garbled text | faint generation fingerprints |
+
+**Gate order:** clear Floor → clear or document Reflex → Finish polish. Never polish Finish while a Floor item is open.

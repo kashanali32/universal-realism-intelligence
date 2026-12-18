@@ -464,3 +464,28 @@ EXCLUDE: [only what the model adds unasked: no subtitles, no background music]
 - **Even the board leader trails on dialogue.** The report's archived category profiles (Dec 7 snapshot, vendor-supplied) put PixVerse-Omni first in most capability categories but **behind the category leader on dialogue and lip synchronization**, with image-conditioned anatomy and camera control also lagging. Routing rule: a #1 overall Elo does not make a model the pick for a talking close-up — for dialogue-led shots, keep routing by the speech evidence (speech-and-lipsync.md) and test the mouth, not the leaderboard.
 - **Seedance 2.6 is usable now — on exactly one surface.** As of Dec 18, Dreamina offers Seedance 2.6 behind login ("Try Seedance 2.6 Now", 2.6 pre-selected), but **credit rates are still pending and 4K is limited to listed users**; CapCut still says "coming soon" (despite "launching first on CapCut"), BytePlus trials/API still "coming soon", and Volcano Engine's China list still stops at 2.5. §22's hold-one-failing-brief test can now run on Dreamina; production budgeting still cannot, because the surface that is open has no published price and the surface with prices (BytePlus) is not open. Treat any third-party "Seedance 2.6 API" offered today as unverified — ask which model ID comes back.
 - **Flash draft economics flipped — recheck list prices before quoting.** BytePlus's list as read Dec 18 puts a 15 s clip at **≈$2.92 on 2.6 Flash 1080p** (≈$1.46 at 720p) vs ≈$9.04 flagship 1080p — roughly two-thirds cheaper, and cheaper than 2.5 Flash at 720p (≈$2.27); the ≈$5.98 Flash figure calculated in §22 from the Dec 17 list read is superseded (Fastlane notes Flash rates are lower than the Dec 17 list; the model page's "~34% less" copy now understates the gap — check the first bill). Cheapest draft test overall remains 2.5 Flash 480p (≈$1.01), since 2.6 drops 480p on BytePlus. Lesson generalised: during a launch week, list prices move between reads — date every price you brief from and re-read before committing a budget.
+
+## §24 (2026-12-18) — Character identity lock: sheet, lock, shot consistency
+
+*Source: competitor landscape review 2026-12-18; extends §8 (multimodal consistency), §13 cast-the-face-first and §14 two-state sheet — those remain authoritative; this section adds the lock procedure and checklists.*
+
+### The identity lock procedure
+1. **Build the character sheet before any video:** front / three-quarter / profile views, full-body, wardrobe flat-lay, and one expression row — same person, same session lighting (`human-realism/anatomy.md` sheet rules). Era-check the sheet itself (§14).
+2. **Name the lock assets by role** in every prompt: identity reference, wardrobe reference, environment reference — never one blended collage the model must guess apart (§12 reference-role mapping).
+3. **Lock in the still, animate second** (§2): approve the locked still against the sheet before spending motion budget.
+4. **Re-anchor every shot:** each new shot re-references the sheet, not the previous shot's output (error compounds shot-to-shot otherwise). Previous-shot frames anchor continuity of *place*, sheet anchors identity of *person*.
+5. **Identity check per shot:** compare first and last frame against the sheet: face geometry, hairline, distinguishing marks, wardrobe details, age. Any drift = Floor-tier failure (`core/quality-control.md` §13), regenerate the shot, do not grade over it.
+
+### Shot-level consistency checklist
+- [ ] Same wardrobe state (sleeves, buttons, accessories) as previous shot unless story changed it
+- [ ] Hair/beard length and styling unchanged
+- [ ] Props held in same hand, same condition
+- [ ] Light direction and colour temperature match the scene's motivated source
+- [ ] Background architecture/signage unchanged across cuts
+
+### Temporal continuity checklist
+- [ ] Identity identical first vs last frame; no morphing at head turns
+- [ ] Hands stable through every contact; grip does not slide
+- [ ] Blink/gaze behaviour continuous across cuts (no stare reset)
+- [ ] Motion settles before cut or cut is motivated mid-action
+- [ ] Exposure/white balance locked; no per-shot auto-exposure jumps

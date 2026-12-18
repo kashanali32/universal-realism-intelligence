@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/URI-v1.2.0-00C2A8?style=flat-square" alt="URI v1.2.0">
+  <img src="https://img.shields.io/badge/URI-v1.3.0-00C2A8?style=flat-square" alt="URI v1.3.0">
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
-  <img src="https://img.shields.io/badge/modules-28-00C2A8?style=flat-square" alt="28 modules">
+  <img src="https://img.shields.io/badge/modules-31-00C2A8?style=flat-square" alt="31 modules">
   <img src="https://img.shields.io/badge/research-40%2B%20sources-00C2A8?style=flat-square" alt="40+ sources">
   <img src="https://img.shields.io/github/stars/kashanali32/universal-realism-intelligence?style=flat-square&color=00C2A8" alt="GitHub stars">
 </p>
@@ -113,6 +113,11 @@ This table describes documented scope, not measured superiority. Generic prompt 
 | **Cinematography** | Cameras, lenses, lighting, composition, and 13 film-stock colour recipes |
 | **Materials** | 18 surfaces with real optical behaviour + physical properties (weight, contact, displacement) |
 | **Creative Domains** | Playbooks for image, video, websites & UI, slides, animation & games, documentary & vlogging |
+| **Physical Scene Audit** | Geometry, contact, material and lighting consistency checklist with scene report template |
+| **Independent Reviewer** | Fresh-context review workflow, animation quality gates, one-change-at-a-time iteration |
+| **Reference-First Workflow** | Staged reconstruction from a real reference with per-stage acceptance |
+| **Three-Tier Gates** | Floor (hard blockers) / Reflex (documented exceptions) / Finish (polish) in Quality Control |
+| **Example Gallery** | Brief → instructions → output → honest review entries, failures included |
 
 ---
 
@@ -206,8 +211,9 @@ human-realism/            Anatomy · Facial Expressions · Movement · Speech & 
 cinematography/           Cameras · Lenses · Lighting · Composition · Color Science
 materials/                Surface Realism · Physical Properties
 creative-domains/         Image · Video · Websites & UI · Slides · Animation & Games · Documentary & Vlogging
-examples/                 Worked prompt, brief and evaluation examples
-research/                 References · Research Log · Validation (benchmark protocol)
+examples/                 Worked examples + gallery (brief → output → review)
+adapters/                 Model-specific adapters (core stays model-agnostic)
+research/                 References · Research Log · Validation · Evidence Policy · Competitor Landscape
 updates/                  Update Policy · Version History
 assets/                   Brand assets — logo & social preview
 docs/                     Focused guides (one question per page)
@@ -238,7 +244,7 @@ Current: see [`VERSION`](VERSION) · History: [`updates/version-history.md`](upd
 
 <p align="center">
   <strong>URI — Universal Realism Intelligence</strong><br>
-  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.2.0<br>
+  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.3.0<br>
   <em>Realism is not resolution. Realism is cause and effect.</em><br><br>
   <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ If URI helps your work, star the repo — it helps every creator find it.</strong></a>
 </p>

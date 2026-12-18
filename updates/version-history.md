@@ -342,3 +342,6 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 ## [1.1.23] — 2026-12-18
 - **Technical correctness + content depth (round-3 external audit, Phase 1+2):** unique meta descriptions + canonical URLs on all website pages; 7 dedicated HTML guide pages + About/maintainer page; JSON-LD structured data (WebSite/Organization/TechArticle/ProfilePage); sitemap with lastmod for 16 pages; robots.txt explicit OAI-SearchBot allow; README "Why URI wins" → "What URI adds" with documented-capability wording; controlled A/B test protocol documented (no results claimed); spam moderation policy + issue-template config (blank issues disabled).
 - **Pending maintainer/browser:** logo + social-preview binary upload (references 404 until then), v1.1.23 release, spam issue close/report, Search Console/Bing verification. Gate 3 + blind review outstanding.
+
+## v1.3.0 — 2026-12-18
+Competitor-adoption upgrade: physical scene audit, independent reviewer workflow, reference-first workflow, three-tier quality gates, example gallery, character identity lock, browser UI audit, model adapters structure, competitor landscape. MINOR bump (new modules) per update-policy §4. Protocols untested standalone; no new benchmark results.
