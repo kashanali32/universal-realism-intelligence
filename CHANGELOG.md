@@ -4,6 +4,10 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.1] — 2026-12-18
+### Added
+- Master-prompt sections 12/17/18/21/24-27 coverage: evidence status definitions in `research/evidence-policy.md` (Implemented/Tested/Partially Tested/Independently Reviewed/Replicated/Untested/Planned/Blocked/Inconclusive; creator testing is not independent validation); off-page/directory opportunities list `research/off-page-opportunities.md` (nothing submitted, sequencing after indexing verified); indexing-validation table + weekly/monthly/quarterly monitoring cadence + status vocabulary in the SEO/GEO dashboard; `tools/qc/seo_check.py` extended with llms.txt, version-consistency and unintended-noindex checks (PASS re-run); performance measurements recorded in the audit (no Lighthouse score claimed; oversized logo queued honestly).
+
 ## [1.6.0] — 2026-12-18
 ### Added
 - Ultimate SEO + AEO + GEO audit (`updates/seo-aeo-geo-audit.md`): already-correct / partial / missing / incorrect / unverified separation with page-by-page metadata table; BreadcrumbList schema on all 16 inner pages; 5 grounded FAQ answers added (guarantee, model-agnostic, prompt-library difference, install, limitations — 12 total, FAQPage schema regenerated from visible content); keyword/topic coverage map (`research/keyword-topic-map.md`, intent coverage only, no fabricated volume); AI crawler policy (`updates/crawler-policy.md`) with explicit robots.txt groups for search, AI-search, user-fetch and training crawlers (training allowed as an open-source decision; no indexing/citation guarantee claimed); repeatable validator `tools/qc/seo_check.py` (sitemap/canonical/title/description/schema/links) — run 2026-12-18: 17 pages, 17 sitemap URLs, PASS.

@@ -4,6 +4,10 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.1 — 2026-12-18 — Master prompt completion pass
+
+Evidence status definitions, off-page opportunities (not submitted), indexing table + monitoring cadence, extended seo_check validator.
+
 ## v1.6.0 — 2026-12-18 — Ultimate SEO + AEO + GEO optimization
 
 Audit-first gap fixes: BreadcrumbList schema, FAQ expansion, crawler policy + explicit robots groups, keyword/topic map, seo_check.py validator (PASS), entity/contrast/CLS fixes. AI visibility baseline NOT RUN; indexing unconfirmed.

@@ -6,6 +6,10 @@ Rule for this log: **never claim to have researched something that was not actua
 
 ---
 
+## 2026-12-18 — Master prompt full-file pass (v1.6.1)
+
+Sections beyond chat truncation covered; see CHANGELOG [1.6.1].
+
 ## 2026-12-18 — SEO/AEO/GEO master audit (v1.6.0)
 
 Crawler documentation checked (OpenAI, Anthropic, Perplexity, Google, Microsoft): search/AI-search/user-fetch/training tokens separated; training allowed as open-source decision. No volume/ranking data fabricated. See updates/seo-aeo-geo-audit.md and updates/crawler-policy.md.

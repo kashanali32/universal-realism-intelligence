@@ -62,3 +62,17 @@ Every tag states where the principle stops applying: the medium, model class, br
 ## 7. What this policy does not do
 
 It does not certify outputs, guarantee realism, or convert practitioner advice into science. It makes the strength of every claim visible so an agent (or a human) can weight principles instead of treating all of them as equally proven.
+
+## Evidence status definitions (added 2026-12-18)
+
+- **Implemented** — exists in the repo/site; says nothing about quality.
+- **Tested** — run at least once under recorded conditions (date, version, model, settings, reviewer, result, limitations).
+- **Partially Tested** — some conditions covered, others not; the gap is stated.
+- **Independently Reviewed** — evaluated by someone other than the creator. Creator testing is never independent validation.
+- **Replicated** — an independent party reproduced the result from the published protocol.
+- **Untested** — documented but not yet run.
+- **Planned** — protocol/run sheet exists, not executed.
+- **Blocked** — cannot proceed (access, cost approval, external dependency); reason stated.
+- **Inconclusive** — run completed but evidence does not settle the claim (e.g. tie, n=1, unblinded).
+
+Failures and negative results are preserved with the same record fields as successes. One successful sample is never a universal claim.

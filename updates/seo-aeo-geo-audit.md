@@ -98,3 +98,13 @@ No search volume, ranking, or citation outcome is claimed anywhere here.
 
 Re-run `python3 tools/qc/seo_check.py` after any site change; monthly
 re-audit per `updates/seo-geo-dashboard.md`.
+
+## Performance measurements (2026-12-18, local files — not Lighthouse)
+
+- Total site HTML+CSS: ~113 KB across 17 pages + stylesheet; no
+  JavaScript, no webfont download (Inter named, system fallback used).
+- Social preview: 1280x640 (correct OG size). Logo: 1600x1600 PNG
+  served from raw GitHub for 44px/150px display slots — oversized;
+  a resized same-origin copy is queued (binary upload step), honestly
+  not done yet. Width/height attributes now prevent layout shift.
+- No Lighthouse/PageSpeed score is claimed; none was run.

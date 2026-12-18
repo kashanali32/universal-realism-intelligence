@@ -48,3 +48,30 @@ Once a month (with the update-policy §5 re-verification):
 2. AI-discovery spot check: ask 2–3 AI search systems "What is Universal Realism Intelligence (URI)?" and record whether the description is accurate, with date.
 3. Re-run the technical audit: canonical/meta uniqueness, structured data presence, broken links, sitemap vs pages.
 4. Update this dashboard with dated results; failures and unknowns stay recorded, not hidden.
+
+## Indexing validation (per-URL states)
+
+States: Submitted / Processing / Discovered / Indexed / Crawled but Not
+Indexed / Excluded / Error / Unknown / Unverified. `site:` search is
+not definitive proof; official dashboard / URL Inspection evidence only.
+
+| URL | In sitemap | Canonical | Google (2026-12-18) | Bing (2026-12-18) | Next action |
+|---|---|---|---|---|---|
+| Homepage | Yes | Self | Submitted — sitemap "Couldn't fetch", 0 discovered | Submitted — Processing, 0 discovered | Recheck 2026-12-21; diagnose if unchanged |
+| 16 inner pages | Yes | Self | Unknown (sitemap not yet fetched) | Unknown (processing) | Same recheck |
+
+## Monitoring cadence
+
+- Weekly: sitemap status (GSC + Bing), crawl errors, key URL
+  accessibility, SEO regression check (`python3 tools/qc/seo_check.py`)
+  after releases.
+- Monthly: indexing + performance (queries, impressions, clicks, CTR —
+  real numbers only), external references, AI-visibility sample, stale
+  docs, schema re-validation, competitor changes, crawler-policy check.
+- Quarterly: topic strategy, site architecture, evidence/benchmarks,
+  authority opportunities, performance/accessibility re-audit.
+
+Status vocabulary: DONE / VERIFIED / PENDING / BLOCKED / FAILED /
+UNTESTED / NEEDS REVIEW. Code completion, live verification, external
+dashboard verification, indexing, search visibility and AI answer
+appearance are separate states and are never merged.

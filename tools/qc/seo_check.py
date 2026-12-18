@@ -55,7 +55,7 @@ def main():
         if "viewport" not in s:
             failures.append(f"{name}: missing viewport meta")
         if "noindex" in s:
-            warnings.append(f"{name}: contains noindex")
+            failures.append(f"{name}: unintended noindex")
         for block in re.findall(r'application/ld\+json">(.*?)</script>', s, re.S):
             try:
                 json.loads(block)
@@ -97,6 +97,22 @@ def main():
         failures.append("robots.txt: sitemap line missing/incorrect")
     if re.search(r"(?im)^Disallow:\s*/\s*$", robots):
         failures.append("robots.txt: blanket Disallow: / present")
+
+    llms_path = os.path.join(docs, "llms.txt")
+    if not os.path.exists(llms_path):
+        failures.append("llms.txt: missing")
+    else:
+        llms = open(llms_path, encoding="utf-8").read()
+        if "Universal Realism Intelligence" not in llms:
+            failures.append("llms.txt: project name missing")
+    version_file = os.path.join(docs, "..", "VERSION")
+    if os.path.exists(version_file):
+        ver = open(version_file, encoding="utf-8").read().strip()
+        index = open(os.path.join(docs, "index.html"), encoding="utf-8").read()
+        if f"URI v{ver}" not in index:
+            failures.append(f"version mismatch: VERSION={ver} not in homepage footer")
+        if os.path.exists(llms_path) and f"v{ver}" not in llms:
+            failures.append(f"version mismatch: v{ver} not in llms.txt")
 
     print(f"Pages checked: {len(pages)} | sitemap URLs: {len(locs)}")
     for w in warnings:
