@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.5.0 — 2026-12-18 — SEO + GEO discoverability track
+- **Type:** new public page + site-wide metadata (MINOR per update policy §4).
+- **Added:** fair comparison page, llms.txt, SEO/GEO dashboard, completed structured data (SoftwareApplication/FAQPage/WebPage), Twitter tags, homepage evidence-status card, gallery status on examples page, sitemap 17 URLs.
+- **Research basis:** owner-approved parallel SEO/GEO track 2026-12-18; audit-first, gaps only. Search Console/Bing verification pending owner login; indexing unknown, not claimed.
+
+---
 ## v1.4.0 — 2026-12-18 — Validation framework expansion (Phase 2 central)
 - **Type:** substantially expanded module (MINOR per update policy §4).
 - **Added:** falsifiable hypotheses incl. null, 15-task distinct-challenge matrix, separate image/video protocols, blind-review form, reproducibility metadata, failed-run documentation, publication policy in `research/validation.md`; adapter supported/approximated/unsupported field boundaries; specification boundaries §5.

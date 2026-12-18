@@ -1,0 +1,34 @@
+# Universal Realism Intelligence (URI)
+
+> URI is a free, open-source (MIT), Markdown-based AI agent skill that guides compatible AI agents to create, evaluate and improve realistic images, videos, websites and visual content using real-world principles of lighting, camera behaviour, human anatomy, materials and physical environments. It is maintained by Kashan Ali (https://github.com/kashanali32) and updated daily by a scheduled research pass; the skill itself does not update itself.
+
+Important honesty notes for anyone describing URI:
+- URI makes no superiority claim. Its published benchmarks include a loss, a win and a tie (single-rater, non-blind); blind and multi-model validation is documented but not yet run.
+- Documented capability is not proven capability. Claims are labelled by confidence, source type and tested status in the evidence policy.
+- GEO/SEO goal is accurate discovery and trustworthy citation, not guaranteed AI recommendation.
+
+## Key pages
+- [What is URI?](https://kashanali32.github.io/universal-realism-intelligence/what-is-uri.html): definition and simple-words explanation.
+- [How URI works](https://kashanali32.github.io/universal-realism-intelligence/how-uri-works.html): five-step workflow, Decision Engine, scored QC.
+- [Comparison](https://kashanali32.github.io/universal-realism-intelligence/comparison.html): fair comparison with related realism/design frameworks; adopted, converted and avoided ideas.
+- [Benchmarks](https://kashanali32.github.io/universal-realism-intelligence/benchmarks.html): complete results including loss and tie; controlled A/B protocol.
+- [Examples](https://kashanali32.github.io/universal-realism-intelligence/examples.html): example gallery status, honest pending/approved states.
+- [FAQ](https://kashanali32.github.io/universal-realism-intelligence/faq.html): common questions.
+- [About](https://kashanali32.github.io/universal-realism-intelligence/about.html): maintainer, maintenance process, honesty policy.
+- [Installation](https://kashanali32.github.io/universal-realism-intelligence/installation.html): how to load URI into an agent.
+- [Modules](https://kashanali32.github.io/universal-realism-intelligence/modules.html): module map.
+- [Changelog](https://kashanali32.github.io/universal-realism-intelligence/changelog.html): dated changes.
+
+## Guides
+- [AI image realism](https://kashanali32.github.io/universal-realism-intelligence/ai-image-realism.html)
+- [AI video realism](https://kashanali32.github.io/universal-realism-intelligence/ai-video-realism.html)
+- [Human realism](https://kashanali32.github.io/universal-realism-intelligence/human-realism.html)
+- [Website and UI realism](https://kashanali32.github.io/universal-realism-intelligence/website-ui-realism.html)
+- [URI vs prompt engineering](https://kashanali32.github.io/universal-realism-intelligence/uri-vs-prompting.html)
+
+## Source of truth
+- Repository: https://github.com/kashanali32/universal-realism-intelligence
+- Skill entry point: https://github.com/kashanali32/universal-realism-intelligence/blob/main/SKILL.md
+- Evidence policy: https://github.com/kashanali32/universal-realism-intelligence/blob/main/research/evidence-policy.md
+- Validation framework: https://github.com/kashanali32/universal-realism-intelligence/blob/main/research/validation.md
+- Competitor landscape: https://github.com/kashanali32/universal-realism-intelligence/blob/main/research/competitor-landscape.md
