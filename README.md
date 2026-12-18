@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="IMG-20261129-WA0012.png" alt="Universal Realism Intelligence — AI that understands how reality actually works" width="100%">
+  <img src="assets/logo.png" alt="Universal Realism Intelligence logo" width="220">
 </p>
 
 <h1 align="center">Universal Realism Intelligence</h1>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/URI-v1.1.20-00C2A8?style=flat-square" alt="URI v1.1.20">
+  <img src="https://img.shields.io/badge/URI-v1.1.21-00C2A8?style=flat-square" alt="URI v1.1.21">
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
   <img src="https://img.shields.io/badge/modules-28-00C2A8?style=flat-square" alt="28 modules">
@@ -37,7 +37,14 @@
 2. **Give your agent [`SKILL.md`](SKILL.md)** — it loads `core/` first, runs the 10-question Realism Decision Engine, then loads only the modules your task needs.
 3. **Ask for your output** (image prompt, video shot list, website, slides…). URI scores it 0–100 and fixes what fails before delivery.
 
-Per-environment installation (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, generic agents): [`docs/installation.md`](docs/installation.md).
+Per-environment installation: [`docs/installation.md`](docs/installation.md).
+
+| Platform | Status |
+|---|---|
+| Generic agent (clone-and-load) | ✅ Tested |
+| Claude Code · Codex · Cursor · Gemini CLI · OpenCode | ⏳ Pending confirmation |
+
+Only tested paths are marked Tested — see the [compatibility matrix](docs/installation.md#compatibility-matrix).
 
 ---
 
@@ -182,7 +189,7 @@ Honest note: the generated video outputs and frame stills from these runs are ke
 
 ## Guides
 
-Focused pages, one question each: [What is URI?](docs/what-is-uri.md) · [How URI works](docs/how-uri-works.md) · [URI vs traditional prompting](docs/uri-vs-prompting.md) · [AI image realism](docs/ai-image-realism.md) · [AI video realism](docs/ai-video-realism.md) · [Human realism](docs/human-realism.md) · [Website & UI realism](docs/website-design-realism.md) · [Benchmarks](docs/benchmarks.md) · [Installation](docs/installation.md)
+Focused pages, one question each: [What is URI?](docs/what-is-uri.md) · [How URI works](docs/how-uri-works.md) · [URI vs traditional prompting](docs/uri-vs-prompting.md) · [AI image realism](docs/ai-image-realism.md) · [AI video realism](docs/ai-video-realism.md) · [Human realism](docs/human-realism.md) · [Website & UI realism](docs/website-design-realism.md) · [Benchmarks](docs/benchmarks.md) · [Installation](docs/installation.md) · [FAQ](docs/faq.md)
 
 ## Repository structure
 
@@ -227,7 +234,7 @@ Current: see [`VERSION`](VERSION) · History: [`updates/version-history.md`](upd
 
 <p align="center">
   <strong>URI — Universal Realism Intelligence</strong><br>
-  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.1.20<br>
+  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.1.21<br>
   <em>Realism is not resolution. Realism is cause and effect.</em><br><br>
   <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ If URI helps your work, star the repo — it helps every creator find it.</strong></a>
 </p>

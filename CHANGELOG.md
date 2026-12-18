@@ -2,6 +2,25 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+> **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
+
+## [1.1.21] — 2026-12-18
+
+### Added
+- `docs/faq.md` — FAQ knowledge base (what URI is, how it works, model compatibility, prompt improvement, licensing, prompt-engineering difference), linked from README Guides.
+- Community templates: `.github/ISSUE_TEMPLATE/bug_report.md`, `feature_request.md`, `.github/pull_request_template.md`; CONTRIBUTING.md points to them.
+- Compatibility matrix in `docs/installation.md` and README (only generic clone-and-load marked Tested; all platform paths Pending until confirmed).
+- `updates/growth-tracking.md` — weekly growth tracker seeded 2026-12-18 (0 stars / 0 forks); traffic data requires maintainer Insights access, no numbers invented.
+- `website/` — static documentation website source (Home, Docs, Installation, Modules, Examples, Benchmarks, FAQ, Changelog; SEO meta, sitemap.xml, robots.txt). GitHub Pages not yet enabled (maintainer settings step).
+
+### Improved
+- Brand identity: one official description + tagline used consistently in README and SKILL.md; README header now uses the real `assets/logo.png` (previous header image file was missing from the repo).
+- Changelog format: Added / Improved / Fixed / Removed / Research template from this release forward; history unchanged.
+
+### Research
+- Citation audit: modules already flag unverified/vendor/second-hand claims in place (44 flagged mentions across core/domain modules at audit time); major rules trace to `research/references.md` sections. No claim upgraded without a source.
+- Before/after media and demo video still pending maintainer approval; Gate 3 + blind review still outstanding.
+
 ## [1.1.20] — 2026-12-18
 
 ### Changed (packaging, discoverability, trust — full external audit implementation)

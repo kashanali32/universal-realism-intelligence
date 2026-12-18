@@ -10,7 +10,7 @@ description: >
 license: MIT
 metadata:
   author: Kashan Ali
-  version: "1.1.20"
+  version: "1.1.21"
   homepage: https://github.com/kashanali32/universal-realism-intelligence
 ---
 

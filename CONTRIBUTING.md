@@ -29,3 +29,7 @@ A contribution is accepted when it is all four:
 - English, plain and direct. Tables and paste-ready blocks over prose.
 - Every module file opens with a one-line purpose statement.
 - Numbers beat adjectives, always.
+
+## Templates
+
+Use the issue templates (`.github/ISSUE_TEMPLATE/`: bug report, technique request) and the pull request template (`.github/pull_request_template.md`) — they encode the quality gate above so reviews stay fast and honest.

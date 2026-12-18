@@ -347,3 +347,6 @@ Rule for this log: **never claim to have researched something that was not actua
 
 ## 2026-12-18 — v1.1.20 packaging audit implementation
 - External audit (public-repo review) implemented in full: metadata, README honesty, benchmark transparency, docs, security policy, validation workflow. No new realism techniques; no sources added. Open items recorded honestly: GitHub topics/social preview/release are repository-settings actions; before/after media outputs not yet published in-repo; Gate 3 + blind review still outstanding.
+
+## 2026-12-18 — v1.1.21 discovery-system audit implementation
+- Round-2 external audit implemented in-repo: FAQ, community templates, changelog system, compatibility matrix, growth tracking, documentation website source, brand consistency, citation audit (44 flagged unverified/vendor mentions left flagged; nothing upgraded without a source). No new realism techniques; no sources added. Pending maintainer: topics (12), social preview, release, validation workflow file, GitHub Pages enablement, before/after + demo video approval.

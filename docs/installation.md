@@ -13,5 +13,18 @@ URI is plain Markdown — no plugins, API keys or fine-tuning. Universal method 
 
 Honesty note: only the universal clone-and-load method is verified end-to-end by the maintainer today; per-environment paths follow each tool's documented skills/context layout and are marked untested until confirmed.
 
+## Compatibility matrix
+
+Honest status: a platform is marked **Tested** only after the maintainer has run URI there end-to-end. Everything else is **Pending** — the path follows the tool's documented layout, but nobody has confirmed it yet. Reports welcome via issues.
+
+| Platform | Install path | Status |
+|---|---|---|
+| Generic agent / chat model (clone-and-load `SKILL.md`) | `git clone`, point agent at `SKILL.md` | ✅ Tested |
+| Claude Code | `~/.claude/skills/universal-realism-intelligence/` | ⏳ Pending |
+| OpenAI Codex | `~/.codex/skills/universal-realism-intelligence/` | ⏳ Pending |
+| Cursor | Repo in project + rules reference | ⏳ Pending |
+| Gemini CLI | Repo + `GEMINI.md` reference | ⏳ Pending |
+| OpenCode | `.opencode/skill/universal-realism-intelligence/` | ⏳ Pending |
+
 ---
 [URI home](../README.md) · [Skill entry point](../SKILL.md)
