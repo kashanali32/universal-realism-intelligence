@@ -7,6 +7,8 @@
 
 ---
 
+> **Evidence (module):** confidence: medium · source: practitioner · status: partially-tested (Q0 lock measured in Run 001 Trial 2) · limits: question set is a heuristic, not validated against alternative frameworks.
+
 ## Q1. What is the intended output?
 
 **Decision rules**

@@ -10,11 +10,13 @@ description: >
 license: MIT
 metadata:
   author: Kashan Ali
-  version: "1.1.23"
+  version: "1.2.0"
   homepage: https://github.com/kashanali32/universal-realism-intelligence
 ---
 
 # Universal Realism Intelligence (URI) — SKILL
+
+**Positioning:** a cross-domain realism framework for AI agents — understand real-world principles, translate them per domain, evaluate output, identify failures, improve measurably.
 
 **Purpose:** Teach any compatible AI agent or model to produce, plan, describe, design and evaluate outputs that follow authentic real-world visual and behavioural principles — eliminating generic AI aesthetics ("AI slop"), artificial visuals, repetitive compositions, unrealistic environments, unnatural human movement, synthetic textures and recognisable AI-generated patterns.
 
@@ -38,6 +40,10 @@ metadata:
 | Need | Load |
 |---|---|
 | Foundations, the six laws, cause-and-effect | `core/realism-principles.md` |
+| Shared spec + translation to image/video/Blender/UI | `core/realism-specification.md` |
+| Evidence tags: confidence, source type, tested status | `research/evidence-policy.md` |
+| Executable image QC pre-screen | `tools/qc/README.md` |
+| Multi-model blind validation protocol | `benchmarks/multi-model-protocol.md` |
 | Pre-generation evaluation (10 questions + Q0) | `core/realism-decision-engine.md` |
 | Prompt discipline: priority stack, budgets, failure modes | `core/prompt-discipline.md` |
 | Scoring, checklists, finishing order | `core/quality-control.md` |

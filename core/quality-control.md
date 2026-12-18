@@ -5,6 +5,8 @@
 
 ---
 
+> **Evidence (module):** confidence: medium · source: practitioner + URI benchmark runs 001–004 · status: partially-tested (single-rater, non-blind to date) · limits: scores are judgement aids, not measurements; executable pre-screen in `tools/qc/` covers technical properties only. Schema: `research/evidence-policy.md`.
+
 ## 1. The framework
 
 Evaluate in three stages:

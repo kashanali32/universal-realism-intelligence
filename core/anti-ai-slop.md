@@ -7,6 +7,8 @@
 
 ---
 
+> **Evidence (module):** confidence: medium · source: practitioner · status: partially-tested · limits: tells are model-generation dependent and decay as models improve; re-verify monthly.
+
 ## 1. Skin / face
 
 | Tell | Cause | Fix |

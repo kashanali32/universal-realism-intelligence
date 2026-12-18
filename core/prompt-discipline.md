@@ -6,6 +6,8 @@
 
 ---
 
+> **Evidence (module):** confidence: medium · source: practitioner + Benchmark Run 001/002 corrections · status: partially-tested · limits: budgets are model-specific; newer models tolerate longer prompts.
+
 ## 1. The Priority Stack (apply to every prompt, every medium)
 
 Rank every candidate instruction before writing the prompt. Higher tiers are never sacrificed for lower ones.

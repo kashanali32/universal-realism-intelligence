@@ -4,6 +4,13 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.2.0 — 2026-12-18 — Cross-domain realism framework: specification, evidence, executable QC
+- **Type:** new modules (MINOR per update policy §4).
+- **Added:** core/realism-specification.md, research/evidence-policy.md (+11 evidence tags), tools/qc/ executable QC + template + sample output, benchmarks/multi-model-protocol.md.
+- **Refined:** positioning to cross-domain framework + central loop.
+- **Research basis:** external comparative analysis roadmap mapped against actual repo audit 2026-12-18; no new benchmark results.
+
+---
 ## v1.1.22 — 2026-12-18 — Documentation website moved to docs/ for GitHub Pages
 - **Type:** packaging fix. Pages branch deployment serves only root or `/docs`; site copied to `docs/` (canonical), `website/` frozen mirror, `.nojekyll` added, sitemap/robots on the Pages URL. Markdown guides unchanged. Pages enablement remains a one-time maintainer setting (`main` + `/docs`).
 

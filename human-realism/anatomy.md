@@ -78,6 +78,8 @@ age-appropriate fine lines that move with expression
 
 ---
 
+> **Evidence (module):** confidence: high for anatomy facts · source: primary · status: untested as isolated principles · limits: prompt-level anatomy instructions bias generation; they do not enforce correctness — human check required.
+
 ## v1.1.1 (2026-11-30) — The three-panel character sheet (nigo-studio, character-consistency)
 
 The identity artefact that feeds every consistency lock: generate ONE 16:9 sheet from a locked close-up —

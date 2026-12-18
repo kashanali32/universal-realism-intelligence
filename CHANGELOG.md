@@ -4,6 +4,18 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.2.0] — 2026-12-18
+
+### Added
+- **Cross-domain framework evolution (external comparative analysis roadmap):** `core/realism-specification.md` — shared Realism Specification schema + translation tables (image prompt / video prompt / Blender / UI tokens) with worked chai-stall example; `research/evidence-policy.md` — confidence/source-type/tested-status tagging schema, applied to the six laws and core modules (11 tags; coverage honestly partial); `tools/qc/` — executable image QC pre-screen (integrity, dimensions, sharpness/oversharpening, clipping, saturation) with report template and sample output on the A/B test images; `benchmarks/multi-model-protocol.md` — blind multi-model validation protocol (protocol only, no runs yet, results table empty).
+- Positioning: "a cross-domain realism framework for AI agents" + central loop (understand → translate → evaluate → identify failures → improve) in README/SKILL.md.
+
+### Improved
+- Documentation consistency audit: version references verified consistent at 1.1.23 before this bump; all current refs now 1.2.0.
+
+### Research
+- Roadmap mapped against actual repo first: breadth, QC framework, validation protocol and benchmark runs already existed; gaps were evidence tagging, executable QC, multi-model protocol and the translation layer. No benchmark results claimed for new components; Blender/UI translation mappings and most principles remain untested/partially-tested per evidence tags. Gate 3 + blind review still outstanding.
+
 ## [1.1.23] — 2026-12-18
 
 ### Added

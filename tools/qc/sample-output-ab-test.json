@@ -1,0 +1,48 @@
+[
+  {
+    "file": "assets/examples/ab-test/media-generation-a-32-year-old-pakistani-man-wi-0-1061ad5f-ed7e-461f-b0d1-dce8584a0b6e.webp",
+    "ok": true,
+    "width": 2048,
+    "height": 1152,
+    "megapixels": 2.36,
+    "aspect": 1.778,
+    "sharpness_laplacian_var": 2135.9,
+    "sharpness_note": "normal detail",
+    "clipped_black_pct": 0.97,
+    "clipped_white_pct": 0.31,
+    "mean_rgb": [
+      110.9,
+      112.8,
+      109.4
+    ],
+    "mean_saturation": 0.357,
+    "saturation_note": "natural range",
+    "flags": [
+      "none"
+    ],
+    "human_review_required": "anatomy, plausibility, lighting consistency, text legibility \u2014 not checked by this tool"
+  },
+  {
+    "file": "assets/examples/ab-test/media-generation-a-32-year-old-pakistani-man-wi-0-586ded75-d9c7-4e46-b3ad-779187f93375.webp",
+    "ok": true,
+    "width": 2048,
+    "height": 1152,
+    "megapixels": 2.36,
+    "aspect": 1.778,
+    "sharpness_laplacian_var": 1145.4,
+    "sharpness_note": "normal detail",
+    "clipped_black_pct": 2.79,
+    "clipped_white_pct": 0.0,
+    "mean_rgb": [
+      81.8,
+      74.4,
+      66.1
+    ],
+    "mean_saturation": 0.344,
+    "saturation_note": "natural range",
+    "flags": [
+      "none"
+    ],
+    "human_review_required": "anatomy, plausibility, lighting consistency, text legibility \u2014 not checked by this tool"
+  }
+]

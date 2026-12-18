@@ -29,30 +29,48 @@ This is not only a model limitation; it is largely a training-taste artifact. Ae
 - A prompt is a constraint set, not a wish: every detail added narrows the probability space away from the average (https://www.promptlibrary.space/blog/why-ai-images-look-generic-7-prompt-fixes-that-work-across-every-model).
 - *Test:* if a word in your prompt could appear unchanged in a prompt for a video game render, delete it and name the physical thing instead.
 
+
+> **Evidence:** confidence: medium · source: practitioner · status: partially-tested · limits: intensifiers can help on some models for beauty/advertising briefs; brief-dependent
+
 ### Law 2 — One cause per effect
 - ONE light source explains every shadow, highlight and catchlight in the frame. If two shadows disagree about where the light is, the image fails.
 - ONE primary motion per video shot (subject OR camera, never both competing). ONE film stock per image. ONE brand colour per design.
 - Competing causes are the mechanical origin of morphing, temporal flicker and the sourceless "AI glow." When you want a second light/motion/colour, it must be *motivated and subordinate* (a lamp visible in frame; environment motion behind a still subject).
+
+
+> **Evidence:** confidence: high · source: primary (optics) · status: partially-tested · limits: motivated multi-source scenes (visible practicals) are the stated exception
 
 ### Law 3 — Behaviour at multiple scales, unevenly
 - Every surface behaves differently at different scales and in different zones: skin has pores near the nose that fade in shadow, a shiny T-zone against matte cheeks, peach fuzz that only catches light at grazing angles (https://getimg.ai/blog/why-ai-skin-looks-fake-how-to-make-it-real).
 - Uniformity is the tell. Texture applied evenly everywhere — every pore equally sharp, every window equally lit, every brick identical — reads as synthetic even when each individual detail is plausible.
 - Rule of application: for any surface, specify at least two zones with *different* behaviour, and one way the behaviour *degrades* (fades, darkens, wears, blurs) with distance, shadow or age.
 
+
+> **Evidence:** confidence: high · source: primary (skin/material behaviour) · status: untested · limits: stylised/animation briefs may want uniform texture by design
+
 ### Law 4 — Budget motion and time
 - Artifact risk grows with clip length × motion complexity; artifacts are predictable, not random (https://bunkros.com/learning/ai-video-generation/).
 - Faces and emotion beats work at 4–6 seconds. Generate many short shots and edit them together, exactly like a real shoot; never stretch one long generation.
 - Spend the motion budget deliberately: one primary motion, secondary motion restricted to environment (rain, steam, hair), everything else frozen (https://dev.to/fahhim/why-your-ai-video-prompts-produce-morphing-hands-and-flickering-faces-and-the-syntax-that-fixes-it-2clb).
+
+
+> **Evidence:** confidence: medium · source: practitioner · status: partially-tested · limits: model-specific — newer video models tolerate longer clips; re-verify monthly
 
 ### Law 5 — Put the error back in post
 - A camera is a stack of physical compromises: a sensor with noise, a lens with falloff and aberration, a shutter with an angle. Generated media skips the compromises; finishing restores them (https://www.versely.studio/blog/grain-flare-and-vignette-against-the-ai-sheen).
 - Error must be *physically shaped*, not decorative: grain that lives in shadows and lower midtones (uniform overlay grain reads as compression, not sensor noise), chromatic aberration near frame corners, motion blur consistent with the stated shutter.
 - Order matters: de-flicker → step resolution → grain/vignette/aberration → motivated flare → delivery compression last. Full procedure in `quality-control.md`.
 
+
+> **Evidence:** confidence: medium · source: practitioner · status: partially-tested · limits: clean commercial/product briefs may not want visible error
+
 ### Law 6 — Constraint before generation (design and slides)
 - For websites, UI and slides, the equivalent of naming a camera is writing the brief *before* generating: exact palette in hex values with a source, a named type pairing, real copy, real data, one signature detail that belongs to this subject only (https://www.awesomeskills.dev/en/skill/anti-slop-website-design-anti-slop-web-design).
 - Unconstrained, a model fills every gap with the most common pattern in its training data — purple-blue gradient, centred hero, three identical cards — because it generates the most probable next token (https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb).
 - Every flourish must pass the motivated-move test: *does it communicate a state change or guide attention to a high-priority action? If no, cut it.*
+
+
+> **Evidence:** confidence: medium · source: practitioner · status: partially-tested · limits: design systems with strict brand templates constrain differently
 
 ## 4. Cause-and-effect consistency
 

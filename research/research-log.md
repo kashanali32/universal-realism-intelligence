@@ -356,3 +356,10 @@ Rule for this log: **never claim to have researched something that was not actua
 
 ## 2026-12-18 — v1.1.23 round-3 audit Phase 1+2
 - External live audit implemented in-repo: website technical correctness (unique descriptions, canonicals, alt text), HTML guide pages with answer-first structure, About page, structured data, sitemap lastmod, robots OAI-SearchBot allow, honest comparison wording, A/B protocol, spam moderation. No new realism techniques; no sources added. Known open items recorded honestly: logo/social-preview binary files 404 in repo (text-only snapshot push cannot carry PNGs — maintainer/browser upload), release for v1.1.23 not yet published, one open spam issue to close/report, indexing not independently confirmed (Search Console/Bing are maintainer accounts). Gate 3 + blind review still outstanding.
+
+## 2026-12-18 — Evolution roadmap audit and implementation (v1.2.0)
+
+- **Mission:** map external comparative roadmap (breadth vs executable QC vs evidence discipline) against actual repo; implement gaps only.
+- **Method:** full repo file audit (modules incl. anatomy, references, benchmarks, releases metadata); QC tool tested on A/B test images + logo (sample output in tools/qc/).
+- **Findings:** existing — 28 modules, 12-dimension QC, A/B validation protocol, 4 benchmark runs, 44 unverified/vendor flags. Gaps added — evidence tagging schema, executable QC, multi-model blind protocol, Realism Specification translation layer.
+- **Open:** multi-model runs not executed; Blender/UI mappings untested; evidence tag coverage partial (core first); Gate 3 + blind review outstanding.

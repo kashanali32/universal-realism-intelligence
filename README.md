@@ -5,14 +5,14 @@
 <h1 align="center">Universal Realism Intelligence</h1>
 
 <p align="center">
-  <strong>An open-source realism skill for AI agents — updated daily.<br>
+  <strong>Universal Realism Intelligence — a cross-domain realism framework for AI agents, updated daily.<br>
   <em>Photorealistic AI images, realistic AI videos and authentic digital experiences, without the AI look.</em></strong><br>
   URI gives any AI model real-world visual intelligence — photorealism, natural human behaviour,<br>
   authentic environments, realistic motion and anti-AI-slop principles — as one loadable skill.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/URI-v1.1.23-00C2A8?style=flat-square" alt="URI v1.1.23">
+  <img src="https://img.shields.io/badge/URI-v1.2.0-00C2A8?style=flat-square" alt="URI v1.2.0">
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
   <img src="https://img.shields.io/badge/modules-28-00C2A8?style=flat-square" alt="28 modules">
@@ -30,6 +30,8 @@
 > waxy skin, light from nowhere. URI is a free "teacher book" you give to your
 > AI so it learns how the real world actually looks, moves and lights. It is
 > updated every day with new tools and techniques.
+
+**The central loop:** understand real-world principles → translate them into domain-specific instructions (the [Realism Specification](core/realism-specification.md)) → evaluate the output ([QC framework](core/quality-control.md) + [executable QC tool](tools/qc/README.md)) → identify realism failures ([anti-AI-slop catalogue](core/anti-ai-slop.md)) → improve through measurable feedback ([benchmarks](research/validation.md), [multi-model protocol](benchmarks/multi-model-protocol.md), [evidence policy](research/evidence-policy.md)).
 
 ## Quick Start
 
@@ -236,7 +238,7 @@ Current: see [`VERSION`](VERSION) · History: [`updates/version-history.md`](upd
 
 <p align="center">
   <strong>URI — Universal Realism Intelligence</strong><br>
-  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.1.23<br>
+  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.2.0<br>
   <em>Realism is not resolution. Realism is cause and effect.</em><br><br>
   <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ If URI helps your work, star the repo — it helps every creator find it.</strong></a>
 </p>
