@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/URI-v1.1.21-00C2A8?style=flat-square" alt="URI v1.1.21">
+  <img src="https://img.shields.io/badge/URI-v1.1.22-00C2A8?style=flat-square" alt="URI v1.1.22">
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
   <img src="https://img.shields.io/badge/modules-28-00C2A8?style=flat-square" alt="28 modules">
@@ -234,7 +234,7 @@ Current: see [`VERSION`](VERSION) · History: [`updates/version-history.md`](upd
 
 <p align="center">
   <strong>URI — Universal Realism Intelligence</strong><br>
-  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.1.21<br>
+  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.1.22<br>
   <em>Realism is not resolution. Realism is cause and effect.</em><br><br>
   <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ If URI helps your work, star the repo — it helps every creator find it.</strong></a>
 </p>

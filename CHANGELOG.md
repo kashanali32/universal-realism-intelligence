@@ -4,6 +4,16 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.1.22] — 2026-12-18
+
+### Changed
+- Documentation website moved into `docs/` (canonical copy) because GitHub Pages branch deployment only serves the repository root or `/docs` — `website/` could never be published. `docs/index.html` is now the site homepage; `docs/*.md` guides unchanged and still linked from README. `website/` is a frozen mirror (see `website/README.md`); edit the site in `docs/` only.
+- `docs/.nojekyll` added so Pages serves the HTML as-is without Jekyll processing (Markdown guides stay readable on GitHub).
+- `sitemap.xml` / `robots.txt` now use the absolute Pages base `https://kashanali32.github.io/universal-realism-intelligence/`.
+
+### Research
+- No new realism techniques; packaging fix only. GitHub Pages still needs the one-time maintainer setting (Settings → Pages → Deploy from a branch → `main` + `/docs`).
+
 ## [1.1.21] — 2026-12-18
 
 ### Added

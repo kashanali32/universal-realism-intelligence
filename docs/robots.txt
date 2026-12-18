@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kashanali32.github.io/universal-realism-intelligence/sitemap.xml

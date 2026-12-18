@@ -350,3 +350,6 @@ Rule for this log: **never claim to have researched something that was not actua
 
 ## 2026-12-18 — v1.1.21 discovery-system audit implementation
 - Round-2 external audit implemented in-repo: FAQ, community templates, changelog system, compatibility matrix, growth tracking, documentation website source, brand consistency, citation audit (44 flagged unverified/vendor mentions left flagged; nothing upgraded without a source). No new realism techniques; no sources added. Pending maintainer: topics (12), social preview, release, validation workflow file, GitHub Pages enablement, before/after + demo video approval.
+
+## 2026-12-18 — v1.1.22 Pages restructure
+- Documentation website canonical copy moved `website/` → `docs/` (Pages branch deployment serves only root or `/docs`); `.nojekyll` added; sitemap/robots absolute Pages URLs; `website/` frozen mirror. No new techniques, no sources. Pending maintainer: enable Pages (`main` + `/docs`).

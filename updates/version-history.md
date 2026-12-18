@@ -4,6 +4,10 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.1.22 — 2026-12-18 — Documentation website moved to docs/ for GitHub Pages
+- **Type:** packaging fix. Pages branch deployment serves only root or `/docs`; site copied to `docs/` (canonical), `website/` frozen mirror, `.nojekyll` added, sitemap/robots on the Pages URL. Markdown guides unchanged. Pages enablement remains a one-time maintainer setting (`main` + `/docs`).
+
+---
 ## v1.1.20 — 2026-12-18
 - Packaging/discoverability/trust release from a full external repository audit: SKILL.md frontmatter, README honesty fixes (claim, badge, footer), Quick Start, full benchmark transparency, docs/ guides, SECURITY.md, validation workflow. No module research changed.
 ---
