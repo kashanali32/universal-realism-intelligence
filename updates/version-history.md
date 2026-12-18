@@ -345,3 +345,6 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ## v1.3.0 — 2026-12-18
 Competitor-adoption upgrade: physical scene audit, independent reviewer workflow, reference-first workflow, three-tier quality gates, example gallery, character identity lock, browser UI audit, model adapters structure, competitor landscape. MINOR bump (new modules) per update-policy §4. Protocols untested standalone; no new benchmark results.
+
+## [1.3.1] — 2026-12-18
+- Independent Validation & Working Examples: scene audit + independent review + quality gates on A/B images, UI browser review (360px nav overflow found), evidence dashboard, run sheets not run pending cost approval. Failures/partials preserved. No new modules, PATCH bump.

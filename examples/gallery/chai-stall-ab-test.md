@@ -16,5 +16,5 @@ Original files preserved in `assets/examples/ab-test/` (two .webp outputs + gene
 
 ## Review
 - Executable QC pre-screen (`tools/qc/`): both arms 2048×1152, normal detail, natural saturation, no technical flags.
-- Human blind scoring: **not yet done**. Single run per arm — no statistical claim is possible.
+- Scene audit, independent (unblinded) review and quality gates completed 2026-12-18: `chai-stall-ab/scene-audit-and-review.md`. B preferred modestly on environment/material/camera/color, worse on sharpness/face visibility. Blind scoring **not yet done**. Single run per arm — no statistical claim is possible. Publication still pending owner approval — not proof.
 - What this does not prove: that URI improves outputs in general. One scene, one run, unblinded. See `benchmarks/multi-model-protocol.md` for the full protocol (multiple runs, blind raters, publish failures).

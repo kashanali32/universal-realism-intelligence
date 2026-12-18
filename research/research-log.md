@@ -367,3 +367,6 @@ Rule for this log: **never claim to have researched something that was not actua
 ## 2026-12-18 — Competitor-adoption upgrade (v1.3.0)
 - External competitor audit (17 projects) mapped against actual repo; genuinely new systems added in original wording, existing coverage not duplicated (evidence policy, QC framework, identity references already present and extended only at gaps).
 - Honesty notes: competitor findings mostly README-level, not implementation-verified; star figures recorded only as reported in the audit; gallery A/B entry pending owner approval, not presented as proof; new protocols untested standalone. Gate 3 + blind review outstanding.
+
+## 2026-12-18 — Independent validation milestone (v1.3.1)
+- No-cost validation on existing assets only. B arm preferred modestly, unblinded, not proof. Reference-first process failure and mobile UI overflow recorded honestly. Multi-model/identity runs prepared, not executed, pending owner cost approval.
