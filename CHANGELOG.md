@@ -4,6 +4,10 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.5.1] — 2026-12-18
+### Research
+- Search Visibility Validation milestone: Google Search Console URL-prefix property for the documentation site verified via HTML tag (owner Google account); sitemap submitted and resubmitted — Search Console reports "Couldn't fetch" with 0 discovered URLs although the sitemap URL itself loads valid XML live, so processing is pending Google fetch and must be rechecked later. Bing Webmaster Tools: signed in with Google, site imported from Search Console successfully, sitemap imported and explicitly submitted successfully — status Processing, 0 errors, 0 warnings, 0 URLs discovered so far. Indexing status unknown/not yet and not claimed. `updates/seo-geo-dashboard.md` updated with this verified status; no fake success claims (indexed = indexed, pending = pending, untested = untested).
+
 ## [1.5.0] — 2026-12-18
 ### Added
 - SEO + GEO parallel track (owner-approved): public fair-comparison page `docs/comparison.html` (evidence-based, README-level distinction, no superiority claim, adopted/converted/avoided from `research/competitor-landscape.md`); `docs/llms.txt` machine-readable project summary with honesty notes; `updates/seo-geo-dashboard.md` separate dashboard with checklist status and monthly monitoring plan.

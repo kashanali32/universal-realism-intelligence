@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.5.1 — 2026-12-18 — Search Visibility Validation
+- **Type:** status/documentation update (PATCH per update policy §4).
+- **Recorded:** Google Search Console property verified via HTML tag; sitemap submitted/resubmitted, status "Couldn't fetch", 0 discovered (sitemap URL loads valid XML live — pending Google fetch, recheck later). Bing Webmaster: site imported from Search Console, sitemap submitted successfully, Processing, 0 errors/warnings, 0 URLs discovered so far. Indexing unknown, not claimed.
+- **Research basis:** owner login + browser verification 2026-12-18; dashboard `updates/seo-geo-dashboard.md` updated.
+
+---
 ## v1.5.0 — 2026-12-18 — SEO + GEO discoverability track
 - **Type:** new public page + site-wide metadata (MINOR per update policy §4).
 - **Added:** fair comparison page, llms.txt, SEO/GEO dashboard, completed structured data (SoftwareApplication/FAQPage/WebPage), Twitter tags, homepage evidence-status card, gallery status on examples page, sitemap 17 URLs.

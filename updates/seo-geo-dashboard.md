@@ -2,7 +2,7 @@
 
 Separate progress dashboard for the discoverability track (owner-approved 2026-12-18, parallel to validation). SEO = discoverable on Google/Bing. GEO = understandable, trustworthy and citable by AI search systems and assistants. **GEO does not mean guaranteed AI recommendation**; the goal is accurate discovery, understanding and trustworthy citations. No keyword stuffing, no fake claims, no artificial mentions.
 
-Last audit: 2026-12-18 (v1.5.0). Site: https://kashanali32.github.io/universal-realism-intelligence/ · Repo: https://github.com/kashanali32/universal-realism-intelligence
+Last audit: 2026-12-18 (v1.5.1, Search Visibility Validation). Site: https://kashanali32.github.io/universal-realism-intelligence/ · Repo: https://github.com/kashanali32/universal-realism-intelligence
 
 ## SEO checklist
 
@@ -19,10 +19,12 @@ Last audit: 2026-12-18 (v1.5.0). Site: https://kashanali32.github.io/universal-r
 | Alt text / heading hierarchy | Done | All images have alt; exactly one H1 per page |
 | Broken internal links | Done | Audit script found none (2026-12-18) |
 | GitHub repo SEO | Done | Description, 12 topics, README, social preview, releases (set via browser earlier) |
-| Google Search Console verification | **Pending — owner login** | Property added, HTML meta tag live in homepage head; Verify click + sitemap submission not yet confirmed. Do not claim verified. |
-| Bing Webmaster verification | **Pending — owner login** | Sign-in card shown to owner; site add/import + verification + sitemap submission await his Google sign-in. Do not claim verified. |
-| Indexing status | **Unknown** | Cannot be known until Search Console/Bing verification completes; no indexing claim made. |
-| Search performance (impressions/clicks/errors) | **Blocked** | Needs verified Search Console / Bing access. |
+| Google Search Console verification | **Verified (2026-12-18)** | URL-prefix property https://kashanali32.github.io/universal-realism-intelligence/ verified via HTML tag under the owner Google account. |
+| Google sitemap processing | **Submitted — pending fetch** | sitemap.xml submitted and resubmitted 2026-12-18; Search Console status "Couldn't fetch", discovered URLs 0. The sitemap URL itself loads valid XML live, so this is pending Google fetch — recheck later. Do not claim processed. |
+| Bing Webmaster verification | **Verified via import (2026-12-18)** | Signed in with Google; site imported from Google Search Console successfully. |
+| Bing sitemap processing | **Submitted — Processing** | Sitemap imported and explicitly submitted successfully 2026-12-18; status Processing, errors 0, warnings 0, URLs discovered 0 so far. |
+| Indexing status | **Unknown / not yet** | Both consoles verified 2026-12-18 but 0 URLs discovered in each so far; indexing not confirmed. Do not claim indexed. Recheck after sitemap processing. |
+| Search performance (impressions/clicks/errors) | **Pending data** | Consoles verified 2026-12-18; no impressions/clicks data yet. Record real numbers only when they appear. |
 
 ## GEO checklist
 
@@ -42,7 +44,7 @@ Last audit: 2026-12-18 (v1.5.0). Site: https://kashanali32.github.io/universal-r
 ## Monthly monitoring plan
 
 Once a month (with the update-policy §5 re-verification):
-1. Search Console + Bing (once verified): impressions, clicks, indexing errors, top queries — record real numbers only.
+1. Search Console + Bing (verified 2026-12-18; first recheck: Google sitemap fetch status, Bing processing/discovered URLs, indexing): impressions, clicks, indexing errors, top queries — record real numbers only.
 2. AI-discovery spot check: ask 2–3 AI search systems "What is Universal Realism Intelligence (URI)?" and record whether the description is accurate, with date.
 3. Re-run the technical audit: canonical/meta uniqueness, structured data presence, broken links, sitemap vs pages.
 4. Update this dashboard with dated results; failures and unknowns stay recorded, not hidden.

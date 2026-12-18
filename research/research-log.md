@@ -381,3 +381,8 @@ Rule for this log: **never claim to have researched something that was not actua
 ## 2026-12-18 — SEO + GEO audit and gap fixes (v1.5.0)
 - Audited actual site (16 pages): canonical/unique meta/OG/TechArticle/alt/H1/internal links/robots/sitemap already present. Gaps fixed only: comparison page, llms.txt, dashboard, SoftwareApplication + FAQPage + WebPage structured data, Twitter tags, evidence-status card, gallery status, nav/sitemap update.
 - Honesty: Search Console Verify + sitemap and Bing verification pending owner login; indexing unknown; GEO goal is accurate citation, not guaranteed recommendation. No new techniques, no generation.
+
+## 2026-12-18 — Search Visibility Validation (v1.5.1)
+- Google Search Console: URL-prefix property verified via HTML tag (owner account); sitemap submitted + resubmitted, status "Couldn't fetch", discovered 0 — sitemap URL itself loads valid XML live, pending Google fetch, recheck later.
+- Bing Webmaster: Google sign-in, site imported from Search Console, sitemap imported + explicitly submitted successfully, status Processing, errors 0, warnings 0, URLs discovered 0 so far.
+- Indexing unknown/not yet; not claimed. No new techniques, no generation.
