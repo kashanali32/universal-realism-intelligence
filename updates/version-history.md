@@ -4,6 +4,8 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.1.20 — 2026-12-18
+- Packaging/discoverability/trust release from a full external repository audit: SKILL.md frontmatter, README honesty fixes (claim, badge, footer), Quick Start, full benchmark transparency, docs/ guides, SECURITY.md, validation workflow. No module research changed.
 ---
 
 ## Entry template (copy for every new version)

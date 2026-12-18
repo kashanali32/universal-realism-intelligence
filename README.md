@@ -5,13 +5,14 @@
 <h1 align="center">Universal Realism Intelligence</h1>
 
 <p align="center">
-  <strong>The #1 open-source realism skill for AI agents.</strong><br>
+  <strong>An open-source realism skill for AI agents — updated daily.<br>
+  <em>Photorealistic AI images, realistic AI videos and authentic digital experiences, without the AI look.</em></strong><br>
   URI gives any AI model real-world visual intelligence — photorealism, natural human behaviour,<br>
   authentic environments, realistic motion and anti-AI-slop principles — as one loadable skill.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/URI-v1.1.1-00C2A8?style=flat-square" alt="URI v1.1.1">
+  <img src="https://img.shields.io/badge/URI-v1.1.20-00C2A8?style=flat-square" alt="URI v1.1.20">
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
   <img src="https://img.shields.io/badge/modules-28-00C2A8?style=flat-square" alt="28 modules">
@@ -24,6 +25,19 @@
   &nbsp;·&nbsp; <a href="SKILL.md"><strong>Read the Skill →</strong></a>
   &nbsp;·&nbsp; <a href="examples/"><strong>See Examples →</strong></a>
 </p>
+
+> **In simple words:** AI photos and videos often look fake — wrong fingers,
+> waxy skin, light from nowhere. URI is a free "teacher book" you give to your
+> AI so it learns how the real world actually looks, moves and lights. It is
+> updated every day with new tools and techniques.
+
+## Quick Start
+
+1. **Clone or download this repo:** `git clone https://github.com/kashanali32/universal-realism-intelligence.git`
+2. **Give your agent [`SKILL.md`](SKILL.md)** — it loads `core/` first, runs the 10-question Realism Decision Engine, then loads only the modules your task needs.
+3. **Ask for your output** (image prompt, video shot list, website, slides…). URI scores it 0–100 and fixes what fails before delivery.
+
+Per-environment installation (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, generic agents): [`docs/installation.md`](docs/installation.md).
 
 ---
 
@@ -116,12 +130,29 @@ URI is model-agnostic: text models, image generators (Midjourney, FLUX, SDXL…)
 
 URI is tested against plain prompting on the same brief, same model, same settings — and losses are published, not hidden ([full scorecards](benchmark-runs/)).
 
-| Benchmark | Baseline (no URI) | URI v1.0 | URI v1.1 |
-|---|---|---|---|
-| Documentary selfie vlog (video, 12 dimensions) | 79.9 | 74.9 — **lost**: prompt overload broke the camera relationship | **83.3 — won**: camera authenticity 45 → 90 with the Q0 Camera-Relationship Lock and prompt discipline |
-| Fisherman portrait at dawn (image, 12 dimensions) | 80.9 | **87.7 — won** | — |
+Every completed trial is listed below — wins, losses and ties with equal prominence. Single-rater, non-blind scoring; replication (Gate 3) and blind review are still outstanding, so **no general superiority claim is made yet**.
+
+| Trial | Brief | Baseline (no URI) | URI | Result |
+|---|---|---|---|---|
+| Run 001 · Trial 1 | Documentary selfie vlog (video, 12 dimensions) | 79.9 | v1.0: 74.9 | **URI lost** — prompt overload broke the camera relationship |
+| Run 001 · Trial 2 | Same vlog brief | 79.9 | v1.1: 83.3 | **URI won** — camera authenticity 45 → 90 (Q0 Camera-Relationship Lock + prompt discipline) |
+| Run 001 · Trial 3 | Same vlog brief, fresh baseline | 80.7 | v1.1.1: 80.4 | **Tie** (within noise) — led to the drop-or-anchor and settled-tail corrections |
+| Run 002 · Image | Fisherman portrait at dawn (image, 12 dimensions) | 80.9 | v1.0: 87.7 | **URI won** |
+
+Scorecards: [`benchmark-runs/`](benchmark-runs/) · Protocol and open gates: [`research/validation.md`](research/validation.md) · Summary page: [`docs/benchmarks.md`](docs/benchmarks.md). The generated media outputs are archived locally and not yet published in-repo; prompts and scorecards are published.
 
 v1.1 exists *because* v1.0 lost a benchmark: the failure was diagnosed (requirement overload, no priority), fixed with a new core module, and re-tested. Replication trials and blind review are tracked openly in [`research/validation.md`](research/validation.md).
+
+## See the difference
+
+Same brief, same model, same settings — plain prompting vs URI (Benchmark Run 001, documentary selfie vlog; full scorecards in [`benchmark-runs/run-001/SCORECARD.md`](benchmark-runs/run-001/SCORECARD.md)):
+
+| Plain prompting (baseline) | With URI |
+|---|---|
+| Score **79.9 / 100** — camera relationship read as staged; skin and light too clean | Score **83.3 / 100** (v1.1) — camera authenticity 45 → 90 after the Q0 Camera-Relationship Lock |
+| Trial 1: URI v1.0 scored **74.9 — it lost** (prompt overload) | Trial 3: URI v1.1.1 scored **80.4 vs a fresh baseline 80.7 — a tie** |
+
+Honest note: the generated video outputs and frame stills from these runs are kept with the local benchmark archive and are **not yet published in this repository** (large binary files); the prompts and scorecards are. A published before/after image set is planned — it will use real generated outputs, never mock-ups.
 
 ---
 
@@ -149,6 +180,10 @@ v1.1 exists *because* v1.0 lost a benchmark: the failure was diagnosed (requirem
 
 ---
 
+## Guides
+
+Focused pages, one question each: [What is URI?](docs/what-is-uri.md) · [How URI works](docs/how-uri-works.md) · [URI vs traditional prompting](docs/uri-vs-prompting.md) · [AI image realism](docs/ai-image-realism.md) · [AI video realism](docs/ai-video-realism.md) · [Human realism](docs/human-realism.md) · [Website & UI realism](docs/website-design-realism.md) · [Benchmarks](docs/benchmarks.md) · [Installation](docs/installation.md)
+
 ## Repository structure
 
 ```
@@ -164,6 +199,7 @@ examples/                 Worked prompt, brief and evaluation examples
 research/                 References · Research Log · Validation (benchmark protocol)
 updates/                  Update Policy · Version History
 assets/                   Brand assets — logo & social preview
+docs/                     Focused guides (one question per page)
 ```
 
 ---
@@ -191,7 +227,7 @@ Current: see [`VERSION`](VERSION) · History: [`updates/version-history.md`](upd
 
 <p align="center">
   <strong>URI — Universal Realism Intelligence</strong><br>
-  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.0.0<br>
+  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.1.20<br>
   <em>Realism is not resolution. Realism is cause and effect.</em><br><br>
   <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ If URI helps your work, star the repo — it helps every creator find it.</strong></a>
 </p>

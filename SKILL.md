@@ -1,3 +1,19 @@
+---
+name: universal-realism-intelligence
+description: >
+  Improve AI-generated images, videos, websites, UI, animations, slides and
+  designs using real-world visual, physical, human-behaviour and
+  cinematography principles. Use when creating, evaluating or improving
+  realistic AI-generated visual content, writing production prompts for
+  image/video generators, or fixing generic AI-looking results ("AI slop"):
+  waxy skin, wrong hands, dead eyes, morphing video, sourceless light.
+license: MIT
+metadata:
+  author: Kashan Ali
+  version: "1.1.20"
+  homepage: https://github.com/kashanali32/universal-realism-intelligence
+---
+
 # Universal Realism Intelligence (URI) — SKILL
 
 **Purpose:** Teach any compatible AI agent or model to produce, plan, describe, design and evaluate outputs that follow authentic real-world visual and behavioural principles — eliminating generic AI aesthetics ("AI slop"), artificial visuals, repetitive compositions, unrealistic environments, unnatural human movement, synthetic textures and recognisable AI-generated patterns.

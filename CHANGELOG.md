@@ -2,6 +2,15 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.20] — 2026-12-18
+
+### Changed (packaging, discoverability, trust — full external audit implementation)
+- `SKILL.md`: standard Agent Skills YAML frontmatter added (`name`, `description`, `license`, `metadata`).
+- README: unsupported "#1" claim replaced with honest positioning ("updated daily"); stale v1.1.1 badge and v1.0.0 footer synced to v1.1.20; simple-words intro and Quick Start added near the top; "See the difference" section with real benchmark scores; benchmark table now shows every trial (loss, win, tie) with equal prominence; Guides section linking new docs.
+- New `docs/` pages: what-is-uri, how-uri-works, uri-vs-prompting, ai-image-realism, ai-video-realism, human-realism, website-design-realism, benchmarks, installation (per-environment install, untested paths marked honestly).
+- New `SECURITY.md`; new read-only validation workflow `.github/workflows/validate.yml` (frontmatter, version consistency, internal links).
+- No research content deleted; corrections recorded here per update policy.
+
 ## [1.1.19] — 2026-12-18
 
 ### Added
