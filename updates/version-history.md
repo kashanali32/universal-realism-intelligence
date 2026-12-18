@@ -4,6 +4,25 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.4.0 — 2026-12-18 — Validation framework expansion (Phase 2 central)
+- **Type:** substantially expanded module (MINOR per update policy §4).
+- **Added:** falsifiable hypotheses incl. null, 15-task distinct-challenge matrix, separate image/video protocols, blind-review form, reproducibility metadata, failed-run documentation, publication policy in `research/validation.md`; adapter supported/approximated/unsupported field boundaries; specification boundaries §5.
+- **Corrected (with source):** docs changelog mislabelled v1.3.1 entry and missing entries; this file's missing v1.3.0–v1.3.2 entries (below).
+- **Research basis:** owner-approved credibility-first roadmap 2026-12-18; no new results claimed.
+
+---
+## v1.3.2 — 2026-12-18 — Website UI fix
+- **Type:** corrections (PATCH). Responsive breakpoints after UI review found 360px nav overflow; retested 360/768/1024/1440, no horizontal overflow.
+
+---
+## v1.3.1 — 2026-12-18 — Independent validation milestone
+- **Type:** validation (PATCH). Scene audit/independent review/gates on A/B images (unblinded, not proof), UI browser review, evidence dashboard, run sheets NOT RUN pending cost approval.
+
+---
+## v1.3.0 — 2026-12-18 — Competitor-adoption upgrade
+- **Type:** new modules (MINOR). Physical scene audit, independent reviewer, reference-first workflow, three-tier gates, example gallery, identity lock, browser UI audit, adapters, competitor landscape. Modules 28 → 31.
+
+---
 ## v1.2.0 — 2026-12-18 — Cross-domain realism framework: specification, evidence, executable QC
 - **Type:** new modules (MINOR per update policy §4).
 - **Added:** core/realism-specification.md, research/evidence-policy.md (+11 evidence tags), tools/qc/ executable QC + template + sample output, benchmarks/multi-model-protocol.md.

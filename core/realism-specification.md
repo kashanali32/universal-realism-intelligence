@@ -117,3 +117,13 @@ realism_spec:
 2. Translate to the target medium using §2; keep the spec with the output.
 3. Evaluate against `failure_checks` first, then the 12 QC dimensions.
 4. Record what failed and which spec field caused it — that feedback updates the spec, not just the prompt.
+
+## 5. Boundaries of the specification (read before calling it "universal")
+
+The Specification is a shared **intent** format, not a universal control surface. Its boundaries:
+
+- **No target supports every field.** Image prompts bias lens/Kelvin values rather than set them; video models may ignore temporal rules; Blender needs explicit scene construction for behaviour fields; UI tokens cannot express capture fields except through imagery. Each adapter (`adapters/`) must classify every field group as `supported`, `approximated` or `unsupported` for its model, with what is lost — that table, not this schema, defines what actually transfers.
+- **A JSON serialisation (`realism-brief.json`) changes nothing about support.** Writing the spec as JSON makes it machine-readable and diffable; it does not make unsupported fields supported, and a generator that accepts JSON input may still ignore most of it. The JSON form is a transport format for the same intent, with the same per-model boundaries.
+- **Fields are causes, not guarantees.** `lens_mm: 35` records intent; whether the output behaves like a 35mm capture is an empirical question answered by validation (`research/validation.md`), not by the presence of the field.
+- **Omission is information.** A field group left out (e.g. no `human` block) means "not applicable / not specified", never "model default is fine". Adapters and run records must not silently fill omitted fields with defaults and present them as spec compliance.
+- **Version the spec with the run.** Benchmark records (§8 of `research/validation.md`) preserve the exact spec/prompt used; a spec edited after generation is a new spec, not a correction of the record.

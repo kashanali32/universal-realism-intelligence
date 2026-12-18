@@ -2,7 +2,7 @@
 
 Milestone rule: evidence-count over feature-count. Failed and partial tests are preserved with the same prominence as passes. A test counts only when its report is in the repo.
 
-**Last updated:** 2026-12-18 · **URI version:** 1.3.2
+**Last updated:** 2026-12-18 · **URI version:** 1.4.0
 
 ## Summary
 

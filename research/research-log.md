@@ -373,3 +373,7 @@ Rule for this log: **never claim to have researched something that was not actua
 
 ## 2026-12-18 — Website UI fix (v1.3.2)
 - Responsive breakpoints added after UI review found 360px nav overflow; retested headless Chrome 360/768/1024/1440, no horizontal overflow, table internal scroll verified. No new sources/techniques.
+
+## 2026-12-18 — Validation framework expansion (v1.4.0)
+- Owner-approved credibility-first roadmap: Phase 1 hygiene first, Phase 2 validation central. Hygiene scan: version refs consistent at 1.3.2; no unsupported superiority/guarantee claims found in README/SKILL.md/website; fixed mislabelled docs-changelog v1.3.1 entry + missing entries, and missing version-history v1.3.0–v1.3.2 entries.
+- `research/validation.md` expanded: falsifiable hypotheses (incl. null), 15-task distinct-challenge matrix, separate image/video protocols (never merged), blind-review form, reproducibility metadata, failed-run documentation, publication policy. Adapter field boundaries (supported/approximated/unsupported) and specification boundaries added. No generation, no results claimed; expensive runs still pending owner cost approval.

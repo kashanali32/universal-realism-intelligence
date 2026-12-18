@@ -4,6 +4,16 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.4.0] — 2026-12-18
+### Added
+- Validation framework expansion (`research/validation.md`, substantially rewritten): benchmark objectives and falsifiable hypotheses including the null (H0) and overload/medium/model-dependence hypotheses; new 15-task benchmark matrix covering distinct realism challenges (face, hands, full-body movement, food, product, interior, street, animal, vehicle, UI, document/text, night, rain/wet, crowd, video identity) superseding the earlier overlapping task list (prior runs preserved, not re-labelled); with-URI/without-URI comparison rules (same brief/settings, no cherry-picking, prompt-length honesty); separate image and video protocols with a never-merge-scores rule; anchored scoring rubric with Floor/Reflex/Finish mapping; copy-paste blind-review form; model/run reproducibility metadata (exact version, seed, settings, date, verbatim prompts); separate empty image/video results tables; failed-run documentation; limitations and publication policy (wins, losses, ties and inconclusive all published; benchmark designed to expose weaknesses, not prove success).
+- Adapter field boundaries: `adapters/TEMPLATE.md` + `adapters/README.md` now require every Realism Specification field group classified supported / approximated / unsupported per model, with translation losses stated.
+- Specification boundaries section in `core/realism-specification.md` §5: no target supports every field; `realism-brief.json` is a transport format, not added support; omission is information.
+### Fixed
+- Phase 1 hygiene: `docs/changelog.html` v1.3.1 entry carried the v1.1.23 description (mislabelled) and v1.3.0/v1.2.0/v1.1.23 entries were missing — corrected and completed. `updates/version-history.md` was missing v1.3.0–v1.3.2 entries — added. Version references verified consistent at 1.3.2 before bump; unsupported-claim scan of README/SKILL.md/website found no superiority/guarantee claims to fix.
+### Research
+- No new generation, no new benchmark results; results tables remain honestly empty. Multi-model and character-identity runs still NOT RUN pending owner cost approval. Gate 3 + blind review outstanding.
+
 ## [1.3.2] — 2026-12-18
 ### Fixed
 - Website UI issues from the 2026-12-18 validation review (`examples/gallery/ui-review-2026-12-18.md`): responsive breakpoints added to `docs/style.css` and the `website/style.css` mirror — nav wraps gracefully at small widths (480px), tables scroll horizontally under 640px, images capped at `max-width:100%`, smaller H1/padding on mobile. Retested with headless Chrome screenshots at 360/768/1024/1440: no horizontal overflow at any width (360px nav wraps to two rows, max link right edge 333px; benchmarks table scrolls internally). Logo same-origin copy and contrast measurement remain open, honestly noted in the review.
