@@ -1,7 +1,25 @@
+# Universal Realism Intelligence — crawler policy (see updates/crawler-policy.md in the repo)
+# Search and AI-search retrieval crawlers are explicitly allowed.
+# Training crawlers are also allowed: URI is MIT-licensed open source and wants
+# accurate representation in AI systems. Allowing a crawler does not guarantee
+# indexing, citation or recommendation by any search or AI system.
+
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+User-agent: Bingbot
 User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://kashanali32.github.io/universal-realism-intelligence/sitemap.xml

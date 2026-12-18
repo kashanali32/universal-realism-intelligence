@@ -4,6 +4,14 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.0] — 2026-12-18
+### Added
+- Ultimate SEO + AEO + GEO audit (`updates/seo-aeo-geo-audit.md`): already-correct / partial / missing / incorrect / unverified separation with page-by-page metadata table; BreadcrumbList schema on all 16 inner pages; 5 grounded FAQ answers added (guarantee, model-agnostic, prompt-library difference, install, limitations — 12 total, FAQPage schema regenerated from visible content); keyword/topic coverage map (`research/keyword-topic-map.md`, intent coverage only, no fabricated volume); AI crawler policy (`updates/crawler-policy.md`) with explicit robots.txt groups for search, AI-search, user-fetch and training crawlers (training allowed as an open-source decision; no indexing/citation guarantee claimed); repeatable validator `tools/qc/seo_check.py` (sitemap/canonical/title/description/schema/links) — run 2026-12-18: 17 pages, 17 sitemap URLs, PASS.
+### Fixed
+- Entity inconsistency: modules.html said "28 modules" while README/site say 31 — corrected in meta/OG/Twitter/schema. llms.txt gained current-version + limitations block. Image width/height added (CLS); primary-button contrast fixed (#00a88f → #00705e, ~2.9:1 → ~5.9:1); focus-visible and prefers-reduced-motion rules added.
+### Research
+- Audit first: crawlability, canonicals, unique metadata, schema, direct-answer guides and llms.txt were already correct and preserved. AI visibility baseline recorded as protocol, NOT RUN. Google sitemap "Couldn't fetch" and Bing Processing remain unconfirmed; indexing unknown and not claimed.
+
 ## [1.5.1] — 2026-12-18
 ### Research
 - Search Visibility Validation milestone: Google Search Console URL-prefix property for the documentation site verified via HTML tag (owner Google account); sitemap submitted and resubmitted — Search Console reports "Couldn't fetch" with 0 discovered URLs although the sitemap URL itself loads valid XML live, so processing is pending Google fetch and must be rechecked later. Bing Webmaster Tools: signed in with Google, site imported from Search Console successfully, sitemap imported and explicitly submitted successfully — status Processing, 0 errors, 0 warnings, 0 URLs discovered so far. Indexing status unknown/not yet and not claimed. `updates/seo-geo-dashboard.md` updated with this verified status; no fake success claims (indexed = indexed, pending = pending, untested = untested).

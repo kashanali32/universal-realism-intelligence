@@ -2,13 +2,13 @@
 
 Separate progress dashboard for the discoverability track (owner-approved 2026-12-18, parallel to validation). SEO = discoverable on Google/Bing. GEO = understandable, trustworthy and citable by AI search systems and assistants. **GEO does not mean guaranteed AI recommendation**; the goal is accurate discovery, understanding and trustworthy citations. No keyword stuffing, no fake claims, no artificial mentions.
 
-Last audit: 2026-12-18 (v1.5.1, Search Visibility Validation). Site: https://kashanali32.github.io/universal-realism-intelligence/ · Repo: https://github.com/kashanali32/universal-realism-intelligence
+Last audit: 2026-12-18 (v1.6.0, Ultimate SEO + AEO + GEO audit — see updates/seo-aeo-geo-audit.md). Site: https://kashanali32.github.io/universal-realism-intelligence/ · Repo: https://github.com/kashanali32/universal-realism-intelligence
 
 ## SEO checklist
 
 | Item | Status | Evidence / note |
 |---|---|---|
-| robots.txt | Done | Allow all + explicit OAI-SearchBot allow; sitemap line present |
+| robots.txt | Done (v1.6.0) | Explicit groups: search + AI-search + user-fetch + training crawlers allowed per updates/crawler-policy.md; sitemap line present |
 | Sitemap completeness | Done | 17 URLs incl. comparison.html; lastmod 2026-12-18 |
 | Canonical URLs | Done | All 17 pages, verified in audit script |
 | Unique titles / meta descriptions | Done | No duplicates across 17 pages |
@@ -38,7 +38,7 @@ Last audit: 2026-12-18 (v1.5.1, Search Visibility Validation). Site: https://kas
 | Author / ownership transparency | Done | about.html (Kashan Ali, maintenance process, honesty policy) |
 | Machine-readable summary | Done (v1.5.0) | llms.txt at site root with key pages, guides, source-of-truth links |
 | Tested vs untested distinction | Done | Evidence-status card on homepage (v1.5.0); evidence policy; benchmarks publish loss + tie |
-| AI discovery check | **Pending** | Periodically ask AI search systems to describe URI and record accuracy; first check not yet run — do not claim discoverability. |
+| AI discovery check | **NOT RUN (baseline protocol recorded)** | Queries: "What is Universal Realism Intelligence?", "Which open-source AI skills focus on realism?", "How can an AI agent improve visual realism?", "What tools help AI video character consistency?", "How can AI-generated visuals be audited for realism?", "Which realism skills are model-agnostic?" Record system, date, exact response, citations, URI mentioned?, described accurately?, source = official site? No results yet — do not claim discoverability. |
 | External mentions / independent references | **Pending** | Distribution after indexing verified; no fake mentions, no same-text spam |
 
 ## Monthly monitoring plan
