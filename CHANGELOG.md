@@ -4,6 +4,12 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.3] — 2026-12-18
+
+### Added
+- Directory listings tracker (`updates/directory-listings.md`): submission routes researched for skills.sh, agentskill.sh, SkillMD, LobeHub, Skillget, MCPInstall, TypingMind, Spiral (skipped, paid), awesome-claude-skills lists. skills.sh listing triggered via verified `npx skills add` install; other submissions pending browser steps, honestly marked.
+
+
 ## [1.6.2] — 2026-12-18
 
 ### Added
