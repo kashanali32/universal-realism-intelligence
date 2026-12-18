@@ -22,6 +22,18 @@ Versions are preserved, never rewritten. New entries are appended at the top.
 
 ---
 
+## v1.1.19 — 2026-12-18 — Eleven Lipsync; Hy Image 3.5 GA; PixVerse-Omni paper; Seedance 2.6 Dreamina opening
+
+- **Type:** technique additions (one new model row, two launch technique sections, two refinements)
+- **Added:** Eleven Lipsync §13 (speech-and-lipsync); Hy Image 3.5 row + §14 (image-generation); PixVerse-Omni §23 + V-Pitfalls QC checklist (video-generation); references §29.
+- **Refined:** PixVerse V7 §7 row (Omni paper: 90 s not online, 30+5+5 paper cap); Seedance 2.6 §7 row (Dreamina open Dec 18, credit rates pending).
+- **Corrected (with source):** Seedance 2.6 Flash 15 s 1080p ≈$5.98 (v1.1.18, Dec 17 list read) → **≈$2.92** on BytePlus list read Dec 18 (Fastlane updated Dec 18) — launch-week list prices move between reads; date every briefed price.
+- **Conflicts documented:** paper ceiling (90 s) vs product ceiling (60 s) resolved in favour of the surface; vendor composite (+30%) vs dimension table (I2I realism −1.55%) resolved in favour of the worst relevant dimension.
+- **Research basis:** research-log entry 2026-12-18; references §29.
+- **Re-verification:** Seedance 2.6 watch item re-checked (Dreamina open, API/CapCut still closed — re-check credit rates + API); Eleven Lipsync price unpublished — re-check docs.
+
+---
+
 ## v1.1.18 — 2026-12-17 — Muse Video 2 + Muse Image 2; Seedance 2.6 specs land
 
 - **Type:** technique additions (two new model rows + one spec refinement)

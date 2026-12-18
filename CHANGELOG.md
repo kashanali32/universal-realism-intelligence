@@ -2,6 +2,20 @@
 
 All meaningful changes to Universal Realism Intelligence are recorded here. Format follows Keep a Changelog; versions follow the policy in `updates/update-policy.md`.
 
+## [1.1.19] — 2026-12-18
+
+### Added
+- **Eleven Lipsync techniques** (speech-and-lipsync §13): ElevenLabs' first lip-sync model (Dec 17, 2026) — source video + replacement audio, **only active speakers' mouth/lower face re-rendered, listeners untouched**; ElevenAPI/ElevenCreative/hosted MCP, pairs Dubbing v2.5 (90+ languages); 60 min ≤1080p / 15 min ≤4K, 2 concurrent jobs, failed jobs free, **no per-minute price published**. Techniques: watch the listener first; **script to the original line clock** (mouth redrawn, timing not); hardest-shot-first test; budget the known half only.
+- **Hy Image 3.5 model row + §14 techniques** (image-generation §7/§14): Tencent Hunyuan GA Dec 17, 2026 — native **transparent alpha output + cutouts**, **image sets ≤60/task**, visual pointing (box/brush/arrow), ≤5 references, max 2K; **¥0.20/$0.032 per 2K** output-only, transparent +50%. Vendor blind test +30% composite but **image-to-image realism −1.55%** — brief from the worst relevant dimension, not the composite; alpha edge test over light + dark; QC sets as sets.
+- **PixVerse-Omni paper** (video-generation §7 refinement + §23): V7's underlying model (arXiv:2612.25958) claims native **90 s at 2K** but states **90 s is not yet available online** — brief to the product's 60 s; paper reference cap 30+5+5 vs product claim 50+5+5 (trust your surface); **V-Pitfalls 15-category physics checklist** adopted as a pre-ship QC sweep; dialogue/lip-sync trails the category leader despite #1 overall Elo.
+
+### Changed
+- **Seedance 2.6 availability + Flash price** (video-generation §7 refinement + §23): **Dreamina opened Dec 18** (login-gated, credit rates pending, 4K listed users); CapCut/BytePlus API still "coming soon". **Flash repriced on BytePlus list read Dec 18: 15 s 1080p ≈$2.92** (supersedes v1.1.18's ≈$5.98 calculated from the Dec 17 list); flagship ≈$9.04 unchanged.
+
+### Notes
+- ElevenLabs/Tencent vendor pages read via citing reports (DEV Community, Jiazhuang AI), not fetched directly — flagged in-module. PixVerse-Omni benchmarks are vendor-reported.
+- Trial 4 (v1.1.2 fixes) and blind review still outstanding.
+
 ## [1.1.18] — 2026-12-17
 
 ### Added
