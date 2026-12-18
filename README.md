@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/URI-v1.6.1-00C2A8?style=flat-square" alt="URI v1.6.1">
+  <img src="https://img.shields.io/badge/URI-v1.6.2-00C2A8?style=flat-square" alt="URI v1.6.2">
   <img src="https://img.shields.io/badge/license-MIT-00C2A8?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/type-AI%20Agent%20Skill-00C2A8?style=flat-square" alt="AI Agent Skill">
   <img src="https://img.shields.io/badge/modules-31-00C2A8?style=flat-square" alt="31 modules">
@@ -38,6 +38,8 @@
 1. **Clone or download this repo:** `git clone https://github.com/kashanali32/universal-realism-intelligence.git`
 2. **Give your agent [`SKILL.md`](SKILL.md)** — it loads `core/` first, runs the 10-question Realism Decision Engine, then loads only the modules your task needs.
 3. **Ask for your output** (image prompt, video shot list, website, slides…). URI scores it 0–100 and fixes what fails before delivery.
+
+Skills CLI route (untested, pending confirmation): `npx skills add kashanali32/universal-realism-intelligence`.
 
 Per-environment installation: [`docs/installation.md`](docs/installation.md).
 
@@ -244,7 +246,7 @@ Current: see [`VERSION`](VERSION) · History: [`updates/version-history.md`](upd
 
 <p align="center">
   <strong>URI — Universal Realism Intelligence</strong><br>
-  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.6.1<br>
+  Created by <a href="https://github.com/kashanali32">Kashan Ali</a> · MIT License · v1.6.2<br>
   <em>Realism is not resolution. Realism is cause and effect.</em><br><br>
   <a href="https://github.com/kashanali32/universal-realism-intelligence/stargazers"><strong>⭐ If URI helps your work, star the repo — it helps every creator find it.</strong></a>
 </p>

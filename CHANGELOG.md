@@ -4,6 +4,13 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.2] — 2026-12-18
+
+### Added
+- Keyword search audit (`updates/keyword-search-audit-2026-12-18.md`): 12 target queries checked; URI not yet in top results; directory/exact-match ranking factors documented with adopt/avoid and rank-up plan.
+- FAQ answers for character consistency, anti-AI-slop scope, visual quality control and open-source realism skills; exact-phrase sections on comparison and AI video guide.
+- Skills CLI install route listed as untested pending confirmation.
+
 ## [1.6.1] — 2026-12-18
 ### Added
 - Master-prompt sections 12/17/18/21/24-27 coverage: evidence status definitions in `research/evidence-policy.md` (Implemented/Tested/Partially Tested/Independently Reviewed/Replicated/Untested/Planned/Blocked/Inconclusive; creator testing is not independent validation); off-page/directory opportunities list `research/off-page-opportunities.md` (nothing submitted, sequencing after indexing verified); indexing-validation table + weekly/monthly/quarterly monitoring cadence + status vocabulary in the SEO/GEO dashboard; `tools/qc/seo_check.py` extended with llms.txt, version-consistency and unintended-noindex checks (PASS re-run); performance measurements recorded in the audit (no Lighthouse score claimed; oversized logo queued honestly).

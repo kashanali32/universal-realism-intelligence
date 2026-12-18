@@ -28,3 +28,8 @@ Honest status: a platform is marked **Tested** only after the maintainer has run
 
 ---
 [URI home](../README.md) · [Skill entry point](../SKILL.md)
+
+
+## Skills CLI
+
+`npx skills add kashanali32/universal-realism-intelligence` — listed for convenience, **untested** until confirmed on a clean machine; the verified route remains clone-and-load.

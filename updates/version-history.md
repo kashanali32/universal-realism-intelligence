@@ -390,3 +390,4 @@ Competitor-adoption upgrade: physical scene audit, independent reviewer workflow
 
 ## [1.3.2] — 2026-12-18
 - Website UI fix from validation review: responsive breakpoints (nav wrap, table scroll, image max-width) in docs/style.css + website mirror; headless-Chrome retest 360/768/1024/1440, no horizontal overflow. PATCH bump. Logo same-origin copy + contrast measurement still open.
+- 1.6.2 (2026-12-18): keyword search audit, FAQ/heading gaps, skills CLI route (untested).

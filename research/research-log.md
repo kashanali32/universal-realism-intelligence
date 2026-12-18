@@ -394,3 +394,7 @@ Crawler documentation checked (OpenAI, Anthropic, Perplexity, Google, Microsoft)
 - Google Search Console: URL-prefix property verified via HTML tag (owner account); sitemap submitted + resubmitted, status "Couldn't fetch", discovered 0 — sitemap URL itself loads valid XML live, pending Google fetch, recheck later.
 - Bing Webmaster: Google sign-in, site imported from Search Console, sitemap imported + explicitly submitted successfully, status Processing, errors 0, warnings 0, URLs discovered 0 so far.
 - Indexing unknown/not yet; not claimed. No new techniques, no generation.
+
+## 2026-12-18 — CI version-sync fix (v1.6.1, no bump)
+- SKILL.md frontmatter metadata version synced 1.6.0 -> 1.6.1 to match VERSION/README badge/CHANGELOG; local workflow checks (frontmatter, version consistency, internal links, seo_check.py) pass.
+- 2026-12-18: keyword search audit (12 queries, URI absent from top results); gaps implemented in v1.6.2. See updates/keyword-search-audit-2026-12-18.md.
