@@ -1,0 +1,41 @@
+name: Validate skill
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check SKILL.md frontmatter
+        run: |
+          head -1 SKILL.md | grep -qx -- '---'
+          grep -q '^name: universal-realism-intelligence' SKILL.md
+          grep -q '^description:' SKILL.md
+          grep -q '^license: MIT' SKILL.md
+      - name: Check version consistency
+        run: |
+          V=$(cat VERSION)
+          grep -q "version: \"$V\"" SKILL.md
+          grep -q "URI-v$V" README.md
+          grep -q "v$V" README.md
+          grep -q "\[$V\]" CHANGELOG.md
+      - name: Check internal Markdown links
+        run: |
+          python3 - <<'EOF'
+          import os, re, sys
+          bad=[]
+          for root,dirs,files in os.walk('.'):
+              if '.git' in root: continue
+              for f in files:
+                  if not f.endswith('.md'): continue
+                  p=os.path.join(root,f); t=open(p,encoding='utf-8',errors='ignore').read()
+                  for m in re.finditer(r'\]\(([^)#\s]+)(?:#[^)]*)?\)',t):
+                      u=m.group(1)
+                      if u.startswith(('http://','https://','mailto:')): continue
+                      target=os.path.normpath(os.path.join(root,u))
+                      if not os.path.exists(target): bad.append(f"{p} -> {u}")
+          print('\n'.join(bad) if bad else 'all internal links OK')
+          sys.exit(1 if bad else 0)
+          EOF
