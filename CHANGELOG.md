@@ -4,6 +4,12 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.3.2] — 2026-12-18
+### Fixed
+- Website UI issues from the 2026-12-18 validation review (`examples/gallery/ui-review-2026-12-18.md`): responsive breakpoints added to `docs/style.css` and the `website/style.css` mirror — nav wraps gracefully at small widths (480px), tables scroll horizontally under 640px, images capped at `max-width:100%`, smaller H1/padding on mobile. Retested with headless Chrome screenshots at 360/768/1024/1440: no horizontal overflow at any width (360px nav wraps to two rows, max link right edge 333px; benchmarks table scrolls internally). Logo same-origin copy and contrast measurement remain open, honestly noted in the review.
+### Research
+- Fix-from-failure loop closed for the UI finding; evidence dashboard updated (improvements from failures now includes the applied UI fix). No new techniques, no generation.
+
 ## [1.3.1] — 2026-12-18
 ### Added
 - Independent Validation & Working Examples milestone: physical scene audit, independent reviewer scoring and Floor/Reflex/Finish gates applied to the chai-stall A/B images (`examples/gallery/chai-stall-ab/scene-audit-and-review.md`); UI browser review of docs site at 360/768/1024/1440 (`examples/gallery/ui-review-2026-12-18.md`); evidence dashboard (`benchmarks/evidence-dashboard.md`); character-identity and multi-model run sheets, NOT RUN pending owner cost approval (`benchmarks/run-sheets.md`).

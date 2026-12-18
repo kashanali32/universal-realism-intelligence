@@ -11,3 +11,27 @@ table{border-collapse:collapse;width:100%;background:#fff}th,td{border:1px solid
 code{background:#ece7da;padding:2px 6px;border-radius:6px}pre{background:#0d1512;color:#d7f0e8;padding:16px;border-radius:12px;overflow:auto}
 footer{background:#0d1512;color:#9db8b0;text-align:center;padding:24px;font-size:14px}footer a{color:#bfe8dc}
 a{color:#00705e}
+/* Responsive breakpoints (v1.3.2 UI fix: 360px nav overflow, table squeeze) */
+img{max-width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;align-items:center}
+@media (max-width:768px){
+  main{padding:32px 18px 56px}
+  h1{font-size:34px}
+  .tag{font-size:17px}
+}
+@media (max-width:640px){
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  th,td{white-space:nowrap}
+  pre{overflow-x:auto}
+}
+@media (max-width:480px){
+  header{padding:14px 16px;gap:10px}
+  header .brand{font-size:18px}
+  nav{width:100%;gap:4px 2px}
+  nav a{margin:0 6px 0 0;font-size:14px;padding:4px 2px}
+  main{padding:28px 16px 48px}
+  h1{font-size:30px}
+  .hero img{width:110px}
+  .card{padding:16px 18px}
+  .btn{padding:11px 18px}
+}

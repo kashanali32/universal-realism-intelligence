@@ -348,3 +348,6 @@ Competitor-adoption upgrade: physical scene audit, independent reviewer workflow
 
 ## [1.3.1] — 2026-12-18
 - Independent Validation & Working Examples: scene audit + independent review + quality gates on A/B images, UI browser review (360px nav overflow found), evidence dashboard, run sheets not run pending cost approval. Failures/partials preserved. No new modules, PATCH bump.
+
+## [1.3.2] — 2026-12-18
+- Website UI fix from validation review: responsive breakpoints (nav wrap, table scroll, image max-width) in docs/style.css + website mirror; headless-Chrome retest 360/768/1024/1440, no horizontal overflow. PATCH bump. Logo same-origin copy + contrast measurement still open.

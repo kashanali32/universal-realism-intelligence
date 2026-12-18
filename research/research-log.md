@@ -370,3 +370,6 @@ Rule for this log: **never claim to have researched something that was not actua
 
 ## 2026-12-18 — Independent validation milestone (v1.3.1)
 - No-cost validation on existing assets only. B arm preferred modestly, unblinded, not proof. Reference-first process failure and mobile UI overflow recorded honestly. Multi-model/identity runs prepared, not executed, pending owner cost approval.
+
+## 2026-12-18 — Website UI fix (v1.3.2)
+- Responsive breakpoints added after UI review found 360px nav overflow; retested headless Chrome 360/768/1024/1440, no horizontal overflow, table internal scroll verified. No new sources/techniques.
