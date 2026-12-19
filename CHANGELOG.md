@@ -4,6 +4,14 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.4] — 2026-12-19
+
+### Added
+- Higgsfield Soul 2.0 (showcased Dec 18, 2026) in `creative-domains/image-generation.md` §15: campaign consistency as three separate locks — Soul ID identity (≥20 multi-angle photos, ~3 min, permission-only), 30+ Curated/Personal Moodboards (style), Soul HEX palette transfer (colour); 1.5K/2K, seven aspect ratios; stills → Cinema Studio handoff. Vendor claims, no independent benchmark in release.
+- Xmax X2.2 (launched Dec 19, 2026) in `creative-domains/video-generation.md` §25: real-time edit-reality model (~200 ms live-feed latency, mid-session prompt/reference swaps, 1080p ~$6/hr, Flash 720p ~$3/hr); live-vs-generate routing rule + close-up stress test (logo-under-fold, hair/face detail, gaze transfer). Vendor footage only.
+### Research
+- Sources read in full: Higgsfield corrected PR Newswire release (Dec 18) and Xmax AI PR Newswire release (Dec 19); logged in `research/references.md` §30 and `research/research-log.md`. Seedance 2.6 global-launch coverage skipped as already covered (§23); generic prompt guides skipped as duplicative.
+
 ## [1.6.3] — 2026-12-18
 
 ### Added

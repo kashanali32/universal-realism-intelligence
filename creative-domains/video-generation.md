@@ -489,3 +489,13 @@ EXCLUDE: [only what the model adds unasked: no subtitles, no background music]
 - [ ] Blink/gaze behaviour continuous across cuts (no stare reset)
 - [ ] Motion settles before cut or cut is motivated mid-action
 - [ ] Exposure/white balance locked; no per-shot auto-exposure jumps
+
+## §25 (2026-12-19) — Xmax X2.2: edit reality live instead of generating it — and the close-up stress test
+
+*Added 2026-12-19 (daily update v1.6.4). Source read in full: Xmax AI PR Newswire release, Dec 19, 2026 (via TradingKey). Vendor claims with vendor release footage only — no independent test read this pass.*
+
+Xmax X2.2 (announced Dec 19, 2026) is a **real-time video-editing model, not a clip generator**: it transforms a live camera feed at **~200 ms end-to-end latency** — character/face swap, virtual try-on, background change without green screen, scene restyle, object add/remove, drag-to-move/pose on supported effects — driven by a text prompt or reference image that **can be changed mid-session without reconnecting**. Inputs: webcam, live stream, video file or single image; an asynchronous API handles recorded files. Tiers: **X2.2 up to 1080p at ~$6/hour; X2.2-Flash up to 720p at ~$3/hour**; new accounts get 600 free credits (~10 min of X2.2 or ~20 min of Flash); WebRTC SDKs for Web/iOS/Android/HarmonyOS/Flutter/React Native/macOS/Windows/Unity; available at platform.xmax.ai.
+
+**Routing rule (the technique):** when the shot must stay live or interactive — livestream character, virtual try-on on a moving person, video-call face swap — route to an edit-reality model and keep the real camera's motion, lighting and timing as the realism base; reserve prompt-to-clip generators for shots that do not exist yet. This is the input-strength hierarchy (§10) taken one step further: live real footage > recorded footage > still > text.
+
+**Close-up stress test (QC, from the vendor's own named failure modes):** before putting any real-time edit in front of viewers/shoppers, run three checks at close range — (1) **logo-under-fold:** printed lettering/logo on swapped clothing stays legible while arms raise and fabric folds; (2) **hair/face detail:** swapped character keeps fine hair and facial detail in close-up, not a smoothed mask; (3) **gaze transfer:** head held still, eyes glance sideways — the same glance must appear on the swapped character, and lips must stay matched to speech. X2.2's release claims exactly these three (clean logos, sharper hair/faces, tighter lip-sync + eye contact, full outfit — hat + top + bottom — swapped in one go); verify them on your own feed with the free credits before paying per-hour rates, because per-hour billing punishes idle sessions the way per-second billing punishes long clips.

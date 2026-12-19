@@ -4,6 +4,18 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.4 — 2026-12-19 — Daily update: Soul 2.0 three-lock stack; Xmax X2.2 edit-reality
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** Higgsfield Soul 2.0 §15 (image-generation) — Soul ID / Moodboards / Soul HEX as three separate consistency locks, stills → Cinema Studio handoff; Xmax X2.2 §25 (video-generation) — real-time edit-reality routing rule + close-up stress test. References §30; research-log 2026-12-19.
+- **Research basis:** Higgsfield PR Newswire release Dec 18, 2026 and Xmax AI PR Newswire release Dec 19, 2026, both read in full; vendor claims untested, flagged in-module.
+- **Re-verification:** not due (December cycle done; standing second-hand items remain flagged).
+
+## v1.6.3 — 2026-12-18 — Directory listings tracker (backfilled entry, 2026-12-19)
+- **Type:** documentation (PATCH). Directory listings tracker (`updates/directory-listings.md`); skills.sh listing triggered via verified install, other submissions pending/honestly marked. See CHANGELOG [1.6.3].
+
+## v1.6.2 — 2026-12-18 — Keyword search audit (backfilled entry, 2026-12-19)
+- **Type:** documentation (PATCH). Keyword search audit (12 queries, URI not yet in top results), FAQ/heading gaps, Skills CLI route untested. See CHANGELOG [1.6.2].
+
 ## v1.6.1 — 2026-12-18 — Master prompt completion pass
 
 Evidence status definitions, off-page opportunities (not submitted), indexing table + monitoring cadence, extended seo_check validator.
