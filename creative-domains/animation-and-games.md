@@ -38,6 +38,19 @@ Style drift between shots · close-ups that are just zoomed wide shots · line/c
 
 ---
 
+
+### A6. 2026-12-20 additions — Code-rendered animation is directed, not prompted (GPT-6.3 Astra workflow)
+
+*Source: wluha (@cryptowluha), "GPT-6.3 Astra Video: The Full Guide" (Dec 13, 2026, read in full 2026-12-20), synthesising published maker workflows (incl. OpenAI's Dominik Kundel launch-film account) and OpenAI's Astra prompting page as reported there. OpenAI's own page was not fetched directly this pass — flagged. This extends Part A: a new production route, not a replacement for generator prompting.*
+
+- **Route first: code-rendered ≠ generated.** Astra-class agents do not generate video; they write code (Python for 2D, Blender for 3D), render it, and can watch/hear the result. Every object is built, so "move the lamp left" is a real edit, not a re-roll. Choose this route when the shot must stay editable and physically consistent (product, architecture, explainers, exact motion); choose a video generator when photographic performance matters more than editability.
+- **The five-message director loop.** (1) Ask for ideas/demos first, comment, then say "go make it" — the launch film started from 14 ideas in 18 minutes; skipping this gets the first, generic idea. (2) Get an ugly full cut fast (theirs: 52 s with sound) before polishing any shot. (3) Show, don't describe movement: give a reference clip and ask it to take the movement apart; a paragraph describing cursor/hand motion still lands wrong. (4) Send notes while it works and give an explicit deadline — the model plans effort around the time budget (minutes = draft behaviour, hours = unprompted detail). (5) Make it watch its own film: frame-perfect stills hid hands animated at 24 fps inside a 60 fps video; only playback review caught it.
+- **Describe movement as physics, not destination.** "A robot walks to the lamp" is a picture; "it shifts its weight, steps, and the foot stays where it landed" is animation. Ask for between-frame checks (planted foot stays planted until the next step), real physics and anatomy, and name tools (Blender/WebGL) only as examples so the model picks. This is Part A §A4 easing discipline applied to an agent that can actually enforce it in code.
+- **Real-or-fake judge loop (with a deadline).** For photoreal renders: split the film into parts, give each to a subagent judge asked "real footage or fake, and why?", fix the named tells, repeat until judges say real. Always cap it with a deadline — the loop otherwise runs indefinitely. For stylised work change the question to "designed or AI-made?". Judge verdicts are a QC aid, not proof of realism (see validation framework).
+- **Budget honestly.** Reported first rough cut: ~30M tokens (~40M with research). Save by choosing the idea in text before rendering, drafting small/short, rendering full quality once, and checking low-quality before a long 4K render (one reported split: ~4 h scene build, >10 h 4K frame rendering). Persistent/long runs warn they consume more plan limits — treat deadline + budget as one decision.
+
+---
+
 ## PART B — GAMES AND GAMEPLAY
 
 ### B1. HUD / UI consistency

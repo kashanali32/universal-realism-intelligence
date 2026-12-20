@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.5 — 2026-12-20 — Daily update: Astra director loop; name+traits evidence; muted lip-read QC
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** animation-and-games §A6 (code-rendered directing), cinematography/lenses dated addition (name + visible traits), speech-and-lipsync §14 (muted lip-read QC + blind-critic warning). References §31; research-log 2026-12-20.
+- **Research basis:** wluha Astra guide Dec 13, Angarum Media (checked Dec 19), Chernev arXiv:2612.05183 — all read in full; second-hand items flagged in-module.
+- **Re-verification:** not due (December cycle done; indexing recheck due Dec 21).
+
 ## v1.6.4 — 2026-12-19 — Daily update: Soul 2.0 three-lock stack; Xmax X2.2 edit-reality
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** Higgsfield Soul 2.0 §15 (image-generation) — Soul ID / Moodboards / Soul HEX as three separate consistency locks, stills → Cinema Studio handoff; Xmax X2.2 §25 (video-generation) — real-time edit-reality routing rule + close-up stress test. References §30; research-log 2026-12-19.

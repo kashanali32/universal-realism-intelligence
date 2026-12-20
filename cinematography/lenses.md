@@ -93,3 +93,14 @@ focus falling off within millimetres
 ## v1.1.1 (2026-11-30) — The geometry coherence check (nigo-studio R10)
 
 Lens, shot size, subject distance and subject spacing form ONE geometry and must be mutually possible: a 40mm lens cannot hold two people 4 m apart in a waist-up two-shot. **Pre-flight test:** for any prompt naming a focal length plus a multi-subject framing, check the geometry can physically exist. When it doesn't work, change the shot size — not the adjectives.
+
+---
+
+## 2026-12-20 additions — Name + visible traits: the bare millimetre number does not steer the model
+
+*Source: Angarum Media, "Cinematic AI Video Prompts: Why Yours Look Like TV" (checked Dec 19, 2026, read in full 2026-12-20), citing Yuan et al., "Generative Photography" (CVPR 2025) and Google's Veo 3.1 prompting guide. The arXiv paper itself was not read directly this pass — flagged. Extends the focal-length and prompt-fragment sections above; consistent with image-generation §3 (film stock name + recipe).*
+
+- **Evidence for the rule:** researchers testing image models found they cannot reliably tell a 24mm request from a 70mm one when given the number alone; Google's own Veo guide therefore specifies lens *types* (wide-angle, macro, shallow depth of field) rather than millimetres. So write every gear term as **name + what it looks like**: `long-lens look, background compressed and soft behind him` or `wide-angle look, close to her face, the room bending at the edges`. Millimetres may ride along, never alone.
+- **Same rule for film stock — trait table (write the traits next to the name):** Kodak VISION3 500T = tungsten-balanced (3200K), fast, night interiors, warm lamps in frame, cool shadows, fine visible grain, red glow around bulbs. 250D = daylight-balanced, daylight exterior, natural colour, subtle grain. 50D = daylight-balanced, finest grain, bright sun, very fine grain, rich saturated colour. The traits are what the model can render; the name is only an anchor.
+- **Halation is a named, promptable trait:** the red-orange glow around bright lights when light bounces back through film — prompt `fine 35mm grain, soft red halation around the bulbs`; if the model ignores it, add grain + halation in the edit where the amount is controllable. Pair with 24fps + 180-degree-shutter motion blur for the film (not TV) motion signature.
+- **Honest limit:** no published same-seed test was found proving "Kodak 500T" wording alone changes output; the source's own A/B (gear name vs traits vs both) was still running. Until that lands, traits-first is the evidence-backed default, not a proven prompt hack.

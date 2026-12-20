@@ -4,6 +4,15 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.5] — 2026-12-20
+
+### Added
+- Code-rendered animation directing (GPT-6.3 Astra workflow) in `creative-domains/animation-and-games.md` §A6: five-message director loop (ideas first, ugly full cut, show clips not descriptions, notes + deadline, watch own film), movement-as-physics prompting, subagent real-or-fake judge loop with deadline cap, token/render budget split.
+- Name + visible traits rule with evidence in `cinematography/lenses.md`: bare focal-length numbers do not steer image models (Yuan et al., CVPR 2025, via Angarum Media); Kodak 500T/250D/50D trait table; halation prompt with edit fallback.
+- Muted lip-read QC in `human-realism/speech-and-lipsync.md` §14: held-out muted word-error protocol with retire-after-one-read discipline, blind-critic warning (metric ≠ believability), measured diffusion lip-sync fixes (alignment smoothing, temporal co-denoising, native-rate render).
+### Research
+- Sources read in full: wluha Astra guide (Dec 13), Angarum Media cinematic prompts (checked Dec 19), Chernev lip-reader paper (arXiv:2612.05183); logged in `research/references.md` §31 and `research/research-log.md`. Generic realism guides, Eleven Lipsync and Seedance 2.6 coverage skipped as already covered; DreamDrive skipped as outdated (Midjourney V8.2 claim).
+
 ## [1.6.4] — 2026-12-19
 
 ### Added
