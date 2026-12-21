@@ -4,6 +4,16 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.6] — 2026-12-21
+
+### Added
+- Casting audition + relight test in `creative-domains/image-generation.md` §16: identical-prompt 16:9/2K/no-reference audition across models, eyeline-first setup, three repeatable details, three-size face read (phone-size verb, cover-mouth/cover-eyes disagreement, native-size crease taper), own-portrait relight round with light-moved/face-stayed checks and one-repair rule (CinemaDrop test, Dec 20–21; single tester, default-model bias flagged).
+- Photographic harness in `creative-domains/image-generation.md` §17: physical world + photographic camera + memoryless critical eye + best-turn selection for code-rendered stills; harness audit before agent/renderer upgrade; CEVR figures reported with confounds and 3.3–8.9× cost (arXiv:2612.27210 + Harness Hub adversarial review, Dec 21).
+- Exact-parts split in `creative-domains/video-generation.md` §26: never ask the video model to draw checkable elements — blank-product generation + corner-track shader label projection + per-frame small-print QC (Imprint GLSL), OSM-data city flyover, ComfyUI-Poser3D aligned control exports (Fervor briefing, Dec 20).
+- Kimodo motion library in `creative-domains/animation-and-games.md` §B11: mocap-trained text-to-motion with 0.6B Qwen adapter (~2.43 GB VRAM, author-measured), generate-once/bake-many GLB retargeting for crowds/NPCs; humanoid-only and licence catches (Fervor briefing, Dec 20).
+### Research
+- Sources read in full: CinemaDrop casting test (Dec 21), Harness Hub CEVR review (Dec 21) + arXiv:2612.27210 abstract, Fervor Creative AI briefing (Dec 20); logged in `research/references.md` §32 and `research/research-log.md`. HappyWan/Runway-roundup/comparison/reseller-changelog coverage skipped as already covered.
+
 ## [1.6.5] — 2026-12-20
 
 ### Added

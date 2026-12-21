@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.6 — 2026-12-21 — Daily update: casting audition + relight; photographic harness; exact-parts split; Kimodo motion library
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** image-generation §§16–17 (casting audition + relight test; photographic harness for code-rendered stills), video-generation §26 (exact-parts split: shader label projection, OSM flyover, Poser3D control exports), animation-and-games §B11 (Kimodo generate-once/bake-many motion library). References §32; research-log 2026-12-21.
+- **Research basis:** CinemaDrop casting test Dec 21, 2026; arXiv:2612.27210 (Dec 16) + Harness Hub adversarial review Dec 21; Fervor Creative AI briefing Dec 20 — all read in full; single-tester/preprint/community-repo caveats flagged in-module.
+- **Re-verification:** not due (December cycle done; indexing recheck due Dec 21, separate pass).
+
 ## v1.6.5 — 2026-12-20 — Daily update: Astra director loop; name+traits evidence; muted lip-read QC
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** animation-and-games §A6 (code-rendered directing), cinematography/lenses dated addition (name + visible traits), speech-and-lipsync §14 (muted lip-read QC + blind-critic warning). References §31; research-log 2026-12-20.
