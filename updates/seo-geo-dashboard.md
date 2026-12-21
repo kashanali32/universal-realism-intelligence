@@ -2,7 +2,7 @@
 
 Separate progress dashboard for the discoverability track (owner-approved 2026-12-18, parallel to validation). SEO = discoverable on Google/Bing. GEO = understandable, trustworthy and citable by AI search systems and assistants. **GEO does not mean guaranteed AI recommendation**; the goal is accurate discovery, understanding and trustworthy citations. No keyword stuffing, no fake claims, no artificial mentions.
 
-Last audit: 2026-12-18 (v1.6.0, Ultimate SEO + AEO + GEO audit — see updates/seo-aeo-geo-audit.md). Site: https://kashanali32.github.io/universal-realism-intelligence/ · Repo: https://github.com/kashanali32/universal-realism-intelligence
+Last audit: 2026-12-18 (v1.6.0, Ultimate SEO + AEO + GEO audit — see updates/seo-aeo-geo-audit.md). Last console recheck: 2026-12-21 (v1.6.7). Site: https://kashanali32.github.io/universal-realism-intelligence/ · Repo: https://github.com/kashanali32/universal-realism-intelligence
 
 ## SEO checklist
 
@@ -20,11 +20,11 @@ Last audit: 2026-12-18 (v1.6.0, Ultimate SEO + AEO + GEO audit — see updates/s
 | Broken internal links | Done | Audit script found none (2026-12-18) |
 | GitHub repo SEO | Done | Description, 12 topics, README, social preview, releases (set via browser earlier) |
 | Google Search Console verification | **Verified (2026-12-18)** | URL-prefix property https://kashanali32.github.io/universal-realism-intelligence/ verified via HTML tag under the owner Google account. |
-| Google sitemap processing | **Submitted — pending fetch** | sitemap.xml submitted and resubmitted 2026-12-18; Search Console status "Couldn't fetch", discovered URLs 0. The sitemap URL itself loads valid XML live, so this is pending Google fetch — recheck later. Do not claim processed. |
+| Google sitemap processing | **FAILED — "Couldn't fetch" (rechecked 2026-12-21)** | Submitted 2026-12-18; recheck 2026-12-21 still "Couldn't fetch" / "Sitemap could not be read", type Unknown, discovered pages 0, no error detail shown by Google. Resubmitted once 2026-12-21 ("Sitemap submitted successfully"); status unchanged immediately after — not yet re-read. Diagnosis below: no site-side defect found. Do not claim processed. |
 | Bing Webmaster verification | **Verified via import (2026-12-18)** | Signed in with Google; site imported from Google Search Console successfully. |
-| Bing sitemap processing | **Submitted — Processing** | Sitemap imported and explicitly submitted successfully 2026-12-18; status Processing, errors 0, warnings 0, URLs discovered 0 so far. |
-| Indexing status | **Unknown / not yet** | Both consoles verified 2026-12-18 but 0 URLs discovered in each so far; indexing not confirmed. Do not claim indexed. Recheck after sitemap processing. |
-| Search performance (impressions/clicks/errors) | **Pending data** | Consoles verified 2026-12-18; no impressions/clicks data yet. Record real numbers only when they appear. |
+| Bing sitemap processing | **VERIFIED — Success (2026-12-21 recheck)** | Last submit/crawl 2026-12-18 (imported); status Success, errors 0, warnings 0, URLs discovered 17/17. This also proves the live sitemap is fetchable and valid. |
+| Indexing status | **Partial — Google 1 page indexed; Bing unknown** | GSC Page indexing (last update 2026-12-18, seen 2026-12-21): Indexed 1, Not indexed 0, no issues. Which page is not shown in that summary — do not claim the homepage or all 17. Bing shows no indexed-pages count; 17 discovered ≠ indexed. `site:` search 2026-12-21 returned no results (not definitive). |
+| Search performance (impressions/clicks/errors) | **Zero so far (Bing, 2026-12-21)** | Bing Search Performance (Sep 21–Dec 20, 2026): clicks 0, impressions 0, CTR 0%, no keyword data. Google performance not recorded this pass. Record real numbers only. |
 
 ## GEO checklist
 
@@ -55,10 +55,20 @@ States: Submitted / Processing / Discovered / Indexed / Crawled but Not
 Indexed / Excluded / Error / Unknown / Unverified. `site:` search is
 not definitive proof; official dashboard / URL Inspection evidence only.
 
-| URL | In sitemap | Canonical | Google (2026-12-18) | Bing (2026-12-18) | Next action |
+| URL | In sitemap | Canonical | Google (2026-12-21) | Bing (2026-12-21) | Next action |
 |---|---|---|---|---|---|
-| Homepage | Yes | Self | Submitted — sitemap "Couldn't fetch", 0 discovered | Submitted — Processing, 0 discovered | Recheck 2026-12-21; diagnose if unchanged |
-| 16 inner pages | Yes | Self | Unknown (sitemap not yet fetched) | Unknown (processing) | Same recheck |
+| Homepage | Yes | Self | Unknown — sitemap "Couldn't fetch", 0 discovered via sitemap; 1 page (unspecified) indexed property-wide | Discovered (17/17 via sitemap, Success) — indexed unknown | Recheck GSC sitemap in a few days after 2026-12-21 resubmission; if still failing, URL Inspection on homepage |
+| 16 inner pages | Yes | Self | Unknown (sitemap not fetched by Google) | Discovered via sitemap — indexed unknown | Same recheck |
+
+## Recheck 2026-12-21 — Google "Couldn't fetch" diagnosis
+
+Checked live in both consoles (owner account) plus public fetches:
+
+- **Sitemap fetchability: OK.** https://kashanali32.github.io/universal-realism-intelligence/sitemap.xml loads live, valid XML, 17 URLs (lastmod 2026-12-18). Bing fetched and parsed the same file: Success, 17 discovered, 0 errors/warnings — independent proof the file itself is fine.
+- **Robots: not blocking.** Project robots.txt allows all named crawlers, but Google only reads the domain-root robots.txt; https://kashanali32.github.io/robots.txt is a 404 (no user site), which means no disallow rules apply. Nothing blocks Googlebot.
+- **Homepage:** canonical self-referencing, verification meta present, no noindex.
+- **GSC detail:** status "Couldn't fetch", drilldown "Sitemap could not be read", type Unknown, submitted/last read 2026-12-18, 0 discovered, no further error reason shown. Resubmitted once 2026-12-21; accepted, status unchanged until Google re-reads it.
+- **Conclusion:** no site-side defect found; this is a Google-side fetch/processing delay on a new property (a known transient "Couldn't fetch" state). 1 page is already indexed despite the sitemap state. Next: recheck in a few days; if still "Couldn't fetch", run URL Inspection on the homepage and request indexing, then recheck again. Indexing of all 17 pages remains UNCONFIRMED.
 
 ## Monitoring cadence
 

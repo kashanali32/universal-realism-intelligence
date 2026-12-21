@@ -4,6 +4,13 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.7] — 2026-12-21
+
+### Research
+- Search-visibility recheck (owner-approved 2026-12-18, due today): Bing sitemap VERIFIED Success — 17/17 URLs discovered, 0 errors/warnings (crawled 2026-12-18); Bing clicks/impressions still 0. Google Search Console sitemap still "Couldn't fetch" / "Sitemap could not be read", 0 discovered, no error detail; resubmitted once 2026-12-21, awaiting Google re-read. GSC Page indexing: 1 page indexed (unspecified), 0 not indexed. Diagnosis in `updates/seo-geo-dashboard.md`: live sitemap valid (Bing parsed it), root robots.txt 404 = no disallow, no noindex — no site-side defect; Google-side delay on a new property. Full indexing remains unconfirmed; no success claimed for Google.
+### Fixed
+- Version consistency: docs footers, homepage schema `softwareVersion` and `llms.txt` were stale (v1.6.3/v1.6.4); synced to v1.6.7 so `tools/qc/seo_check.py` passes.
+
 ## [1.6.6] — 2026-12-21
 
 ### Added

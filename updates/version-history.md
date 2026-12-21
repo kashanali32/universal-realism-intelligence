@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.7 — 2026-12-21 — Search-visibility recheck: Bing sitemap Success (17/17); Google still "Couldn't fetch", resubmitted
+- **Type:** documentation / verification (PATCH).
+- **Verified:** Bing Webmaster sitemap Success, 17 discovered, 0 errors (2026-12-18 crawl); GSC 1 page indexed, 0 not indexed.
+- **Failed/pending:** Google sitemap "Couldn't fetch" since 2026-12-18, 0 discovered; resubmitted 2026-12-21, re-read pending. Diagnosis: no site-side defect (valid live sitemap, no robots block, no noindex). Dashboard updated honestly; indexing of all pages unconfirmed.
+- **Fixed:** stale version strings in docs footers/schema/llms.txt synced; seo_check PASS.
+
 ## v1.6.6 — 2026-12-21 — Daily update: casting audition + relight; photographic harness; exact-parts split; Kimodo motion library
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** image-generation §§16–17 (casting audition + relight test; photographic harness for code-rendered stills), video-generation §26 (exact-parts split: shader label projection, OSM flyover, Poser3D control exports), animation-and-games §B11 (Kimodo generate-once/bake-many motion library). References §32; research-log 2026-12-21.
