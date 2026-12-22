@@ -4,6 +4,13 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.8] — 2026-12-22
+
+### Added
+- Persistent-world routing in `creative-domains/animation-and-games.md` §B12: explicit-geometry worlds (World Labs Martel, Dec 21 — voxel layout → 10 m blocks → Gaussian splats with baked light or relightable triangle mesh + PBR; map edits rebuild only the changed part; research exploration, no API) vs streamed worlds (ByteDance Seed-World 1.0 Preview, Dec 16 — steerable real-time video+audio, 60 s/720p cap, MP4 + JSONL input-event log; invite-only). Route by what must survive the camera leaving; QC = return, relight, locality and replay tests + demo-dressing check.
+### Research
+- Sources read in full: World Labs Martel post (Dec 21, 2026) and Senrama Seed-World 1.0 Preview (Dec 16, 2026); logged in `research/references.md` §33 and `research/research-log.md`. Pika listing roundup, Suno MCP catalogue, Grok Imagine Video 1.5 notes and generic photoreal guides skipped as already covered/not new/duplicative.
+
 ## [1.6.7] — 2026-12-21
 
 ### Research

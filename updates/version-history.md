@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.8 — 2026-12-22 — Daily update: persistent-world routing (Martel vs Seed-World)
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** animation-and-games §B12 (explicit-geometry vs streamed world routing; return/relight/locality/replay QC; demo-dressing check). References §33; research-log 2026-12-22.
+- **Research basis:** World Labs Martel post Dec 21, 2026 and Senrama Seed-World 1.0 Preview Dec 16, 2026 — both read in full; vendor-side, access-limited (research/invite-only), flagged in-module.
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.7 — 2026-12-21 — Search-visibility recheck: Bing sitemap Success (17/17); Google still "Couldn't fetch", resubmitted
 - **Type:** documentation / verification (PATCH).
 - **Verified:** Bing Webmaster sitemap Success, 17 discovered, 0 errors (2026-12-18 crawl); GSC 1 page indexed, 0 not indexed.
