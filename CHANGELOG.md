@@ -4,6 +4,14 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.9] — 2026-12-23
+
+### Added
+- Upscale mode arithmetic in `core/quality-control.md` §14: FLUX Video Upscaler V2 (BFL, Dec 22) Precise ≤3× faithful vs Creative ≤5× inventive — 480p→4K (4.5×) is Creative-only, faithful 4K needs a ≥720p source; route by what must not change, budget per megapixel-second of output (≈$17/≈$24 per 60 s at 4K), 60 s/50 MB/13.75 MP/fps≤30 limits, BFL docs lagging partner listings flagged.
+- Editable worlds in `creative-domains/animation-and-games.md` §B13: Tencent Hy World 3 (Dec 22) object separation (Composer + Hy3D meshes, rearrange in Blender), white-box layout first, vendor scorecard vs its own threshold (3.07/5 overall, geometry 2.66 below the 3.0 usability line = blockout, not ship-ready), separation/contact/panorama-honesty QC; hosted-only, no weights/API.
+### Research
+- Sources read in full: alfw.ai FLUX Video Upscale V2 analysis (Dec 22, 2026) and Tested Intelligence Hy World 3 report (Dec 22, 2026); logged in `research/references.md` §34 and `research/research-log.md`. PixVerse V7 press release, Seedance 2.6 arena movement, Suno bundling, generic photoreal guides and Boreal-H3 review skipped as already covered/routing-only/duplicative.
+
 ## [1.6.8] — 2026-12-22
 
 ### Added

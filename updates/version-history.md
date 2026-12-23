@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.9 — 2026-12-23 — Daily update: upscale mode arithmetic (FLUX V2); editable worlds (Hy World 3)
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** quality-control §14 (Precise vs Creative upscale routing, 720p faithful-4K floor, output-based budgeting); animation-and-games §B13 (object-separable worlds, white-box first, geometry-below-threshold reading, separation/contact QC). References §34; research-log 2026-12-23.
+- **Research basis:** alfw.ai (Dec 22, 2026) and Tested Intelligence (Dec 22, 2026), both read in full; vendor-side, access-limited, flagged in-module.
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.8 — 2026-12-22 — Daily update: persistent-world routing (Martel vs Seed-World)
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** animation-and-games §B12 (explicit-geometry vs streamed world routing; return/relight/locality/replay QC; demo-dressing check). References §33; research-log 2026-12-22.
