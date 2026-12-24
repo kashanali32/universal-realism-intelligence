@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.10 — 2026-12-24 — Daily update: code-built editable scenes (GPT-Ada); omission inheritance; two-pass QC
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** animation-and-games §B14 (element-separated code/3D production, physics-as-simulation brief, Voyager-only honesty); image-generation §18 (reference omission inheritance, plain-product rule, identity anchors); quality-control §15 (compliance vs plausibility, mirror/stray-print/set-light checks). References §35; research-log 2026-12-24.
+- **Research basis:** OpenAI primary post (Dec 23, 2026), VyneCraft (Dec 24, 2026) and Novoads (Dec 23, 2026) tests, all read in full; vendor/single-run limits flagged in-module.
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.9 — 2026-12-23 — Daily update: upscale mode arithmetic (FLUX V2); editable worlds (Hy World 3)
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** quality-control §14 (Precise vs Creative upscale routing, 720p faithful-4K floor, output-based budgeting); animation-and-games §B13 (object-separable worlds, white-box first, geometry-below-threshold reading, separation/contact QC). References §34; research-log 2026-12-23.

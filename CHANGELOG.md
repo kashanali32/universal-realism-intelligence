@@ -4,6 +4,15 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.10] — 2026-12-24
+
+### Added
+- Code-built editable scenes in `creative-domains/animation-and-games.md` §B14: OpenAI GPT-Ada (Dec 23, Voyager-only) builds characters/environments/camera as independently editable code/3D elements — revise one element, keep the approved shot; brief physics as simulation (forces, material parameters, emergent moment); access honesty, no production critical path.
+- Reference-photo omission inheritance in `creative-domains/image-generation.md` §18: unnamed wardrobe/accessories inherited from the start photo 5/5, unnamed products brand-filled — restate replacements, "plain" prefix, three located identity anchors, restart edits from the start photo (VyneCraft test, Dec 24; single-run, vendor-scored).
+- Two-pass QC in `core/quality-control.md` §15: prompt compliance vs photo plausibility scored separately, geometric mirror check, stray-print scan, set-level light consistency, finger+contact count (Novoads four-model test, Dec 23; n=1, vendor-run).
+### Research
+- Sources read in full: OpenAI "Animating worlds" (Dec 23, 2026), VyneCraft side-by-side test (Dec 24, 2026), Novoads four-model test (Dec 23, 2026); logged in `research/references.md` §35 and `research/research-log.md`. Hermes 1.1 routing, Grok Video 1.5 test, generic realism guides, MCP comparison and Pyramid Flow SD3 skipped as routing-only/duplicative/unspecified.
+
 ## [1.6.9] — 2026-12-23
 
 ### Added
