@@ -4,6 +4,15 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.11] — 2026-12-25
+
+### Added
+- Long single-take beat sheet in `creative-domains/video-generation.md` §27: PixAI Yuzu Video (Dec 24, 45 s single generation, joint dialogue/music/effects; price/resolution/reference limits unpublished) briefed as five ~9 s beats × four fields, 70–90-word dialogue budget, one-sentence sound hierarchy, verbatim identity repetition per beat, one location/one camera idea per beat, 10→10→20→45 s rehearsal ladder with per-rung cost logging (Faceless AI Guide desk masterclass, not generation-tested — flagged).
+- Product lettering three-photo lock in `creative-domains/video-generation.md` §27: front + ~30° + lettering close-up photos, two-part prompt (photo mapping, singularity, invariants, letter-by-letter spelling, then scene/timeline/negatives); one vendor-run Seedance 2.6 clip, name correct every frame, timing-drift/occlusion limits stated; §26 exact-parts split stays the exact-small-print route.
+- Out-of-sight state evolution in `creative-domains/animation-and-games.md` §B15: StateFlow (HKU + Adobe Research, arXiv:2612.31529) Space-Time Aware Memory + splicing/revisit training; progression test beside §B12's return test — state must advance by elapsed time while unseen, not freeze or reset; research model, data/benchmark pending.
+### Research
+- Sources read in full: PixAI Yuzu announcement (Dec 24, 2026), Faceless AI Guide beat-sheet masterclass (checked Dec 25, 2026), Louis Chi/RefVid Medium test (Dec 25, 2026), StateFlow project page (Dec 2026); logged in `research/references.md` §36 and `research/research-log.md`. Generic prompt/image guides, Muse Video 2 comparisons, GPT-Ada follow-ups and CEVR re-coverage skipped as duplicative/already covered.
+
 ## [1.6.10] — 2026-12-24
 
 ### Added

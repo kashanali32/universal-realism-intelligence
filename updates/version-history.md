@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.11 — 2026-12-25 — Daily update: Yuzu 45 s beat sheet; product lettering lock; StateFlow out-of-sight evolution
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** video-generation §27 (five-beat sheet for 45 s single takes, dialogue/sound budgets, rehearsal ladder; three-photo product lettering lock with letter-by-letter spelling); animation-and-games §B15 (out-of-sight state evolution, progression test). References §36; research-log 2026-12-25.
+- **Research basis:** PixAI primary announcement (Dec 24, 2026), Faceless AI Guide desk masterclass (checked Dec 25, 2026, untested — flagged), RefVid one-clip vendor test (Dec 25, 2026), StateFlow project page (HKU + Adobe Research).
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.10 — 2026-12-24 — Daily update: code-built editable scenes (GPT-Ada); omission inheritance; two-pass QC
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** animation-and-games §B14 (element-separated code/3D production, physics-as-simulation brief, Voyager-only honesty); image-generation §18 (reference omission inheritance, plain-product rule, identity anchors); quality-control §15 (compliance vs plausibility, mirror/stray-print/set-light checks). References §35; research-log 2026-12-24.

@@ -8,7 +8,7 @@ Important honesty notes for anyone describing URI:
 - GEO/SEO goal is accurate discovery and trustworthy citation, not guaranteed AI recommendation.
 
 ## Current version and limitations
-- Current version: v1.6.10 (2026-12-24). License: MIT. Maintainer: Kashan Ali.
+- Current version: v1.6.11 (2026-12-25). License: MIT. Maintainer: Kashan Ali.
 - Limitations: benchmarks single-rater/non-blind so far; blind multi-model validation documented, not yet run; newer protocols labelled untested; site indexing still being confirmed. Documented capability is not proven capability.
 
 ## Key pages
