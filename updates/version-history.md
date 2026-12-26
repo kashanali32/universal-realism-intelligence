@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.12 — 2026-12-26 — Daily update: PixRenderer structure-first rendering; Ideogram 4.6 Layerize
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** video-generation §28 (grey-box structure-first rendering, leak control, unreleased-engine headline audit); image-generation §19 (flat-to-layered decomposition, editable_text default trap, shadow ownership, invented-background QC). References §37; research-log 2026-12-26.
+- **Research basis:** Faceless AI Guide PixRenderer desk report (checked Dec 25, 2026, untested — flagged), Ideogram official Layerize docs (primary, updated Dec 23, 2026); Layerize pricing second-hand.
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.11 — 2026-12-25 — Daily update: Yuzu 45 s beat sheet; product lettering lock; StateFlow out-of-sight evolution
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** video-generation §27 (five-beat sheet for 45 s single takes, dialogue/sound budgets, rehearsal ladder; three-photo product lettering lock with letter-by-letter spelling); animation-and-games §B15 (out-of-sight state evolution, progression test). References §36; research-log 2026-12-25.

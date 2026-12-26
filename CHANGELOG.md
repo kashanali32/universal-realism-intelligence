@@ -4,6 +4,14 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.12] — 2026-12-26
+
+### Added
+- Structure-first rendering in `creative-domains/video-generation.md` §28: PixRenderer (NUS Show Lab et al., arXiv Dec 24, 2026; Apache 2.0 weights) renders finished video from grey-box/depth/skeleton structure — geometry from the draft, look from prompt/reference; neutral draft colours as colour-leak control (39.0% vs 44.5% reported), 25.65 fps headline flagged as unreleased two-GPU engine, reuse-based routing and one-afternoon test (Faceless AI Guide desk report, not run — flagged).
+- Flat-to-layered decomposition in `creative-domains/image-generation.md` §19: Ideogram 4.6 Layerize (Dec 22) splits a flat image into background + transparent layers + optional editable text — `editable_text=false` default trap, shadow-ownership prompt, back-to-front rebuild, invented-background QC, 1k/2k caps (official Ideogram docs; pricing second-hand, dry_run quote advised).
+### Research
+- Sources read in full: Faceless AI Guide PixRenderer report (checked Dec 25, 2026), Ideogram official Layerize API docs (updated Dec 23, 2026); logged in `research/references.md` §37 and `research/research-log.md`. Hyperdream model roundup, Nano Banana 3/Muse Image 2 prompt guides and physics-conditioning abstracts skipped as already covered/duplicative/not yet creator-actionable.
+
 ## [1.6.11] — 2026-12-25
 
 ### Added
