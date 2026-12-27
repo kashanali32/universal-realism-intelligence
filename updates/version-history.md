@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.13 — 2026-12-27 — Daily update: latent chaining + airlock (H3 Motion Context); verify-before-render (Bloodshot)
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** video-generation §29 (latent-space chaining vs pixel round trip, two-second airlock, union-contradiction trap, timecode budgeting, seam probe, chain decay); animation-and-games §A7 (deterministic frame function, CPU verify-all-frames, beat-still approval, typed-parameter A/B, one beat grid). References §38; research-log 2026-12-27.
+- **Research basis:** ComfyUI-H3-Motion-Context README (primary, v1.0.0 Dec 25, 2026) + Camera Not Found/AI Film HQ reports; anomalyco/bloodshot README (primary, Dec 25, 2026) + Fervor briefing Dec 26. Neither tool run by URI — flagged in-module.
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.12 — 2026-12-26 — Daily update: PixRenderer structure-first rendering; Ideogram 4.6 Layerize
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** video-generation §28 (grey-box structure-first rendering, leak control, unreleased-engine headline audit); image-generation §19 (flat-to-layered decomposition, editable_text default trap, shadow ownership, invented-background QC). References §37; research-log 2026-12-26.

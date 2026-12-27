@@ -4,6 +4,14 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.13] — 2026-12-27
+
+### Added
+- Latent chaining + two-second airlock in `creative-domains/video-generation.md` §29: H3 Motion Context v1.0.0 (Dec 25, GPL-3.0) chains MiniMax H3 clips through the saved latent tail — no VAE pixel round trip, carried audio on the new clip's own timeline; airlock hold with micro-action, contradictions-render-as-unions, carried-head/tail timecode budgeting (dialogue window frames 22–175 / 192-frame example), seam-probe join measurement, audio-first chain decay, 32 kHz trap (primary README read in full; author-tested narrowly — flagged).
+- Verify-before-render in `creative-domains/animation-and-games.md` §A7: Bloodshot (Dec 25, MIT, v0.1.0) film-as-deterministic-function-of-time — CPU-verify all frames (clipping/overlaps/pops) before GPU render, approve beat stills, A/B one typed `--set` parameter, picture+sound on one beat grid; pre-1.0 access honesty (primary README + Fervor briefing read in full; not run — flagged).
+### Research
+- Sources read in full: ComfyUI-H3-Motion-Context README, Camera Not Found + AI Film HQ v1.0.0 reports, anomalyco/bloodshot README, Fervor Creative AI Dec 26 briefing; logged in `research/references.md` §38 and `research/research-log.md`. Kling 4.5 board-#1, Nano Banana 3/Muse Image 2 guides, MiniMaxH3-Studio radar and general-LLM releases skipped as already covered/not actionable.
+
 ## [1.6.12] — 2026-12-26
 
 ### Added
