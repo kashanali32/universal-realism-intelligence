@@ -60,6 +60,18 @@ Bloodshot writes the whole film — 3D modelling, path tracing, simulation, 2D m
 - **Picture and sound on one beat grid.** The same beat value triggers the lamp fade (64 ms ramp) and the click; sound is keyed to the same clock as picture, not laid against it afterwards. Brief code-rendered work with a single beat/time grid that both tracks read from, and QC sync by construction rather than by ear.
 - **Access honesty:** v0.1.0, no backward compatibility promised before 1.0, pinned to one Blood release (0.0.23); hardware path tracing is Apple Silicon (MetalRT), Linux is CPU/WGSL, Windows experimental; shipped example films are 2 s and 2.5 s starters. Treat as a workflow pattern to copy into Blender/code pipelines now, not a production engine yet — same rule as §B14's Voyager-only GPT-Ada.
 
+
+### A8. 2026-12-28 additions — The checker argues back: measure the export, then look (Awesome Video Skills)
+
+*Added 2026-12-28 (daily update v1.6.14). Source read in full: Faceless AI Guide desk discussion (checked Dec 28, 2026) of awesome-video-skills/awesome-video-skills (created Dec 26, 2026, MIT, one maintainer, 12 stars at check) — desk report, not installed/run by URI, flagged. Extends §A7 verify-before-render (Bloodshot, 3D/code film) to 2D motion-graphics/explainer film: A7 verifies geometry; this verifies legibility.*
+
+- **Decide before drawing:** write the one sentence the video must say, choose the visual world from the subject, and list the clichés banned for this piece (the project's own list names purple gradients) — before any frame exists. The cliché list is a deliverable, not a vibe.
+- **Voice sets timing, picture marks sound:** narration first; scene lengths come from measured speech (line starts/ends measured, word times estimated for captions), never from round-number scene durations. Each visual landing leaves a timeline mark; music/effects are built from those marks, ducked under voice, mixed to −14 LUFS.
+- **Two-stage gate — measure, then look:** a checker (`check.mjs` in the source project) measures the finished frames before export: text too small (documented failure: 26px vs 28px minimum), colliding words (overlap flagged at a timestamp, e.g. 0:01.0), unreadable contrast (3.0:1 vs 4.5:1 requirement), caption lines that leave before they can be read, frozen moments, bad loudness. Then a human/agent reads a contact sheet of key frames for what numbers cannot see (composition, beat placement). A clean script guarantees nothing — measure the export, not the intention; and a passing number does not replace eyes.
+- **Determinism economics:** film = one web page whose picture depends only on time (seekable timeline, headless Chromium photographs frame by frame, FFmpeg assembles). A wrong word is a text edit + identical re-render, not a credit re-roll that drifts three approved scenes. Budget render like credits: maintainer's figure ≈6 min for the 32 s launch film at 60fps + motion blur (~11 s render per finished second) — draft first, final once, log your own minutes-per-second.
+- **Route by what the picture is:** words/diagrams/interfaces/timing → code-render with checker; photoreal people/places → video model, then edit those clips in the code timeline. The launch example used an invented app + public-domain photos and took several review rounds — it proves process, not one-prompt fidelity to a real interface.
+- **Honesty:** two-day-old, single-maintainer, Windows untested, English-best voices, checker can measure sound but not hear it (listen once, eyes off timeline, every time). Steal the method today; test the tool on one already-published 30 s segment against known ground truth before migrating a series.
+
 ---
 
 ## PART B — GAMES AND GAMEPLAY

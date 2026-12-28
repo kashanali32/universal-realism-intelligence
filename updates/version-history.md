@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.14 — 2026-12-28 — Daily update: Pygmalion depiction-freeze; PuLID weight-by-distance; checker-argues-back
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** video-generation §30 (depiction inventory, freeze routes ranked, conjuring QC, depiction pass); image-generation §20 (PuLID weight/`start_at` by shot distance, profile rotation trick, contact-sheet QC); animation-and-games §A8 (decide-before-drawing, voice-first timing, measure-then-look checker gate). References §39; research-log 2026-12-28.
+- **Research basis:** Che et al. arXiv:2612.35704 abstract (Dec 21, 2026); SceneHut PuLID guide (Dec 23, 2026); Faceless AI Guide Awesome Video Skills discussion (checked Dec 28, 2026). None run by URI — flagged in-module.
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.13 — 2026-12-27 — Daily update: latent chaining + airlock (H3 Motion Context); verify-before-render (Bloodshot)
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** video-generation §29 (latent-space chaining vs pixel round trip, two-second airlock, union-contradiction trap, timecode budgeting, seam probe, chain decay); animation-and-games §A7 (deterministic frame function, CPU verify-all-frames, beat-still approval, typed-parameter A/B, one beat grid). References §38; research-log 2026-12-27.

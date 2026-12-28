@@ -4,6 +4,15 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.14] — 2026-12-28
+
+### Added
+- Pygmalion depiction-freeze in `creative-domains/video-generation.md` §30: posters/paintings/statues animate about as often as real subjects (Cosmos 59% vs 57%, Che et al. arXiv:2612.35704, Dec 21); decision settled in earliest denoising steps, so prompt-only freezing is weak — depiction inventory (FREEZE vs ALIVE-BY-DESIGN), freeze routes ranked (early-step anchoring/DRA: 65%→0.6% Wan2.2, 52%→7.8% Cosmos; post composite; surface-naming prompt; shrink/angle/occlude), conjuring-variant QC, mandatory depiction pass (abstract read in full; full paper unread — flagged).
+- Identity weight by shot distance in `creative-domains/image-generation.md` §20: PuLID-Flux multi-angle storyboard sheet (SceneHut, Dec 23) — neutral 1024×1024 anchor + verbatim 18–25-word wardrobe phrase, weight/`start_at` table (wide 0.60–0.70/0.10 → close-up 0.88–0.95/0.00), profile rotation trick (pose first, identity delayed to 0.08), contact-sheet QC and colour match before I2V (practitioner source, affiliate links — flagged).
+- Checker-argues-back in `creative-domains/animation-and-games.md` §A8: Awesome Video Skills (Dec 26, MIT) decide-before-drawing (one sentence + cliché ban list), voice-first timing, sound from timeline marks (−14 LUFS), measure-then-look gate (28px text floor, 4.5:1 contrast, caption dwell, frozen moments, loudness + contact sheet), determinism render economics (Faceless AI Guide desk discussion checked Dec 28; not run — flagged).
+### Research
+- Sources read in full: Pygmalion arXiv abstract, SceneHut PuLID guide, Faceless AI Guide Awesome Video Skills discussion; logged in `research/references.md` §39 and `research/research-log.md`. PixRenderer re-coverage, PixVerse V7/H3 listings, MOSS radar items and VideoFX routing skipped as covered/no primary read/not actionable.
+
 ## [1.6.13] — 2026-12-27
 
 ### Added
