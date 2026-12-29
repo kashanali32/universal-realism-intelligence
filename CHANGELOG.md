@@ -4,6 +4,15 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.15] — 2026-12-29
+
+### Added
+- Model-specific anti-slop benchmarking in `creative-domains/websites-and-ui.md` §8: Slop Bench (1,600 sites, 20 setups × 5 briefs × 5 repeats) — no skill wins everywhere, benchmark against installing nothing on your exact model, one-line layout rule, DESIGN.md only when yours/current (borrowed brand file hurt), tells+cost+invented-claims scored together, mini-bench protocol (checker-only scoring, no human vote — flagged).
+- Person-swap preservation in `creative-domains/video-generation.md` §31: Model Jutsu (ComfyUI/MiniMax H3, Dec 28) swaps people from one photo each (≤4) keeping movement/camera/background/sound — mapping sentence, explicit clothes source, 3–4 s test at size 768, verify untouched shots, small-face/build/voice-inheritance limits, consent + licence country check (single practitioner, unrun — flagged).
+- Full-duplex avatar QC in `human-realism/speech-and-lipsync.md` §15: Duo 1.2 (Dec 28) listening-while-speaking — interruption/turn-taking/silence/visual-QA tests, dense-sample degradation test instead of four hero stills for "infinite length", 4-step distilled overlay = configuration without benchmarks and requires base bundle, 8-GPU streaming honesty (vendor claims — flagged).
+### Research
+- Sources read in full: daily.dev Slop Bench README, Model Chief Model Jutsu guide, alfw.ai Duo 1.2 analysis; logged in `research/references.md` §40 and `research/research-log.md`. Generic stills-first guides, Civitai H3 listing, World2Code report and Eleven Lipsync re-coverage skipped as duplicative/covered/no primary read.
+
 ## [1.6.14] — 2026-12-28
 
 ### Added

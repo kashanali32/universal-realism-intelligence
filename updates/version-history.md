@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.15 — 2026-12-29 — Daily update: Slop Bench model-specific anti-slop; Model Jutsu person-swap preservation; Duo 1.2 full-duplex claim audit
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** websites-and-ui §8 (benchmark anti-slop setups against nothing-installed per model; one-line layout rule; DESIGN.md ownership; tells+cost+invention scoring), video-generation §31 (person-swap preservation: mapping sentence, clothes source, untouched-shot verification, limits/licence), speech-and-lipsync §15 (full-duplex turn-taking QC, long-session degradation test, distilled-overlay honesty). References §40; research-log 2026-12-29.
+- **Research basis:** daily.dev Slop Bench repo (read Dec 29, 2026), Model Chief Model Jutsu guide (Dec 28, 2026), alfw.ai Duo 1.2 analysis (Dec 28, 2026) — all read in full; checker-only/single-tester/vendor-claim caveats flagged in-module.
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.14 — 2026-12-28 — Daily update: Pygmalion depiction-freeze; PuLID weight-by-distance; checker-argues-back
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** video-generation §30 (depiction inventory, freeze routes ranked, conjuring QC, depiction pass); image-generation §20 (PuLID weight/`start_at` by shot distance, profile rotation trick, contact-sheet QC); animation-and-games §A8 (decide-before-drawing, voice-first timing, measure-then-look checker gate). References §39; research-log 2026-12-28.
