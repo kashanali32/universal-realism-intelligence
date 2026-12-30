@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.16 — 2026-12-30 — Daily update: MAGI field routing + visible-cue triggers; GIFGen-Bench loop/camera probes
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** video-generation §32 (MAGI reference field routing, visible-cue camera/dialogue triggers, one-timeline joint-audio score, quantized-audio fragility test, open/hosted/commercial routing); animation-and-games §A9 (fidelity/consistency/camera/loop scored separately, three probes, short-sheet rule, plan-cut-review-one-repair wrapper). References §41; research-log 2026-12-30.
+- **Research basis:** AI Bacon MAGI-2 report (Dec 30, 2026), PoYo MAGI-2.5 prompt guide (Dec 29, 2026), Li et al. arXiv:2612.44940 abstract (Dec 28, 2026) + AI Weekly report (Dec 29, 2026) — all read in full; second-hand/vendor/authors'-benchmark caveats flagged in-module.
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.15 — 2026-12-29 — Daily update: Slop Bench model-specific anti-slop; Model Jutsu person-swap preservation; Duo 1.2 full-duplex claim audit
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** websites-and-ui §8 (benchmark anti-slop setups against nothing-installed per model; one-line layout rule; DESIGN.md ownership; tells+cost+invention scoring), video-generation §31 (person-swap preservation: mapping sentence, clothes source, untouched-shot verification, limits/licence), speech-and-lipsync §15 (full-duplex turn-taking QC, long-session degradation test, distilled-overlay honesty). References §40; research-log 2026-12-29.

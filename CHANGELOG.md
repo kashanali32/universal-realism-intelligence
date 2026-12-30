@@ -4,6 +4,14 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.16] — 2026-12-30
+
+### Added
+- MAGI field routing + visible-cue triggers in `creative-domains/video-generation.md` §32: MAGI-2 open weights (Dec 28) + MAGI-2.5 API guide close the §7 arena-only flag — `image_urls` (point in time, only-media) vs `reference_*` (attribute source), one job sentence per file, camera/dialogue triggered on visible cues with two-frame QC, one-timeline timed score for joint audio, quantized-audio speech fragility (0.489→0.981 protected), open≠hosted≠commercial honesty (720p cap, 8×240 GB bf16, non-commercial licence).
+- Loop/camera probes in `creative-domains/animation-and-games.md` §A9: GIFGen-Bench (arXiv:2612.44940, 205 cases/16 models) — good frames ≠ controlled motion (fidelity 95.8 vs fixed-camera 25.0; none >68.9 loop continuity), length hurts motion before looks, plan→cut-at-joins→review→one-repair wrapper (+8.1 overall, +11.4 open-weight) bounded by base-model camera drift.
+### Research
+- Sources read in full: AI Bacon MAGI-2 report, PoYo MAGI-2.5 prompt guide, GIFGen-Bench arXiv abstract + AI Weekly report; logged in `research/references.md` §41 and `research/research-log.md`. SeedDance3/SparkPix/Kling guides skipped as duplicative/covered; detection benchmarks not creator-actionable.
+
 ## [1.6.15] — 2026-12-29
 
 ### Added
