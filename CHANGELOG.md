@@ -4,8 +4,14 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
-## [1.6.16] — 2026-12-30
+## [1.6.17] — 2026-12-31
 
+### Added
+- MAGI-2.5 reference budget + tested Muse Video 2 performance direction in `creative-domains/video-generation.md` §33: MAGI-2.5 (Dec 30) 70 references with 30 s combined video/audio caps, ¥0.5/output-s + reference/batch arithmetic, agent-caller claim flagged unbenchmarked, open weights still MAGI-2 only; Muse Video 2 20-clip test — emotion as stillness + ordered micro-actions, cause chains with starting state, mood-word amplification vs boring-light/deep-focus fix, "only light" surface list, ~10 s sweet spot, 2–3 words/s, line-once, 0.5 s cut slack.
+### Research
+- Sources read in full: Poixe AI MAGI-2.5 report, Fliki Muse Video 2 tested guide, VVAVE FLUX 3.1 report (read, not added — conflicts with existing FLUX 3.1 coverage, primary unread); logged in `research/references.md` §42 and `research/research-log.md`.
+
+## [1.6.16] — 2026-12-30
 ### Added
 - MAGI field routing + visible-cue triggers in `creative-domains/video-generation.md` §32: MAGI-2 open weights (Dec 28) + MAGI-2.5 API guide close the §7 arena-only flag — `image_urls` (point in time, only-media) vs `reference_*` (attribute source), one job sentence per file, camera/dialogue triggered on visible cues with two-frame QC, one-timeline timed score for joint audio, quantized-audio speech fragility (0.489→0.981 protected), open≠hosted≠commercial honesty (720p cap, 8×240 GB bf16, non-commercial licence).
 - Loop/camera probes in `creative-domains/animation-and-games.md` §A9: GIFGen-Bench (arXiv:2612.44940, 205 cases/16 models) — good frames ≠ controlled motion (fidelity 95.8 vs fixed-camera 25.0; none >68.9 loop continuity), length hurts motion before looks, plan→cut-at-joins→review→one-repair wrapper (+8.1 overall, +11.4 open-weight) bounded by base-model camera drift.

@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.17 — 2026-12-31 — Daily update: MAGI-2.5 70-reference budget; tested Muse Video 2 performance direction
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** video-generation §33 (MAGI-2.5 capacity/pricing/agent-claim audit; Muse Video 2 emotion-as-body-sequence, cause chains, boring-light fix, only-light surface list, length/dialogue budgets). References §42; research-log 2026-12-31.
+- **Research basis:** Poixe AI MAGI-2.5 report (Dec 30, 2026) and Fliki Muse Video 2 tested guide (updated Dec 30, 2026, 20 clips) — both read in full; press-synthesis/vendor-platform caveats flagged in-module. VVAVE FLUX 3.1 Dec 30 report read but not added (conflicts with existing coverage, primary unread).
+- **Re-verification:** not due (December cycle done).
+
 ## v1.6.16 — 2026-12-30 — Daily update: MAGI field routing + visible-cue triggers; GIFGen-Bench loop/camera probes
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** video-generation §32 (MAGI reference field routing, visible-cue camera/dialogue triggers, one-timeline joint-audio score, quantized-audio fragility test, open/hosted/commercial routing); animation-and-games §A9 (fidelity/consistency/camera/loop scored separately, three probes, short-sheet rule, plan-cut-review-one-repair wrapper). References §41; research-log 2026-12-30.
