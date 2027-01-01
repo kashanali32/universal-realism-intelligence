@@ -4,6 +4,12 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.18 — 2027-01-01 — Daily update: Spacetimer space+time reshoot; LiveHuman-Omni attribute-leak QC; byvfx render/EXR passes
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** video-generation §34 (camera-path/time-map separation, correspondence-carried instruction, revealed-region QC, licence/hardware honesty; attribute ownership + per-character assignment audit, preview-select); image-generation §21 (pass-driven per-region surface prompts, still-to-EXR comp handles, matte fallbacks, float-container honesty). References §43; research-log 2027-01-01.
+- **Research basis:** Rozumny et al. arXiv:2612.47338 abstract + facebook/spacetimer model card, Li et al. arXiv:2612.42025 abstract, byvfx/comfyui-workflows README — all read in full; abstract-only/author-run caveats flagged in-module.
+- **Re-verification:** January cycle due this month (monthly model-parameter re-check per update-policy §5) — not done this run.
+
 ## v1.6.17 — 2026-12-31 — Daily update: MAGI-2.5 70-reference budget; tested Muse Video 2 performance direction
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** video-generation §33 (MAGI-2.5 capacity/pricing/agent-claim audit; Muse Video 2 emotion-as-body-sequence, cause chains, boring-light fix, only-light surface list, length/dialogue budgets). References §42; research-log 2026-12-31.

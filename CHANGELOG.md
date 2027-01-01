@@ -4,6 +4,14 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.18] — 2027-01-01
+
+### Added
+- Space+time reshoot + attribute-leak QC in `creative-domains/video-generation.md` §34: Spacetimer (arXiv:2612.47338, Dec 29; weights Dec 31) — camera path and time map as separate dials, anchor-video/depth-token correspondence instead of explicit parameters, 81-frame 480p/no-audio limits, no invented in-between frames, revealed-region invention QC, FAIR non-commercial + gated-builder honesty; LiveHuman-Omni (arXiv:2612.42025, Dec 25) — every reference owns one attribute and must not donate others, per-character face/voice/turn assignment audit independent of quality, quality-vs-identity trade-off with preview-select, authors'-benchmark figures scoped.
+- Render passes in / EXR passes out in `creative-domains/image-generation.md` §21: byvfx ComfyUI workflows (Dec 20, MIT) — depth/line/RGB-mask passes with per-region surface prompts (depth 0.94 / line 0.89 starting knobs, fixed-seed tuning), still → seven 32-bit EXR passes (SAM 2.1 + colour-keyed garbage-box mattes for thin parts), relative-depth/8-bit-highlight honesty, `OPENCV_IO_ENABLE_OPENEXR=1` pre-launch trap.
+### Research
+- Sources read in full: Spacetimer arXiv abstract + facebook/spacetimer model card, LiveHuman-Omni arXiv abstract, byvfx README; logged in `research/references.md` §43 and `research/research-log.md`. NVIDIA ASTER skipped (release-date conflict, no benchmarks, primary unread — watch item); leaderboard roundups and listicles skipped.
+
 ## [1.6.17] — 2026-12-31
 
 ### Added
