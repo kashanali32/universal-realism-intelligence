@@ -4,6 +4,15 @@ All meaningful changes to Universal Realism Intelligence are recorded here. Form
 
 > **Entry template (from v1.1.21):** every release groups changes under **Added** (new techniques/modules/pages), **Improved** (existing content made better), **Fixed** (corrections, with source), **Removed** (only exact duplicates or proven-wrong content, per update policy §2) and **Research** (sources read, re-verifications, open questions). Historical entries keep their original wording.
 
+## [1.6.19] — 2027-01-02
+
+### Added
+- Mover/response split, trusted-keyframe memory and chunk direction in `creative-domains/video-generation.md` §35: ASTER (arXiv:2612.49319, Dec 30 — closes Jan 1 watch item) prescribes the mover as point-level 3D motion + camera geometry and predicts downstream physical effects; brief mover path and response list separately, process-QC the contact frames (mark must follow tool route; 73% vs 17% contact grounding, authors' evaluation). WorldBind (arXiv:2612.47186) hybrid surfel + historical-keyframe memory: trusted keyframes read-only, consistency-gated write-back, seven-cycle revisit probes, Base 50-step vs Fast 6-step honesty. YiMu v1: one instruction per 17-frame chunk with pauses as explicit beats, inputs-as-locks vs instructions-as-verbs, ~140 GiB/MiniMax-licence honesty.
+- Hand-reliability QC in `human-realism/movement.md` §13: SignDiT (arXiv:2612.47450, Dec 29) — plausible body motion still corrupts meaning-carrying hands; score hands separately at full resolution, name palm orientation/relative depth/occlusion order, one-factor counterfactual repair; BLEU/signer-preference figures scoped as authors' benchmarks.
+### Research
+- Sources read in full: ASTER arXiv abstract, WorldBind project page, YiMu-v1 model card, SignDiT arXiv abstract; logged in `research/references.md` §44 and `research/research-log.md`. Real/Fake Moss skipped (primary unread — watch); Seedream 5.6 leak skipped (unreleased); listicles/roundups skipped.
+
+
 ## [1.6.18] — 2027-01-01
 
 ### Added

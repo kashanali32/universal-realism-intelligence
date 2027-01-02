@@ -4,6 +4,13 @@ Purpose: the dated record of every URI release — what each version contains an
 
 Versions are preserved, never rewritten. New entries are appended at the top.
 
+## v1.6.19 — 2027-01-02 — Daily update: ASTER mover/response split; WorldBind trusted-keyframe memory; YiMu chunk direction; SignDiT hand reliability
+- **Type:** technique additions (PATCH per update policy §4).
+- **Added:** video-generation §35 (mover path vs downstream-response brief + contact process QC; trusted keyframes never overwritten, gated write-back, revisit probes; 17-frame chunk direction with pauses as beats); human-realism/movement §13 (hands scored separately, orientation/depth/occlusion named, one-factor repair). References §44; research-log 2027-01-02.
+- **Research basis:** Li et al. arXiv:2612.49319 abstract, Wu et al. WorldBind project page (arXiv:2612.47186), YiMu-VidGen/YiMu-v1 model card, He et al. arXiv:2612.47450 abstract — all read in full; abstract/project-page/author-benchmark caveats flagged in-module.
+- **Re-verification:** January cycle due this month (monthly model-parameter re-check per update-policy §5) — not done this run.
+
+
 ## v1.6.18 — 2027-01-01 — Daily update: Spacetimer space+time reshoot; LiveHuman-Omni attribute-leak QC; byvfx render/EXR passes
 - **Type:** technique additions (PATCH per update policy §4).
 - **Added:** video-generation §34 (camera-path/time-map separation, correspondence-carried instruction, revealed-region QC, licence/hardware honesty; attribute ownership + per-character assignment audit, preview-select); image-generation §21 (pass-driven per-region surface prompts, still-to-EXR comp handles, matte fallbacks, float-container honesty). References §43; research-log 2027-01-01.
